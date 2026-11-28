@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.649727,38.384837],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Pueblo North","outageStepOffTime":"2026-11-28T20:52:36Z","publishedEtr":"2026-11-28T22:52:39Z"},"geoJSONPolygon":null,"id":"6b0b3f17d782ad7fa5144bb4","lat":38.38483735,"lon":-104.6497266,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-104.663986,38.384205],"type":"Point"},"properties":{"currentAffected":31,"fieldValues":{"currentAffected":"31","energizationStatus":"Predicted","geographicAorIDs":"Pueblo North","outageStepOffTime":"2026-11-28T20:49:32Z","publishedEtr":"2026-11-28T22:53:19Z"},"geoJSONPolygon":null,"id":"6b0b3f3fd782ad7fa5144bcb","lat":38.3842046,"lon":-104.6639861,"serviceType":"Electric"},"type":"Feature"}
 ]}
