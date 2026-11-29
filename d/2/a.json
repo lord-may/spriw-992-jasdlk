@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-116.9473,33.2623],[-116.9466,33.2653],[-116.9467,33.26659],[-116.9483,33.2674],[-116.9525,33.26659],[-116.9494,33.2631],[-116.9473,33.2623]]],"type":"Polygon"},{"coordinates":[-116.94893,33.26521],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"The cause of the outage is unknown and still under investigation.","es-US":"Se desconocen las causas del apagón y aún se están investigando."},"circuits":"909","cluster":false,"comments":null,"communities":"Rincon/ La Jolla Indian Res/ Hellhole Canyon","crew_icon":false,"crew_status":null,"cust_a":{"val":0},"customersOut":"21","etr":"2026-11-30T01:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-11-29T21:46Z","title":"Area Outage"},"type":"Feature"}
 ]}
