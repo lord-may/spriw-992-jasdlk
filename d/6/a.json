@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.661,45.569],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 08:30 PM on 11/28","icon":"standard","latitude":45.569,"longitude":-122.661,"outCount":1,"reported":"05:27 PM on 11/28","zip":"97211"},"type":"Feature"},
+{"geometry":{"coordinates":[-122.667,45.597],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 12:00 AM on 11/29","icon":"standard","latitude":45.597,"longitude":-122.667,"outCount":1,"reported":"05:31 PM on 11/28","zip":"97211"},"type":"Feature"},
+{"geometry":{"coordinates":[-123.191,42.428],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 09:00 PM on 11/28","icon":"standard","latitude":42.428,"longitude":-123.191,"outCount":1,"reported":"05:37 PM on 11/28","zip":"97526"},"type":"Feature"},
 {"geometry":{"coordinates":[-122.853,42.522],"type":"Point"},"properties":{"cause":"Vehicle Accident","crewStatus":"Crews Arrived","custOut":91,"etr":"Before 08:00 PM on 11/28","icon":"standard","latitude":42.522,"longitude":-122.853,"outCount":1,"reported":"12:54 PM on 11/28","zip":"97503"},"type":"Feature"}
 ]}
