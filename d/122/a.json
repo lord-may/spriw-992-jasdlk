@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.273957,31.507968],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"73e5a15a-d5e8-4c00-be70-51705563f57b","INCIDENT_ID":21751,"MetersRestored":0,"OBJECTID":2,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1796050962000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796061762000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.630803,31.681198],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"c5f0d24f-5733-4c4f-acdc-33b6d6f47399","INCIDENT_ID":21752,"MetersRestored":0,"OBJECTID":1,"REGION":"Elfrida","STATUS":"Power Out","TIME_OUTAGE":1796056809000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796067609000},"type":"Feature"}
+
 ]}
