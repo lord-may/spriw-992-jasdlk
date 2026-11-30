@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.273957,31.507968],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"08527d96-73ab-4afe-aaaa-79a97fa7210e","INCIDENT_ID":21751,"MetersRestored":0,"OBJECTID":1,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1796050962000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796061762000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.273957,31.507968],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"3edf6a2f-946d-4404-a911-3c04ce50f958","INCIDENT_ID":21751,"MetersRestored":0,"OBJECTID":2,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1796050962000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796061762000},"type":"Feature"},
+{"geometry":{"coordinates":[-109.630803,31.681198],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"8f88980f-9c0a-4b0d-a5c4-ad3cc78e6469","INCIDENT_ID":21752,"MetersRestored":0,"OBJECTID":1,"REGION":"Elfrida","STATUS":"Power Out","TIME_OUTAGE":1796056809000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796067609000},"type":"Feature"}
 ]}

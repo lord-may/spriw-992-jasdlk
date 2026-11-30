@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.999842,37.70121],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T08:44:50.097-08:00","outageName":"51906998","outagePoint":{"lat":37.70121037559075,"lng":-120.99984194214527},"outageRecID":"2026-11-30-0280","outageStartTime":"2026-11-30T08:44:45.857-08:00","outageWorkStatus":"","streetsAffected":["Spyres Way"],"verified":false},"type":"Feature"}
 ]}
