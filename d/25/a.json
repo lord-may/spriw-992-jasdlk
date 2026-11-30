@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.32554,39.646052],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage in the Vail, Aspen Court area to upgrade a transformer.","crewAssigned":true,"estimateTime":1796076000000,"id":"388318","nbrOut":7,"planned":false,"timeOff":1796068500000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.006715,39.343513],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for overhead maintenance in the Mountain Shadow area.","crewAssigned":true,"estimateTime":1796076000000,"id":"388321","nbrOut":16,"planned":false,"timeOff":1796072520000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.32554,39.646052],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage in the Vail, Aspen Court area to upgrade a transformer.","crewAssigned":true,"estimateTime":1796076000000,"id":"388318","nbrOut":7,"planned":false,"timeOff":1796068500000},"type":"Feature"}
 ]}
