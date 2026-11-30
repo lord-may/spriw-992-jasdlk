@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.32554,39.646052],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage in the Vail, Aspen Court area to upgrade a transformer.","crewAssigned":true,"estimateTime":1796076000000,"id":"388318","nbrOut":7,"planned":false,"timeOff":1796068500000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.000139,39.341068],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for overhead maintenance in the Lazy Glen area.","crewAssigned":true,"id":"388480","nbrOut":6,"planned":false,"timeOff":1796069454000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.32554,39.646052],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage in the Vail, Aspen Court area to upgrade a transformer.","crewAssigned":true,"estimateTime":1796076000000,"id":"388318","nbrOut":7,"planned":false,"timeOff":1796068500000},"type":"Feature"}
 ]}
