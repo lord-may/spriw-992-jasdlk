@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.8311,46.976101],"type":"Point"},"properties":{"comment":"Equipment damage will require additional repair time. We are working to restore service as soon as possible.","id":"195803","nbrOut":3,"planned":false,"timeOff":1795992723492},"type":"Feature"}
+{"geometry":{"coordinates":[-123.8311,46.976101],"type":"Point"},"properties":{"comment":"Equipment damage will require additional repair time. We are working to restore service as soon as possible.","id":"195803","nbrOut":3,"planned":false,"timeOff":1795992723492},"type":"Feature"},
+{"geometry":{"coordinates":[-123.496576,46.98359],"type":"Point"},"properties":{"id":"195805","nbrOut":1,"planned":false,"timeOff":1796006546000},"type":"Feature"}
 ]}
