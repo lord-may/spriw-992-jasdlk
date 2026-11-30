@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.614465,47.321458],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-30T06:49:53.367-08:00","outageName":"0788737","outagePoint":{"lat":47.32145794048586,"lng":-122.61446497730982},"outageRecID":"2026-11-30-0512","outageStartTime":"2026-11-30T06:49:29-08:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
