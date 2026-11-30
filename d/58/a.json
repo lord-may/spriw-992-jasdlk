@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-117.641178,47.847984],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"528989","nbrOut":1,"planned":false,"timeOff":1796007040873},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-117.649873,47.844319],[-117.641178,47.847984],[-117.641205,47.848183],[-117.648229,47.84875],[-117.650143,47.846507],[-117.65043,47.844934],[-117.649873,47.844319]]],"type":"Polygon"},{"coordinates":[-117.646783,47.846953],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause Being Investigated","comment":"ASR en route - Inland Power is aware of an outage in your area. Once on site, we will update you on restoration efforts.\n\nThank you for your patience and understanding.","crewAssigned":true,"id":"528993","lifeCycleStatus":"Crew Assigned","nbrOut":9,"planned":false,"timeOff":1796006581000},"type":"Feature"}
 ]}
