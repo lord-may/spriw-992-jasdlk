@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.892567,47.403986],"type":"Point"},"properties":{"cause":"220 UG Cable Fault","crewAssigned":true,"id":"369370","nbrOut":5,"timeOff":1795986341000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.892567,47.403986],"type":"Point"},"properties":{"cause":"220 UG Cable Fault","crewAssigned":true,"id":"369370","nbrOut":5,"timeOff":1795986341000},"type":"Feature"},
+{"geometry":{"coordinates":[-123.019778,47.228298],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369371","nbrOut":1,"timeOff":1796002713564},"type":"Feature"},
+{"geometry":{"coordinates":[-123.019769,47.22784],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369372","nbrOut":1,"timeOff":1796002903773},"type":"Feature"}
 ]}
