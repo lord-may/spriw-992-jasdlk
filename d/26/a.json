@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-107.808461,38.39516],[-107.803413,38.396561],[-107.803538,38.398138],[-107.808659,38.398715],[-107.809916,38.397166],[-107.811012,38.395322],[-107.810878,38.395174],[-107.808461,38.39516]]],"type":"Polygon"},{"coordinates":[-107.807195,38.396913],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Planned-Maintenance","comment":"There will be a planned outage in your area, thank you for your patience.\n\nDate: 12/1/2026\nTime: 09:00:00\nEstimated Duration: 8.5 Hours","crewAssigned":true,"estimateTime":1796171400000,"id":"253177","nbrOut":11,"planned":true,"timeOff":1796140800000},"type":"Feature"},
 {"geometry":{"coordinates":[-107.5756,38.697428],"type":"Point"},"properties":{"cause":"Planned-Maintenance","crewAssigned":true,"estimateTime":1796167800000,"id":"253239","nbrOut":1,"planned":false,"timeOff":1796159940070},"type":"Feature"}
 ]}
