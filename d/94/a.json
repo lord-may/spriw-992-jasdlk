@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-147.361417,64.749086],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":44,"customersOutNow":44,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T11:02:25.987-09:00","outageName":"HPS R1 FUS_2559","outagePoint":{"lat":64.74908618860938,"lng":-147.36141688016542},"outageRecID":"2026-12-01-0001","outageStartTime":"2026-12-01T10:58:18-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
