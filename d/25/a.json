@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-107.312618,39.4137],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for overhead maintenance in the Sunlight Ski area.","crewAssigned":true,"estimateTime":1796151600000,"id":"388483","nbrOut":53,"planned":false,"timeOff":1796144100000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.640193,39.655341],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"id":"388486","nbrOut":1,"planned":false,"timeOff":1796140417000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.655613,39.521779],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"id":"388488","nbrOut":1,"planned":false,"timeOff":1796147787000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.640193,39.655341],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"id":"388486","nbrOut":1,"planned":false,"timeOff":1796140417000},"type":"Feature"}
 ]}
