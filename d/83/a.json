@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.775091,40.830196],"type":"Point"},"properties":{"CAUSEDESC":"Pole-mounted Equipment Failure","ERTDATETIME":null,"EVENTID":"1872040","LATITUDE":40.8301955,"LONGITUDE":-115.7750911,"NUMCUSTDEENERGIZED":8,"STARTDATETIME":"12/01/2026 03:19:53 AM","XCORD":1979271,"YCORD":14831461},"type":"Feature"},
-{"geometry":{"coordinates":[-115.778051,40.828871],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1872060","LATITUDE":40.8288705,"LONGITUDE":-115.7780506,"NUMCUSTDEENERGIZED":8,"STARTDATETIME":"12/01/2026 05:36:25 AM","XCORD":1978459,"YCORD":14830967},"type":"Feature"}
+{"geometry":{"coordinates":[-115.778003,40.82853],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1872060","LATITUDE":40.8285295,"LONGITUDE":-115.7780027,"NUMCUSTDEENERGIZED":16,"STARTDATETIME":"12/01/2026 05:36:25 AM","XCORD":1978474,"YCORD":14830843},"type":"Feature"}
 ]}
