@@ -11,5 +11,7 @@
 {"geometry":{"coordinates":[-122.746969,45.537904],"type":"Point"},"properties":{"eventId":"2539289","lat":"45.53790414","long":"-122.74696913","totalCustomersImpacted":2},"type":"Feature"},
 {"geometry":{"coordinates":[-122.648102,44.917781],"type":"Point"},"properties":{"eventId":"2539292","lat":"44.91778124","long":"-122.64810155","totalCustomersImpacted":1},"type":"Feature"},
 {"geometry":{"coordinates":[-122.86693,45.155791],"type":"Point"},"properties":{"eventId":"2539460","lat":"45.15579079","long":"-122.86693047","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-122.93687,45.361359],"type":"Point"},"properties":{"eventId":"2539545","lat":"45.36135929","long":"-122.93687049","totalCustomersImpacted":1},"type":"Feature"}
+{"geometry":{"coordinates":[-122.93687,45.361359],"type":"Point"},"properties":{"eventId":"2539545","lat":"45.36135929","long":"-122.93687049","totalCustomersImpacted":1},"type":"Feature"},
+{"geometry":{"coordinates":[-122.962853,45.522436],"type":"Point"},"properties":{"eventId":"2539696","lat":"45.52243559","long":"-122.96285324","totalCustomersImpacted":1},"type":"Feature"},
+{"geometry":{"coordinates":[-122.893236,45.602727],"type":"Point"},"properties":{"eventId":"2539697","lat":"45.60272723","long":"-122.89323649","totalCustomersImpacted":3},"type":"Feature"}
 ]}
