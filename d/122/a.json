@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-109.524257,31.891268],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"b0334c6c-0b3a-4b24-aa89-d7a7b1694d35","INCIDENT_ID":21762,"MetersRestored":0,"OBJECTID":2,"REGION":"Elfrida","STATUS":"Power Out","TIME_OUTAGE":1796203155000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796213955000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.692949,32.021842],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"14bb34dd-988e-4244-b380-d29617167f71","INCIDENT_ID":21764,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1796226907000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796237707000},"type":"Feature"}
+
 ]}
