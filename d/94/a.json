@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-148.065668,64.796214],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T09:50:46-09:00","outageName":"ETS R1 SER_10005491","outagePoint":{"lat":64.7962139940169,"lng":-148.06566832392647},"outageRecID":"2026-12-02-0010","outageStartTime":"2026-12-02T09:45:56-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}

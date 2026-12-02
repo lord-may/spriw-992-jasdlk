@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.824249,39.187757],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Aspen, Juan St. area.","crewAssigned":true,"estimateTime":1796241600000,"id":"388476","nbrOut":2,"planned":true,"timeOff":1796235900000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.090348,39.403643],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for overhead maintenance in the El Jebel area.","crewAssigned":true,"estimateTime":1796241600000,"id":"388505","nbrOut":2,"planned":false,"timeOff":1796234400000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.824249,39.187757],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Aspen, Juan St. area.","crewAssigned":true,"estimateTime":1796241600000,"id":"388476","nbrOut":2,"planned":true,"timeOff":1796235900000},"type":"Feature"}
 ]}
