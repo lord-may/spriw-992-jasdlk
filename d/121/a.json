@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-115.569615,32.779379],[-115.561246,32.779776],[-115.56159,32.789806],[-115.569701,32.789517],[-115.569615,32.779379]]],"type":"Polygon"},"properties":{"Area":"Addresses Affected: 2","Circuit":"","CityID":7964,"CityName":"El Centro","CustomerAffected":"","OutageLatitude":32.7842858343561,"OutageLongitude":-115.56545200049,"OutageReportInfo":"Outage in the city of El Centro. No estimated time of restoration. Please Check back for updates.","Outagedate":"12/01/26 05:00 PM","OutagedateDB":"2026-12-01T17:00:00","RestorationTime":"","Restorationdate":"","RestorationdateDB":null,"STATUS":"Unresolved","ServiceTypeID":1,"Title":"Power Outage","ZipCode":"92243"},"type":"Feature"}
 ]}
