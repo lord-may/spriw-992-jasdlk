@@ -3,5 +3,6 @@
 {"geometry":{"coordinates":[-111.058826,32.42799],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1796185861000,"id":"390720","lifeCycleStatus":"Line Crews Assigned","nbrOut":1,"planned":false,"timeOff":1796171461212},"type":"Feature"},
 {"geometry":{"coordinates":[-111.062402,32.42479],"type":"Point"},"properties":{"cause":"30 MATERIAL OR EQUIPMENT FAULT","id":"390722","nbrOut":4,"planned":true,"timeOff":1796177163000},"type":"Feature"},
 {"geometry":{"coordinates":[-111.088947,32.402783],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1796208068000,"id":"390729","lifeCycleStatus":"Line Crews Assigned","nbrOut":98,"planned":false,"timeOff":1796193668000},"type":"Feature"},
-{"geometry":{"coordinates":[-111.072211,32.388636],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390730","nbrOut":1,"planned":false,"timeOff":1796198098000},"type":"Feature"}
+{"geometry":{"coordinates":[-111.072211,32.388636],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390730","nbrOut":1,"planned":false,"timeOff":1796198098000},"type":"Feature"},
+{"geometry":{"coordinates":[-111.056392,32.423789],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390731","nbrOut":1,"planned":false,"timeOff":1796204681000},"type":"Feature"}
 ]}
