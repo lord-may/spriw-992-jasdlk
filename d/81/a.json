@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.022013,37.677102],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T15:22:38.25-08:00","outageName":"51826280","outagePoint":{"lat":37.67710216846635,"lng":-121.02201304073579},"outageRecID":"2026-12-02-0010","outageStartTime":"2026-12-02T15:22:33.197-08:00","outageWorkStatus":"","streetsAffected":["Carver Road"],"verified":false},"type":"Feature"}
 ]}
