@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.856889,37.659734],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T18:28:51.73-08:00","outageName":"51884707","outagePoint":{"lat":37.65973417014509,"lng":-120.85688929268424},"outageRecID":"2026-12-01-0003","outageStartTime":"2026-12-01T18:23:57.647-08:00","outageWorkStatus":"Crew in Route","streetsAffected":["Dusty Lane"],"verified":false},"type":"Feature"}
 ]}
