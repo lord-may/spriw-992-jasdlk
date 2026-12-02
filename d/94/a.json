@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-147.764841,64.812133],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T08:55:38-09:00","outageName":"PGS R3 TRA_319110","outagePoint":{"lat":64.8121334451204,"lng":-147.76484125100876},"outageRecID":"2026-12-02-0009","outageStartTime":"2026-12-02T08:50:54-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
