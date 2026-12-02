@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.634692,38.265634],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Pueblo South","outageStepOffTime":"2026-12-02T18:17:58Z","publishedEtr":"2026-12-02T20:08:01Z"},"geoJSONPolygon":null,"id":"6b1060d9d782ad7fa5174fd1","lat":38.26563411,"lon":-104.6346917,"serviceType":"Electric"},"type":"Feature"},
-{"geometry":{"coordinates":[-104.821527,41.114099],"type":"Point"},"properties":{"currentAffected":9,"fieldValues":{"currentAffected":"9","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne South","outageStepOffTime":"2026-12-02T19:22:46Z","publishedEtr":"2026-12-02T21:22:02Z"},"geoJSONPolygon":null,"id":"6b107232d782ad7fa5177234","lat":41.1140993,"lon":-104.8215273,"serviceType":"Electric"},"type":"Feature"}
+
 ]}
