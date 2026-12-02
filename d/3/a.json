@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.32041,47.73893],"type":"Point"},"properties":{"cause":"Planned Outage","city":"North Seattle","etrTime":1796239800000,"id":2262906,"identifier":"227182","lastUpdatedTime":1796222643000,"latitude":47.73893,"longitude":-122.32041,"numPeople":5,"polygons":{"hasM":false,"hasZ":false,"rings":[[[-122.31994,47.73895],[-122.32033,47.73833],[-122.32049,47.73825],[-122.32067,47.73828],[-122.32078,47.73837],[-122.32084,47.7385],[-122.3209,47.73908],[-122.32087,47.73939],[-122.32076,47.73951],[-122.32059,47.73956],[-122.32007,47.73939],[-122.31997,47.73932],[-122.3199,47.73919],[-122.3199,47.73907]]],"spatialReference":{"latestWkid":4326,"wkid":4326},"type":"polygon"},"startTime":1796222422000,"state":"WA","title":"Planned Outage","type":"PLANNED_OUTAGE"},"type":"Feature"}
 ]}
