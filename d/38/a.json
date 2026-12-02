@@ -2,5 +2,6 @@
 {"geometry":{"coordinates":[-111.251156,32.313788],"type":"Point"},"properties":{"cause":"10 CONSTRUCTION","estimateTime":1795114800000,"id":"390417","nbrOut":1,"planned":true,"timeOff":1795099244000},"type":"Feature"},
 {"geometry":{"coordinates":[-111.058826,32.42799],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1796185861000,"id":"390720","lifeCycleStatus":"Line Crews Assigned","nbrOut":1,"planned":false,"timeOff":1796171461212},"type":"Feature"},
 {"geometry":{"coordinates":[-111.056392,32.423789],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390732","nbrOut":1,"planned":false,"timeOff":1796208598000},"type":"Feature"},
-{"geometry":{"coordinates":[-111.089603,32.39293],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390737","nbrOut":1,"planned":false,"timeOff":1796211750000},"type":"Feature"}
+{"geometry":{"coordinates":[-111.089603,32.39293],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390737","nbrOut":1,"planned":false,"timeOff":1796211750000},"type":"Feature"},
+{"geometry":{"coordinates":[-111.058916,32.42432],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390738","nbrOut":1,"planned":false,"timeOff":1796219082000},"type":"Feature"}
 ]}
