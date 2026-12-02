@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.815329,39.185975],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground maintenance in the Aspen area.","crewAssigned":true,"estimateTime":1796234400000,"id":"388475","nbrOut":6,"planned":true,"timeOff":1796226900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.988218,39.332424],"type":"Point"},"properties":{"crewAssigned":false,"id":"388507","nbrOut":1,"planned":false,"timeOff":1796226347000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.815329,39.185975],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground maintenance in the Aspen area.","crewAssigned":true,"estimateTime":1796234400000,"id":"388475","nbrOut":6,"planned":false,"timeOff":1796228220000},"type":"Feature"}
 ]}
