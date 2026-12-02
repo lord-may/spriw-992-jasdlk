@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-115.989698,36.136849],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T11:19:27.177-08:00","outageName":"5557D0083","outagePoint":{"lat":36.136848727334524,"lng":-115.98969791670706},"outageRecID":"2026-12-02-0032","outageStartTime":"2026-12-02T11:13:22-08:00","outageWorkStatus":"Crew in Route","streetsAffected":["E BANK"],"verified":false},"type":"Feature"}
 ]}
