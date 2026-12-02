@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-123.228478,44.663047],"type":"Point"},"properties":{"cause":"Construction of Work Orders","code":"10","crewAssigned":true,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-02T12:30:11-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-02T09:11:01.133-08:00","outageName":"","outagePoint":{"lat":44.66304703023032,"lng":-123.22847821804632},"outageRecID":"2026-12-02-0050","outageStartTime":"2026-12-02T09:07:57-08:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
