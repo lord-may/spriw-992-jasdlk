@@ -7,6 +7,5 @@
 {"geometry":{"coordinates":[-111.112052,32.176733],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390753","nbrOut":1,"planned":true,"timeOff":1796320131000},"type":"Feature"},
 {"geometry":{"coordinates":[-111.071915,32.127647],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390755","nbrOut":3,"planned":false,"timeOff":1796320308000},"type":"Feature"},
 {"geometry":{"coordinates":[-110.891686,32.537542],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390756","nbrOut":1,"planned":false,"timeOff":1796321607000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.988641,31.918475],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390758","nbrOut":6,"planned":false,"timeOff":1796321921000},"type":"Feature"},
-{"geometry":{"coordinates":[-111.072193,32.126871],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390759","nbrOut":1,"planned":false,"timeOff":1796321931000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.988641,31.918475],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1796332721000,"id":"390758","lifeCycleStatus":"Line Crews Enroute to outage","nbrOut":6,"planned":false,"timeOff":1796321921000},"type":"Feature"}
 ]}
