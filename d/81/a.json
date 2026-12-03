@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.059319,37.692139],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T15:28:16.003-08:00","outageName":"51811951","outagePoint":{"lat":37.69213942466143,"lng":-121.05931860065974},"outageRecID":"2026-12-03-0016","outageStartTime":"2026-12-03T15:28:14.847-08:00","outageWorkStatus":"","streetsAffected":["Vintage Drive"],"verified":false},"type":"Feature"}
 ]}
