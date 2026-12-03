@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-119.232,45.754],"type":"Point"},"properties":{"cause":"Vehicle Accident","crewStatus":"Crews Notified","custOut":26,"etr":"Before 02:00 AM on 12/03","icon":"standard","latitude":45.754,"longitude":-119.232,"outCount":1,"reported":"10:00 PM on 12/02","zip":"97875"},"type":"Feature"}
+{"geometry":{"coordinates":[-122.215,43.26],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 05:00 AM on 12/03","icon":"standard","latitude":43.26,"longitude":-122.215,"outCount":1,"reported":"01:57 AM on 12/03","zip":"97731"},"type":"Feature"},
+{"geometry":{"coordinates":[-119.232,45.754],"type":"Point"},"properties":{"cause":"Vehicle Accident","crewStatus":"Crews Notified","custOut":26,"etr":"Before 04:00 AM on 12/03","icon":"standard","latitude":45.754,"longitude":-119.232,"outCount":1,"reported":"10:00 PM on 12/02","zip":"97875"},"type":"Feature"}
 ]}
