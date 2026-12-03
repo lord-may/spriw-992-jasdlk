@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-104.70653,38.88562],[-104.70628,38.88578],[-104.70629,38.88604],[-104.70652,38.88619],[-104.70678,38.88617],[-104.70701,38.88611],[-104.70701,38.88566],[-104.70653,38.88562]]],"type":"Polygon"},{"coordinates":[-104.70666,38.8859],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Other","es-US":"Otra","orig":"EA2008"},"cluster":false,"comments":{"EN-US":"We are aware that your power is out and a service crew is enroute.","es-US":"Recibimos un reporte sobre el corte de energía eléctrica en su zona y una cuadrilla de servicio está en camino.","orig":"EA3002"},"crew_icon":true,"crew_status":{"EN-US":"Enroute","es-US":"En camino","orig":"EA1002"},"cust_a":{"val":8},"etr":"2026-12-03T22:35:47Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-03T18:42:43Z","title":"Area Outage"},"type":"Feature"}
+
 ]}
