@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.412975,38.596614],"type":"Point"},"properties":{"AFFECTEDAREA":"Arden","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"1","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Not yet known","EVENTNUMBER":"J26120300025","OUTAGEBEGINTIME":"Today at  7:32 AM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"10 - OUTAGE REPORTED","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.412974768869","Y_COORD":"38.5966143164709","name":"1","style":"Style3"},"type":"Feature"},
+{"geometry":{"coordinates":[-121.524691,38.490248],"type":"Point"},"properties":{"AFFECTEDAREA":"Pocket/Greenhaven","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"43","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Today at  9:00 AM","EVENTNUMBER":"J26120300026","OUTAGEBEGINTIME":"Today at  7:42 AM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"20 - ASSESSING","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.524690608449","Y_COORD":"38.4902479583853","name":"43","style":"Style3"},"type":"Feature"}
 ]}
