@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-116.58712,36.575257],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T22:15:27.833-08:00","outageName":"5052D4199","outagePoint":{"lat":36.57525704170386,"lng":-116.58712020202942},"outageRecID":"2026-12-02-0043","outageStartTime":"2026-12-02T22:09:06-08:00","outageWorkStatus":"","streetsAffected":["N QUAIL"],"verified":false},"type":"Feature"}
 ]}
