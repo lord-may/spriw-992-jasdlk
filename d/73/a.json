@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-116.123887,46.457862],[-116.122369,46.473851],[-116.132897,46.483235],[-116.154879,46.487447],[-116.164922,46.480587],[-116.177211,46.468121],[-116.158526,46.460455],[-116.123887,46.457862]]],"type":"Polygon"},{"coordinates":[-116.146794,46.471623],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Scheduled","comment":"SCHEDULED OUTAGE AT 246 63-32A ON 12/3/26 FROM 10AM TO 12PM FOR CREW TO INSTALL FUSED CUTOUTS.","crewAssigned":true,"estimateTime":1796328000000,"id":"324413","nbrOut":81,"planned":false,"timeOff":1796320809000},"type":"Feature"}
+
 ]}
