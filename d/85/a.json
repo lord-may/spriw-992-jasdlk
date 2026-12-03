@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-122.911126,46.272856],[-122.911117,46.273142],[-122.911585,46.273155],[-122.911126,46.272856]]],"type":"Polygon"},{"coordinates":[-122.91127,46.273049],"type":"Point"}],"type":"GeometryCollection"},"properties":{"causeGroup":"Planned Outage","crewAssigned":true,"estimateTime":1796335200000,"id":"292292","nbrOut":3,"timeOff":1796315400000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.074251,46.196925],"type":"Point"},"properties":{"causeGroup":"Planned Outage","crewAssigned":true,"estimateTime":1796337000000,"id":"292296","nbrOut":2,"timeOff":1796329800000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.145479,46.194028],"type":"Point"},"properties":{"causeGroup":"Planned Outage","crewAssigned":true,"estimateTime":1796340600000,"id":"292297","nbrOut":2,"timeOff":1796333400000},"type":"Feature"}
 ]}
