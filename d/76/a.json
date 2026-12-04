@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Canon City","outageStepOffTime":"2026-12-04T15:23:08Z","publishedEtr":"2026-12-04T17:23:12Z"},"geoJSONPolygon":null,"id":"6b12dae0d782ad7fa5194318","lat":null,"lon":null,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-105.021904,38.441398],"type":"Point"},"properties":{"currentAffected":7,"fieldValues":{"currentAffected":"7","energizationStatus":"Predicted","geographicAorIDs":"Canon City","outageStepOffTime":"2026-12-04T17:54:54Z","publishedEtr":"2026-12-04T20:03:50Z"},"geoJSONPolygon":null,"id":"6b130086d782ad7fa5197482","lat":38.4413978,"lon":-105.0219037,"serviceType":"Electric"},"type":"Feature"}
 ]}
