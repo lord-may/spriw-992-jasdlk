@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.712906,45.816208],"type":"Point"},"properties":{"affectedCustomerCount":3,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-04T13:00:00.000-08:00","key":"41976","lat":45.816208,"lon":-122.712906,"reported":"2026-12-04T08:39:00.000-08:00","status":null},"type":"Feature"},
+{"geometry":{"coordinates":[-122.5688,45.614372],"type":"Point"},"properties":{"affectedCustomerCount":9,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-04T12:00:00.000-08:00","key":"41977","lat":45.614372,"lon":-122.5688,"reported":"2026-12-04T08:52:00.000-08:00","status":null},"type":"Feature"}
 ]}
