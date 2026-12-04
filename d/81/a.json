@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.975057,37.691553],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-03T22:18:57.22-08:00","outageName":"51837089","outagePoint":{"lat":37.691553382591,"lng":-120.97505740764905},"outageRecID":"2026-12-03-0022","outageStartTime":"2026-12-03T22:18:50.783-08:00","outageWorkStatus":"","streetsAffected":["Sylvan Meadows Drive"],"verified":false},"type":"Feature"}
 ]}
