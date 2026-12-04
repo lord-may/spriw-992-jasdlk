@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.267568,40.63345],"type":"Point"},"properties":{"id":"215284","nbrOut":8,"planned":false,"timeOff":1796288368000},"type":"Feature"},
-{"geometry":{"coordinates":[-115.303267,40.563605],"type":"Point"},"properties":{"id":"215286","nbrOut":5,"planned":false,"timeOff":1796288368000},"type":"Feature"},
 {"geometry":{"coordinates":[-115.145838,41.312816],"type":"Point"},"properties":{"id":"215303","nbrOut":1,"planned":false,"timeOff":1796401198000},"type":"Feature"},
 {"geometry":{"coordinates":[-115.153446,41.307411],"type":"Point"},"properties":{"id":"215304","nbrOut":1,"planned":false,"timeOff":1796401198000},"type":"Feature"},
 {"geometry":{"coordinates":[-114.977619,41.113261],"type":"Point"},"properties":{"id":"215332","nbrOut":78,"planned":false,"timeOff":1796406798000},"type":"Feature"},
@@ -13,5 +11,7 @@
 {"geometry":{"coordinates":[-114.964486,41.10857],"type":"Point"},"properties":{"id":"215344","nbrOut":1,"planned":false,"timeOff":1796409360000},"type":"Feature"},
 {"geometry":{"coordinates":[-115.385733,41.02576],"type":"Point"},"properties":{"id":"215345","nbrOut":1,"planned":false,"timeOff":1796409652000},"type":"Feature"},
 {"geometry":{"coordinates":[-115.381412,41.020467],"type":"Point"},"properties":{"id":"215347","nbrOut":1,"planned":false,"timeOff":1796409652000},"type":"Feature"},
-{"geometry":{"coordinates":[-115.656359,40.473326],"type":"Point"},"properties":{"id":"215350","nbrOut":78,"planned":false,"timeOff":1796407098000},"type":"Feature"}
+{"geometry":{"coordinates":[-115.656359,40.473326],"type":"Point"},"properties":{"id":"215350","nbrOut":78,"planned":false,"timeOff":1796407098000},"type":"Feature"},
+{"geometry":{"coordinates":[-114.963614,41.10943],"type":"Point"},"properties":{"id":"215351","nbrOut":1,"planned":false,"timeOff":1796411332000},"type":"Feature"},
+{"geometry":{"coordinates":[-115.272823,41.080983],"type":"Point"},"properties":{"id":"215357","nbrOut":18,"planned":false,"timeOff":1796411997000},"type":"Feature"}
 ]}
