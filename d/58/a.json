@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-117.365682,47.967057],"type":"Point"},"properties":{"cause":"Grid Hardening / Preventative Maint.","comment":"12/04/26: Scheduled outage for Inland Crews to complete maintenance, Thank you for your patience and understanding.","crewAssigned":true,"estimateTime":1796421600000,"id":"529225","lifeCycleStatus":"Planned","nbrOut":1,"planned":true,"timeOff":1796403600000},"type":"Feature"},
-{"geometry":{"coordinates":[-117.648724,47.735616],"type":"Point"},"properties":{"cause":"Grid Hardening / Preventative Maint.","crewAssigned":true,"id":"529260","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1796417031050},"type":"Feature"}
+{"geometry":{"coordinates":[-117.428358,48.017982],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"529261","nbrOut":1,"planned":false,"timeOff":1796419434000},"type":"Feature"}
 ]}
