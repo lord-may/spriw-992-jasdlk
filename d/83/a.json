@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-115.1502,36.041914],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1873193","LATITUDE":36.041914,"LONGITUDE":-115.1502005,"NUMCUSTDEENERGIZED":10,"STARTDATETIME":"12/03/2026 12:20:37 PM","XCORD":2187135,"YCORD":13091143},"type":"Feature"},
-{"geometry":{"coordinates":[-117.737519,40.80025],"type":"Point"},"properties":{"CAUSEDESC":"Pole-mounted Equipment Failure","ERTDATETIME":null,"EVENTID":"1873205","LATITUDE":40.8002497,"LONGITUDE":-117.7375192,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/03/2026 03:15:51 PM","XCORD":1436307,"YCORD":14819045},"type":"Feature"},
 {"geometry":{"coordinates":[-116.997054,40.666765],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1873212","LATITUDE":40.6667646,"LONGITUDE":-116.9970536,"NUMCUSTDEENERGIZED":14,"STARTDATETIME":"12/03/2026 05:26:53 PM","XCORD":1641237,"YCORD":14769573},"type":"Feature"},
 {"geometry":{"coordinates":[-116.995132,40.654782],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1873213","LATITUDE":40.6547816,"LONGITUDE":-116.9951325,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/03/2026 05:27:31 PM","XCORD":1641770,"YCORD":14765209},"type":"Feature"}
 ]}
