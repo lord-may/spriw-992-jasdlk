@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.629834,60.917129],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"JEFF GILBERT","CUSTOMERS_AFFECTED":"112","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.917129","LONGITUDE":"-149.629834","OUTAGE_START":"12/03/2026 09:29","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.860822,61.217325],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"_LINEWORKS","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"S3F112","LATITUDE":"61.217325","LONGITUDE":"-149.860822","OUTAGE_START":"12/03/2026 12:58","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.629834,60.917129],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"JEFF GILBERT","CUSTOMERS_AFFECTED":"112","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.917129","LONGITUDE":"-149.629834","OUTAGE_START":"12/03/2026 09:29","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"}
 ]}
