@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-120.733,46.693],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":4152,"etr":"Before 04:30 AM on 12/04","icon":"standard","latitude":46.693,"longitude":-120.733,"outCount":4,"reported":"10:05 PM on 12/03","zip":"98937, 98923, 98947, 98908"},"type":"Feature"}
+{"geometry":{"coordinates":[-120.733,46.693],"type":"Point"},"properties":{"cause":"Planned Maintenance","crewStatus":"Crews Notified","custOut":4152,"etr":"Before 04:00 AM on 12/04","icon":"planned","latitude":46.693,"longitude":-120.733,"outCount":4,"reported":"10:05 PM on 12/03","zip":"98937, 98923, 98947, 98908"},"type":"Feature"},
+{"geometry":{"coordinates":[-120.371,46.55],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 04:30 AM on 12/04","icon":"standard","latitude":46.55,"longitude":-120.371,"outCount":1,"reported":"10:28 PM on 12/03","zip":"98936"},"type":"Feature"}
 ]}
