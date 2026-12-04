@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.422264,45.916206],"type":"Point"},"properties":{"affectedCustomerCount":1,"cause":"Equipment problem","estimatedRestoration":"2026-12-04T14:00:00.000-08:00","key":"41978","lat":45.916206,"lon":-122.422264,"reported":"2026-12-04T08:14:00.000-08:00","status":null},"type":"Feature"},
-{"geometry":{"coordinates":[-122.5688,45.614372],"type":"Point"},"properties":{"affectedCustomerCount":9,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-04T13:00:00.000-08:00","key":"41977","lat":45.614372,"lon":-122.5688,"reported":"2026-12-04T08:52:00.000-08:00","status":null},"type":"Feature"},
-{"geometry":{"coordinates":[-122.727066,45.889107],"type":"Point"},"properties":{"affectedCustomerCount":1,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-04T14:00:00.000-08:00","key":"41980","lat":45.889107,"lon":-122.727066,"reported":"2026-12-04T09:44:00.000-08:00","status":null},"type":"Feature"}
+{"geometry":{"coordinates":[-122.5688,45.614372],"type":"Point"},"properties":{"affectedCustomerCount":9,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-04T14:00:00.000-08:00","key":"41977","lat":45.614372,"lon":-122.5688,"reported":"2026-12-04T08:52:00.000-08:00","status":null},"type":"Feature"}
 ]}
