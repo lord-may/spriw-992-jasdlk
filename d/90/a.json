@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.119212,47.246333],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369666","nbrOut":1,"timeOff":1796433314000},"type":"Feature"}
+{"geometry":{"coordinates":[-123.119212,47.246333],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369666","nbrOut":1,"timeOff":1796433314000},"type":"Feature"}
 ]}
