@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.12,42.864],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":16,"etr":"Before 12:30 AM on 12/06","icon":"standard","latitude":42.864,"longitude":-106.12,"outCount":1,"reported":"03:24 PM on 12/05","zip":"82636"},"type":"Feature"},
-{"geometry":{"coordinates":[-105.907,42.869],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 11:30 PM on 12/05","icon":"standard","latitude":42.869,"longitude":-105.907,"outCount":1,"reported":"08:26 PM on 12/05","zip":"82637"},"type":"Feature"}
+{"geometry":{"coordinates":[-105.907,42.869],"type":"Point"},"properties":{"cause":"Wildlife","crewStatus":"Crews Notified","custOut":1,"etr":"Before 08:00 PM on 12/06","icon":"standard","latitude":42.869,"longitude":-105.907,"outCount":1,"reported":"07:31 PM on 12/05","zip":"82637"},"type":"Feature"}
 ]}
