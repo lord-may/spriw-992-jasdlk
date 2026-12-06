@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-122.667,45.597],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 08:00 AM on 12/06","icon":"standard","latitude":45.597,"longitude":-122.667,"outCount":1,"reported":"04:49 AM on 12/06","zip":"97211"},"type":"Feature"},
 {"geometry":{"coordinates":[-123.047,43.804],"type":"Point"},"properties":{"cause":"Damaged Equipment","crewStatus":"Crews Arrived","custOut":10,"etr":"Assessing","icon":"standard","latitude":43.804,"longitude":-123.047,"outCount":1,"reported":"11:42 PM on 12/05","zip":"97424"},"type":"Feature"}
 ]}
