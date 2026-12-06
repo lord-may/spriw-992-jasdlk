@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-116.872351,40.684103],"type":"Point"},"properties":{"CAUSEDESC":"Snow or Ice","ERTDATETIME":null,"EVENTID":"1873741","LATITUDE":40.6841029,"LONGITUDE":-116.8723508,"NUMCUSTDEENERGIZED":10,"STARTDATETIME":"12/04/2026 11:16:56 AM","XCORD":1675809,"YCORD":14775913},"type":"Feature"},
-{"geometry":{"coordinates":[-117.578228,41.024194],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1874021","LATITUDE":41.0241938,"LONGITUDE":-117.5782285,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/06/2026 08:02:32 AM","XCORD":1480931,"YCORD":14900275},"type":"Feature"},
-{"geometry":{"coordinates":[-115.098002,36.119897],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1874027","LATITUDE":36.119897,"LONGITUDE":-115.0980024,"NUMCUSTDEENERGIZED":8,"STARTDATETIME":"12/06/2026 08:57:54 AM","XCORD":2202009,"YCORD":13119823},"type":"Feature"}
+{"geometry":{"coordinates":[-117.578228,41.024194],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1874021","LATITUDE":41.0241938,"LONGITUDE":-117.5782285,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/06/2026 08:02:32 AM","XCORD":1480931,"YCORD":14900275},"type":"Feature"}
 ]}
