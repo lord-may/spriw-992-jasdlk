@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-109.668508,32.025302],"type":"Point"},"properties":{"CAUSE":"Equipment Failure","CUSTOMER_COUNT":1,"GlobalID":"564249ed-29de-4fc8-9626-844333414ad8","INCIDENT_ID":21773,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1796321643000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796332443000},"type":"Feature"}
+{"geometry":{"coordinates":[-109.668508,32.025302],"type":"Point"},"properties":{"CAUSE":"Equipment Failure","CUSTOMER_COUNT":1,"GlobalID":"db9dcbbd-34db-437b-8321-e51d959cf0af","INCIDENT_ID":21773,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1796321643000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1796332443000},"type":"Feature"}
 ]}
