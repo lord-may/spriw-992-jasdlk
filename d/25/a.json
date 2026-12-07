@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.39348,39.646619],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Potato Patch area.","crewAssigned":true,"estimateTime":1796666400000,"id":"388525","nbrOut":8,"planned":true,"timeOff":1796658900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.394549,39.646086],"type":"Point"},"properties":{"comment":"Planned power outage for underground electrical maintenance in the Potato Patch area.","crewAssigned":true,"estimateTime":1796666400000,"id":"388526","nbrOut":11,"planned":true,"timeOff":1796658900000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.394549,39.646086],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Potato Patch area.","crewAssigned":true,"estimateTime":1796666400000,"id":"388526","nbrOut":11,"planned":false,"timeOff":1796659555000},"type":"Feature"},
 {"geometry":{"coordinates":[-107.050346,39.725918],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"id":"388619","nbrOut":1,"planned":false,"timeOff":1796659033000},"type":"Feature"}
 ]}
