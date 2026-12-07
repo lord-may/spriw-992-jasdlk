@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.561798,47.281192],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-07T08:32:13.093-08:00","outageName":"0845495","outagePoint":{"lat":47.28119226677054,"lng":-122.56179763177455},"outageRecID":"2026-12-07-0046","outageStartTime":"2026-12-06T00:24:59-08:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
