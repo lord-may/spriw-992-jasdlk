@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-117.491959,47.528904],"type":"Point"},"properties":{"cause":"Grid Hardening / Preventative Maint.","comment":"Inland Power contract crews are on site performing scheduled maintenance.\nThank you for your patience and understanding.","crewAssigned":true,"id":"529297","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1796674556396},"type":"Feature"},
-{"geometry":{"coordinates":[-117.301228,47.924792],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"529300","nbrOut":1,"planned":false,"timeOff":1796679731000},"type":"Feature"}
+{"geometry":{"coordinates":[-117.491959,47.528904],"type":"Point"},"properties":{"cause":"Grid Hardening / Preventative Maint.","comment":"Inland Power contract crews are on site performing scheduled maintenance.\nThank you for your patience and understanding.","crewAssigned":true,"id":"529297","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1796674556396},"type":"Feature"}
 ]}
