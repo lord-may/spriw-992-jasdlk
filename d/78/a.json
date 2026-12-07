@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-155.980444,19.727766],"type":"Point"},"properties":{"affectedAreas":["Kealakehe"],"centerPoint":{"srid":4326,"x":-155.98044447428103,"y":19.72776573708309},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 02:05 PM HST","outageCause":"Unavailable","outageId":47716,"outageStartTime":"Today at 01:50 PM HST","outageStatus":1,"radius":0.0070710678118339225,"totalCustomersAffected":1},"type":"Feature"},
+{"geometry":{"coordinates":[-154.99722,19.51486],"type":"Point"},"properties":{"affectedAreas":["Pahoa"],"centerPoint":{"srid":4326,"x":-154.9972196702539,"y":19.51486046749179},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 02:05 PM HST","outageCause":"Unavailable","outageId":47717,"outageStartTime":"Today at 01:59 PM HST","outageStatus":1,"radius":0.007071067811914311,"totalCustomersAffected":1},"type":"Feature"}
 ]}
