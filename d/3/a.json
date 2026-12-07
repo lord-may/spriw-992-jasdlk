@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.24836,47.48385],"type":"Point"},"properties":{"cause":"Planned Outage","city":"South Seattle","etrTime":1798068240000,"id":2266441,"identifier":"227432","lastUpdatedTime":1796685962000,"latitude":47.48385,"longitude":-122.24836,"numPeople":1,"polygons":{"hasM":false,"hasZ":false,"rings":[[[-122.24819,47.48361],[-122.2483,47.48355],[-122.24842,47.48353],[-122.24854,47.48356],[-122.24866,47.48365],[-122.24873,47.48375],[-122.24875,47.48387],[-122.24873,47.48399],[-122.24866,47.48409],[-122.24852,47.48418],[-122.2484,47.48421],[-122.24828,47.48418],[-122.24815,47.48409],[-122.24808,47.48399],[-122.24805,47.48385],[-122.2481,47.48371]]],"spatialReference":{"latestWkid":4326,"wkid":4326},"type":"polygon"},"startTime":1796685776000,"state":"WA","status":"Dispatched","title":"Planned Outage","type":"PLANNED_OUTAGE"},"type":"Feature"}
 ]}
