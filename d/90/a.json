@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-123.08027,47.131007],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369790","nbrOut":1,"timeOff":1796755229000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.93194,47.248114],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"estimateTime":1796774400000,"id":"369801","nbrOut":176,"timeOff":1796758713000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.837438,47.41747],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369847","nbrOut":3,"timeOff":1796769874061},"type":"Feature"}
+{"geometry":{"coordinates":[-122.93194,47.248114],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"estimateTime":1796774400000,"id":"369801","nbrOut":176,"timeOff":1796758713000},"type":"Feature"}
 ]}
