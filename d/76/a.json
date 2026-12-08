@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.797411,41.202015],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne North","outageStepOffTime":"2026-12-08T17:33:17Z","publishedEtr":"2026-12-08T19:23:17Z"},"geoJSONPolygon":null,"id":"6b183f5dd782ad7fa51c0c0c","lat":41.20201533,"lon":-104.7974115,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-103.149916,44.037908],"type":"Point"},"properties":{"currentAffected":3,"fieldValues":{"currentAffected":"3","energizationStatus":"Partially Restored","geographicAorIDs":"Rapid City East","outageStepOffTime":"2026-12-08T18:14:21Z","publishedEtr":"2026-12-08T20:21:07Z"},"geoJSONPolygon":null,"id":"6b184cebd782ad7fa51c343f","lat":44.03790834,"lon":-103.1499163,"serviceType":"Electric"},"type":"Feature"}
 ]}
