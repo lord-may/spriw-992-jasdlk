@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-119.211056,46.591003],"type":"Point"},"properties":{"comment":"PLANNED OUTAGE-CONTRACT CREW","id":"203302","nbrOut":2,"planned":true,"timeOff":1796666529000},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-119.073613,46.667466],[-119.040888,46.681538],[-119.035965,46.72237],[-119.076218,46.733109],[-119.07718,46.733251],[-119.089774,46.726699],[-119.118996,46.702543],[-119.073613,46.667466]]],"type":"Polygon"},{"coordinates":[-119.072023,46.702032],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"LINEMAN IN ROUTE/INVESTIGATING","id":"203342","nbrOut":136,"planned":false,"timeOff":1796745777000},"type":"Feature"},
-{"geometry":{"coordinates":[-119.079749,46.698446],"type":"Point"},"properties":{"id":"203343","nbrOut":2,"planned":false,"timeOff":1796754263484},"type":"Feature"},
 {"geometry":{"coordinates":[-119.084411,46.66201],"type":"Point"},"properties":{"id":"203344","nbrOut":1,"planned":false,"timeOff":1796754983788},"type":"Feature"}
 ]}
