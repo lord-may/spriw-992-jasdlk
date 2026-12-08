@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-112.292908,33.601592],"type":"Point"},"properties":{"APSArea":"Metro Phoenix","Boundary":"Windsor Dr. to Oakmont Dr. and 108th Ave.","Cause":"Planned outage","City":"Sun City","Comments":"Scheduled maintenance or upgrades are being performed to improve reliability in the area.","MediaLink":null,"OBJECTID":13993,"Ticket":"7187100702","customers":9,"datastatus":"current","etr":1796746800000,"latLong":"33.601591978965_-112.2929079469","off":1796720520000,"outageimpact":"Medium","outagestatus":0,"outagetype":"Planned Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-111.911249,33.762398],"type":"Point"},"properties":{"APSArea":"Metro Phoenix","Boundary":"Milton Dr. to Mary Sharon Dr. and 78th St.","Cause":"Faulted cable","City":"Scottsdale","Comments":"Our crews are working to restore the outage caused by faulted cable.","MediaLink":null,"OBJECTID":13994,"Ticket":"7187100772","customers":7,"datastatus":"current","etr":1796745900000,"latLong":"33.762398125688_-111.9112493757","off":1796723880000,"outageimpact":"Medium","outagestatus":0,"outagetype":"Unplanned Outage"},"type":"Feature"}
+
 ]}
