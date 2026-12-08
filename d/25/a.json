@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.860792,39.215637],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"estimateTime":1796767200000,"id":"388491","nbrOut":1,"planned":true,"timeOff":1796745600000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.907986,39.475746],"type":"Point"},"properties":{"crewAssigned":false,"id":"388640","nbrOut":2,"planned":false,"timeOff":1796767543000},"type":"Feature"}
 ]}
