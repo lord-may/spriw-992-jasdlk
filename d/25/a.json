@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.860792,39.215637],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"estimateTime":1796767200000,"id":"388491","nbrOut":1,"planned":true,"timeOff":1796745600000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.08582,39.36572],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground electrical maintenance in the Westerly Lane area.","crewAssigned":true,"estimateTime":1796767200000,"id":"388556","nbrOut":2,"planned":false,"timeOff":1796759880000},"type":"Feature"},
 {"geometry":{"coordinates":[-107.005403,39.304466],"type":"Point"},"properties":{"cause":"Member Requested Outage","comment":"Planned power outage for underground electrical maintenance in the E.Sopris Crk area.","crewAssigned":true,"estimateTime":1796763600000,"id":"388631","nbrOut":4,"planned":false,"timeOff":1796760932000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.085443,39.366074],"type":"Point"},"properties":{"crewAssigned":false,"id":"388636","nbrOut":3,"planned":false,"timeOff":1796759857000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"}
 ]}
