@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.707865,47.175394],"type":"Point"},"properties":{"cause":"Scheduled Construction","id":"263773","nbrOut":2,"planned":true,"timeOff":1796751046000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.707865,47.175394],"type":"Point"},"properties":{"cause":"Scheduled Construction","id":"263773","nbrOut":2,"planned":true,"timeOff":1796751046000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.678849,47.166106],"type":"Point"},"properties":{"cause":"Scheduled Construction","estimateTime":1796860800000,"id":"263774","nbrOut":1,"planned":false,"timeOff":1796752420000},"type":"Feature"}
 ]}
