@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.893724,37.635556],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-08T05:33:27.67-08:00","outageName":"51884394","outagePoint":{"lat":37.63555592457072,"lng":-120.89372444398575},"outageRecID":"2026-12-08-0039","outageStartTime":"2026-12-08T05:33:23.31-08:00","outageWorkStatus":"","streetsAffected":["Leek Road"],"verified":false},"type":"Feature"}
 ]}
