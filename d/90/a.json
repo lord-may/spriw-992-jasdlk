@@ -2,8 +2,9 @@
 {"geometry":{"coordinates":[-123.08027,47.131007],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369790","nbrOut":1,"timeOff":1796755229000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.996736,47.205575],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369794","nbrOut":8,"timeOff":1796757945000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.337979,47.152551],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369797","nbrOut":25,"timeOff":1796758684000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.93194,47.248114],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"id":"369801","nbrOut":176,"timeOff":1796758713000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.93194,47.248114],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"estimateTime":1796774400000,"id":"369801","nbrOut":176,"timeOff":1796758713000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.846079,47.4164],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369809","nbrOut":69,"timeOff":1796759613000},"type":"Feature"},
-{"geometry":{"coordinates":[-123.111549,47.210689],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":false,"id":"369812","nbrOut":4,"timeOff":1796759757000},"type":"Feature"},
-{"geometry":{"coordinates":[-123.343683,47.134857],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369813","nbrOut":1,"timeOff":1796760164702},"type":"Feature"}
+{"geometry":{"coordinates":[-123.111549,47.210689],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"id":"369812","lifeCycleStatus":"Planned Outage","nbrOut":4,"timeOff":1796759757000},"type":"Feature"},
+{"geometry":{"coordinates":[-123.343683,47.134857],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"369813","nbrOut":1,"timeOff":1796760164702},"type":"Feature"},
+{"geometry":{"coordinates":[-123.025742,47.40353],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369814","nbrOut":34,"timeOff":1796761114830},"type":"Feature"}
 ]}
