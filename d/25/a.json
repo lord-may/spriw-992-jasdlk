@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.860792,39.215637],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"estimateTime":1796767200000,"id":"388491","nbrOut":1,"planned":true,"timeOff":1796745600000},"type":"Feature"},
 {"geometry":{"coordinates":[-107.005403,39.304466],"type":"Point"},"properties":{"cause":"Member Requested Outage","comment":"Planned power outage for underground electrical maintenance in the E.Sopris Crk area.","crewAssigned":true,"estimateTime":1796763600000,"id":"388631","nbrOut":4,"planned":false,"timeOff":1796760932000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"},
+{"geometry":{"coordinates":[-107.85786,39.500531],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"id":"388638","nbrOut":1,"planned":false,"timeOff":1796765297000},"type":"Feature"}
 ]}

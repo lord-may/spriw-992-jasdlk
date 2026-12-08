@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.72446,45.81548],"type":"Point"},"properties":{"affectedCustomerCount":1,"cause":"Vehicle accident","estimatedRestoration":null,"key":"41992","lat":45.81548,"lon":-122.72446,"reported":"2026-12-08T11:49:00.000-08:00","status":null},"type":"Feature"},
+{"geometry":{"coordinates":[-122.72446,45.81548],"type":"Point"},"properties":{"affectedCustomerCount":1,"cause":null,"estimatedRestoration":null,"key":"41992","lat":45.81548,"lon":-122.72446,"reported":"2026-12-08T11:49:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.49871,45.594242],"type":"Point"},"properties":{"affectedCustomerCount":6,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-08T16:00:00.000-08:00","key":"41991","lat":45.594242,"lon":-122.49871,"reported":"2026-12-08T11:52:00.000-08:00","status":null},"type":"Feature"}
 ]}
