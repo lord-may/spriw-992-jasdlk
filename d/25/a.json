@@ -2,6 +2,5 @@
 {"geometry":{"coordinates":[-106.860792,39.215637],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"estimateTime":1796767200000,"id":"388491","nbrOut":1,"planned":true,"timeOff":1796745600000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.323717,39.645803],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Booth Creek area.","crewAssigned":true,"id":"388625","nbrOut":1,"planned":false,"timeOff":1796745720000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.325567,39.646868],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for underground electrical maintenance in the Booth Falls area.","crewAssigned":true,"estimateTime":1796756400000,"id":"388626","nbrOut":1,"planned":false,"timeOff":1796745720000},"type":"Feature"},
-{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.952996,39.208134],"type":"Point"},"properties":{"cause":"Member Requested Outage","crewAssigned":true,"id":"388634","nbrOut":1,"planned":false,"timeOff":1796746526000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.650879,39.520595],"type":"Point"},"properties":{"crewAssigned":true,"id":"388632","nbrOut":1,"planned":false,"timeOff":1796746127000},"type":"Feature"}
 ]}
