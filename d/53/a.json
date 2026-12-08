@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-119.211056,46.591003],"type":"Point"},"properties":{"comment":"PLANNED OUTAGE-CONTRACT CREW","id":"203302","nbrOut":2,"planned":true,"timeOff":1796666529000},"type":"Feature"},
-{"geometry":{"coordinates":[-119.084411,46.66201],"type":"Point"},"properties":{"id":"203344","nbrOut":1,"planned":false,"timeOff":1796754983788},"type":"Feature"}
+{"geometry":{"coordinates":[-119.211056,46.591003],"type":"Point"},"properties":{"comment":"PLANNED OUTAGE-CONTRACT CREW","id":"203302","nbrOut":2,"planned":true,"timeOff":1796666529000},"type":"Feature"}
 ]}
