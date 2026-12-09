@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-114.019736,46.314108],[-114.015685,46.315219],[-114.017158,46.316758],[-114.02244,46.316193],[-114.019736,46.314108]]],"type":"Polygon"},{"coordinates":[-114.01891,46.31556],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Planned Maintenance","crewAssigned":true,"estimateTime":1796842800000,"id":"334655","nbrOut":5,"planned":true,"timeOff":1796835600000},"type":"Feature"}
 ]}
