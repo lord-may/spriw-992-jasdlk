@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.707865,47.175394],"type":"Point"},"properties":{"cause":"Scheduled Construction","id":"263773","nbrOut":2,"planned":true,"timeOff":1796751046000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.707865,47.175394],"type":"Point"},"properties":{"cause":"Scheduled Construction","id":"263773","nbrOut":2,"planned":true,"timeOff":1796751046000},"type":"Feature"},
+{"geometry":{"coordinates":[-121.761894,47.49024],"type":"Point"},"properties":{"cause":"New Outage, Cause Unknown","id":"263923","nbrOut":2,"planned":false,"timeOff":1796854475361},"type":"Feature"}
 ]}

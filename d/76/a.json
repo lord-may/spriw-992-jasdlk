@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-103.552741,44.415971],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Northern Hills East","outageStepOffTime":"2026-12-09T19:50:48Z","publishedEtr":"2026-12-09T21:40:51Z"},"geoJSONPolygon":null,"id":"6b19b11bdb302016f9cc0a8c","lat":44.41597074,"lon":-103.5527415,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-103.372543,44.217404],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Verified","geographicAorIDs":"Rapid City Northwest","outageStepOffTime":"2026-12-09T21:30:29Z","publishedEtr":"2026-12-09T23:20:31Z"},"geoJSONPolygon":null,"id":"6b19c877db302016f9cc46eb","lat":44.21740395,"lon":-103.3725427,"serviceType":"Electric"},"type":"Feature"}
 ]}
