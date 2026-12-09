@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-116.635352,46.362825],[-116.640661,46.366178],[-116.644012,46.367771],[-116.647533,46.368478],[-116.647111,46.367672],[-116.636448,46.362825],[-116.635352,46.362825]]],"type":"Polygon"},{"coordinates":[-116.64182,46.365887],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Trees","comment":"Broken Pole, 2PM ETR","crewAssigned":true,"estimateTime":1796853600000,"id":"324566","nbrOut":10,"planned":false,"timeOff":1796791007000},"type":"Feature"}
+{"geometry":{"coordinates":[-116.499904,47.222496],"type":"Point"},"properties":{"cause":"Trees","comment":"BROKEN ANCHOR, CREW IS ENROUTE TO MAKE REPAIRS.","crewAssigned":true,"estimateTime":1796855400000,"id":"324588","nbrOut":2,"planned":false,"timeOff":1796840437000},"type":"Feature"}
 ]}
