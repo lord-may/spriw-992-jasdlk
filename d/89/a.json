@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-123.905328,47.104556],[-123.905184,47.105125],[-123.906451,47.105204],[-123.90681,47.104788],[-123.905328,47.104556]]],"type":"Polygon"},{"coordinates":[-123.905921,47.104905],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"serviceman found a faulted cable.   crew being dispatched to make repairs","id":"195889","nbrOut":4,"planned":false,"timeOff":1796791035608},"type":"Feature"}
+{"geometry":{"coordinates":[-123.905328,47.104556],"type":"Point"},"properties":{"id":"195891","nbrOut":1,"planned":false,"timeOff":1796820524233},"type":"Feature"}
 ]}
