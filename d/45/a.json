@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.548197,35.153773],"type":"Point"},"properties":{"id":"351702","nbrOut":1563,"planned":false,"timeOff":1796835481732},"type":"Feature"},
-{"geometry":{"coordinates":[-114.548197,35.153729],"type":"Point"},"properties":{"id":"351705","nbrOut":657,"planned":false,"timeOff":1796835561593},"type":"Feature"},
-{"geometry":{"coordinates":[-114.562957,35.165539],"type":"Point"},"properties":{"id":"351741","nbrOut":1,"planned":false,"timeOff":1796835759906},"type":"Feature"},
-{"geometry":{"coordinates":[-114.556579,35.111699],"type":"Point"},"properties":{"id":"351748","nbrOut":1,"planned":false,"timeOff":1796835854016},"type":"Feature"}
+{"geometry":{"coordinates":[-114.548197,35.153773],"type":"Point"},"properties":{"comment":"We are currently experiencing an outage in your area. Our crews are responding to restore your power. Thank you for your patience.","id":"351702","nbrOut":1563,"planned":false,"timeOff":1796835481732},"type":"Feature"},
+{"geometry":{"coordinates":[-114.548197,35.153729],"type":"Point"},"properties":{"comment":"We are currently experiencing an outage in your area. Our crews are responding to restore your power. Thank you for your patience.","id":"351705","nbrOut":657,"planned":false,"timeOff":1796835561593},"type":"Feature"}
 ]}
