@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-118.265454,34.246295],"type":"Point"},"properties":{"alias":"","consumers_affected":"18","estimated_restore_time":"Dec 10 2026 04:00 pm","feeder":"8","formatted_ert":"Thu, Dec 10, 04:00 pm","incident_id":"G176088","lat":"34.246295204667376","lon":"-118.26545441298198","opt_code":"OH Equipment-Pole","outage_comment":"Pole replacements","poly":[{"lat":"34.245366983918274","lon":"-118.26470082900306"},{"lat":"34.245781033876945","lon":"-118.2654269671735"},{"lat":"34.24644080098005","lon":"-118.26585746532093"},{"lat":"34.24670496916136","lon":"-118.26578507150808"},{"lat":"34.245669106640115","lon":"-118.26432752999207"},{"lat":"34.245366983918274","lon":"-118.26470082900306"}],"start_date":"12/10 07:58 am","substation":"4"},"type":"Feature"}
 ]}
