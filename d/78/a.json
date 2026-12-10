@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-155.905471,19.486062],"type":"Point"},"properties":{"affectedAreas":["Konawaena"],"centerPoint":{"srid":4326,"x":-155.905470903605,"y":19.486062082095895},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 06:35 PM HST","outageCause":"Unavailable","outageId":47857,"outageStartTime":"Today at 06:23 PM HST","outageStatus":1,"radius":0.007071067811859044,"totalCustomersAffected":1},"type":"Feature"}
 ]}
