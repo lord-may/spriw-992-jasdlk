@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-121.188265,44.262108],"type":"Point"},"properties":{"comment":"PP&L PLANNED OUTAGE 10:00 AM TO 3:00 PM","crewAssigned":false,"estimateTime":1796943600000,"id":"192862","nbrOut":108,"planned":true,"timeOff":1796927276000},"type":"Feature"},
+{"geometry":{"coordinates":[-121.188265,44.262108],"type":"Point"},"properties":{"comment":"PP&L PLANNED OUTAGE 10:00 AM TO 3:30 PM","crewAssigned":false,"estimateTime":1796945400000,"id":"192862","nbrOut":108,"planned":true,"timeOff":1796927276000},"type":"Feature"},
 {"geometry":{"coordinates":[-121.095191,44.693464],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796956200000,"id":"192865","nbrOut":10,"planned":false,"timeOff":1796940913496},"type":"Feature"}
 ]}
