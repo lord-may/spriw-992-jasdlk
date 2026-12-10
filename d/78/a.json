@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-154.937326,19.595657],"type":"Point"},"properties":{"affectedAreas":["Keonepoko"],"centerPoint":{"srid":4326,"x":-154.93732648120698,"y":19.59565663914559},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 06:37 AM HST","outageCause":"Unavailable","outageId":47861,"outageStartTime":"Today at 06:28 AM HST","outageStatus":1,"radius":0.007071067811876629,"totalCustomersAffected":1},"type":"Feature"}
 ]}
