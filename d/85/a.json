@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-122.907326,46.274713],[-122.90756,46.274874],[-122.907578,46.274874],[-122.907596,46.274874],[-122.907326,46.274713]]],"type":"Polygon"},{"coordinates":[-122.907497,46.274825],"type":"Point"}],"type":"GeometryCollection"},"properties":{"causeGroup":"Human / Vehicle","crewAssigned":true,"estimateTime":1796870700000,"id":"292524","nbrOut":4,"timeOff":1796859854176},"type":"Feature"},
-{"geometry":{"coordinates":[-122.841462,46.006476],"type":"Point"},"properties":{"causeGroup":"Investigating","crewAssigned":false,"estimateTime":1796877000000,"id":"292526","nbrOut":1,"timeOff":1796866005000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.841462,46.006476],"type":"Point"},"properties":{"causeGroup":"Investigating","crewAssigned":true,"estimateTime":1796877000000,"id":"292526","nbrOut":1,"timeOff":1796866005000},"type":"Feature"}
 ]}
