@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-123.111792,47.20773],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"estimateTime":1796932800000,"id":"369919","lifeCycleStatus":"Planned Outage","nbrOut":4,"timeOff":1796921847000},"type":"Feature"},
-{"geometry":{"coordinates":[-123.111891,47.386844],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369921","nbrOut":1,"timeOff":1796922967000},"type":"Feature"}
+{"geometry":{"coordinates":[-123.111891,47.386844],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"369921","nbrOut":1,"timeOff":1796922967000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.826316,47.368473],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":false,"id":"369922","nbrOut":1,"timeOff":1796924014470},"type":"Feature"}
 ]}
