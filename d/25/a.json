@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.820764,39.641846],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","crewAssigned":true,"id":"388734","nbrOut":1,"planned":false,"timeOff":1796916972000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.248308,39.479566],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground electrical maintenance in the Elk Springs area.","crewAssigned":true,"estimateTime":1796927400000,"id":"388722","nbrOut":3,"planned":true,"timeOff":1796925300000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.840985,39.205037],"type":"Point"},"properties":{"crewAssigned":false,"id":"388736","nbrOut":1,"planned":false,"timeOff":1796925901000},"type":"Feature"}
 ]}

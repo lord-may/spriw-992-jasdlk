@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.300522,40.046281],"type":"Point"},"properties":{"id":"255900","nbrOut":12,"planned":true,"timeOff":1791471600000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.300217,40.187296],"type":"Point"},"properties":{"comment":"A crew is onsite and working to restore the outage in your area. Estimated time of restoral is approximately 1:00 p.m.","id":"256623","nbrOut":79,"planned":true,"timeOff":1796922000000},"type":"Feature"},
 {"geometry":{"coordinates":[-105.816187,39.949655],"type":"Point"},"properties":{"id":"256647","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1796832340000},"type":"Feature"},
 {"geometry":{"coordinates":[-105.780532,39.914208],"type":"Point"},"properties":{"id":"256649","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1796850766000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.003809,40.990768],"type":"Point"},"properties":{"comment":"A crew has been assigned to the outage in your area. Estimated time of restoration is not yet available.","id":"256655","lifeCycleStatus":"Crew Assigned","nbrOut":62,"planned":false,"timeOff":1796923526000},"type":"Feature"}
