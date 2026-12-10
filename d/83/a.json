@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-117.758957,40.922241],"type":"Point"},"properties":{"CAUSEDESC":"Padmounted Transformer Problem","ERTDATETIME":"12/09/2026 11:30:00 PM","EVENTID":"1874809","LATITUDE":40.9222413,"LONGITUDE":-117.75895679999999,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/09/2026 05:43:02 PM","XCORD":1430759,"YCORD":14863525},"type":"Feature"},
-{"geometry":{"coordinates":[-115.136129,36.204382],"type":"Point"},"properties":{"CAUSEDESC":"Fire Department Request","ERTDATETIME":null,"EVENTID":"1874815","LATITUDE":36.2043816,"LONGITUDE":-115.1361288,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/09/2026 08:13:04 PM","XCORD":2190160,"YCORD":13150354},"type":"Feature"}
+{"geometry":{"coordinates":[-115.166992,36.140959],"type":"Point"},"properties":{"CAUSEDESC":"Planned Shutdown for Service Improvement","ERTDATETIME":null,"EVENTID":"1874820","LATITUDE":36.1409586,"LONGITUDE":-115.1669924,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/09/2026 10:23:01 PM","XCORD":2181492,"YCORD":13127097},"type":"Feature"}
 ]}
