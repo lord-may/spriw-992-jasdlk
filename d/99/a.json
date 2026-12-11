@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.36072,47.053537],"type":"Point"},"properties":{"Cause":"Current Outage","Created":1796926090000,"CustAffected":1,"ETR":null,"OBJECTID":1,"OutageID":2001187896,"Outage_Cause_Details":"Current Outage","Status":"Outage Reported"},"type":"Feature"},
-{"geometry":{"coordinates":[-122.289258,47.033409],"type":"Point"},"properties":{"Cause":"Current Outage","Created":1796898104000,"CustAffected":278,"ETR":1796932800000,"OBJECTID":2,"OutageID":2001187551,"Outage_Cause_Details":"Current Outage","Status":"Repair in Progress"},"type":"Feature"}
+{"geometry":{"coordinates":[-122.289258,47.033409],"type":"Point"},"properties":{"Cause":"Current Outage","Created":1796898104000,"CustAffected":278,"ETR":1796932800000,"OBJECTID":1,"OutageID":2001187551,"Outage_Cause_Details":"Current Outage","Status":"Repair in Progress"},"type":"Feature"}
 ]}
