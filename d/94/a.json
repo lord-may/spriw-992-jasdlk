@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-147.776288,64.813173],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-10T15:31:02.69-09:00","outageName":"PGS R3 SER_10038534","outagePoint":{"lat":64.81317285278811,"lng":-147.77628757489117},"outageRecID":"2026-12-10-0092","outageStartTime":"2026-12-10T15:26:53-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
