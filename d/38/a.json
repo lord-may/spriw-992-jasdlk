@@ -3,6 +3,5 @@
 {"geometry":{"coordinates":[-111.109437,32.176862],"type":"Point"},"properties":{"cause":"74 FIRE","id":"390785","nbrOut":1,"planned":true,"timeOff":1796573225000},"type":"Feature"},
 {"geometry":{"coordinates":[-110.775516,31.954077],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390823","nbrOut":1,"planned":true,"timeOff":1797001989000},"type":"Feature"},
 {"geometry":{"coordinates":[-111.230153,32.246073],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1797013340000,"id":"390824","nbrOut":1,"planned":true,"timeOff":1797002540000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.892908,32.537011],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390825","nbrOut":1,"planned":true,"timeOff":1797002693000},"type":"Feature"},
-{"geometry":{"coordinates":[-111.105314,31.999134],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390828","nbrOut":1,"planned":false,"timeOff":1797013500000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.892908,32.537011],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390825","nbrOut":1,"planned":true,"timeOff":1797002693000},"type":"Feature"}
 ]}
