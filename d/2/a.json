@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-117.2603,33.1959],[-117.2574,33.1971],[-117.2572,33.198],[-117.2572,33.1989],[-117.2576,33.19959],[-117.2621,33.2034],[-117.2647,33.20239],[-117.2647,33.2015],[-117.2613,33.19619],[-117.2603,33.1959]]],"type":"Polygon"},{"coordinates":[-117.26088,33.19958],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"The cause of the outage is unknown and still under investigation.","es-US":"Se desconocen las causas del apagón y aún se están investigando."},"circuits":"509","cluster":false,"comments":null,"communities":"N Vista","crew_icon":false,"crew_status":null,"cust_a":{"val":0},"customersOut":"463","etr":"2026-12-11T23:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-11T19:56:46Z","title":"Area Outage"},"type":"Feature"}
 ]}
