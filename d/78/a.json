@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-155.496541,20.066081],"type":"Point"},"properties":{"affectedAreas":["Honokaa"],"centerPoint":{"srid":4326,"x":-155.496540962445,"y":20.06608096731789},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 06:52 AM HST","outageCause":"Unavailable","outageId":47878,"outageStartTime":"Today at 06:14 AM HST","outageStatus":1,"radius":0.01312919577326224,"totalCustomersAffected":38},"type":"Feature"}
+{"geometry":{"coordinates":[-155.496541,20.066081],"type":"Point"},"properties":{"affectedAreas":["Honokaa"],"centerPoint":{"srid":4326,"x":-155.496540962445,"y":20.06608096731789},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 07:07 AM HST","outageCause":"Unavailable","outageId":47878,"outageStartTime":"Today at 06:14 AM HST","outageStatus":1,"radius":0.01312919577326224,"totalCustomersAffected":38},"type":"Feature"}
 ]}
