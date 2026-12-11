@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.355,42.886],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 06:30 PM on 12/11","icon":"standard","latitude":42.886,"longitude":-106.355,"outCount":1,"reported":"03:09 PM on 12/11","zip":"82601"},"type":"Feature"},
-{"geometry":{"coordinates":[-111.005,41.328],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 07:00 PM on 12/11","icon":"standard","latitude":41.328,"longitude":-111.005,"outCount":1,"reported":"03:49 PM on 12/11","zip":"82930"},"type":"Feature"},
+{"geometry":{"coordinates":[-111.005,41.328],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 07:00 PM on 12/11","icon":"standard","latitude":41.328,"longitude":-111.005,"outCount":1,"reported":"03:49 PM on 12/11","zip":"82930"},"type":"Feature"},
 {"geometry":{"coordinates":[-109.758,41.72],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Assessing","icon":"standard","latitude":41.72,"longitude":-109.758,"outCount":1,"reported":"11:59 AM on 12/11","zip":"82935"},"type":"Feature"},
 {"geometry":{"coordinates":[-105.907,42.869],"type":"Point"},"properties":{"cause":"Wildlife","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 12:30 PM on 12/12","icon":"standard","latitude":42.869,"longitude":-105.907,"outCount":1,"reported":"12:18 PM on 12/11","zip":"82637"},"type":"Feature"}
 ]}
