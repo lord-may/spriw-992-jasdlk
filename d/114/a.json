@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.59996,45.731018],"type":"Point"},"properties":{"affectedCustomerCount":9,"cause":"Tree into power lines","estimatedRestoration":"2026-12-11T13:00:00.000-08:00","key":"42018","lat":45.731018,"lon":-122.59996,"reported":"2026-12-11T08:46:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.50589,45.60111],"type":"Point"},"properties":{"affectedCustomerCount":9,"cause":"Vehicle accident","estimatedRestoration":"2026-12-11T14:00:00.000-08:00","key":"42020","lat":45.60111,"lon":-122.50589,"reported":"2026-12-11T08:51:00.000-08:00","status":null},"type":"Feature"},
-{"geometry":{"coordinates":[-122.660805,45.67501],"type":"Point"},"properties":{"affectedCustomerCount":17,"cause":"Planned Maintenance","estimatedRestoration":"2026-12-11T14:30:00.000-08:00","key":"42022","lat":45.67501,"lon":-122.660805,"reported":"2026-12-11T09:00:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.527405,45.881706],"type":"Point"},"properties":{"affectedCustomerCount":13,"cause":"Vehicle accident","estimatedRestoration":"2026-12-11T15:00:00.000-08:00","key":"42021","lat":45.881706,"lon":-122.527405,"reported":"2026-12-11T09:47:00.000-08:00","status":null},"type":"Feature"}
 ]}
