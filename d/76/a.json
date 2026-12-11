@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-103.263549,44.06708],"type":"Point"},"properties":{"currentAffected":65,"fieldValues":{"currentAffected":"65","energizationStatus":"Predicted","geographicAorIDs":"Rapid City Central","outageStepOffTime":"2026-12-11T16:12:23Z","publishedEtr":"2026-12-11T18:12:24Z"},"geoJSONPolygon":null,"id":"6b1c20e8db302016f9ce152b","lat":44.06708018,"lon":-103.2635493,"serviceType":"Electric"},"type":"Feature"}
+{"geometry":{"coordinates":[-103.263549,44.06708],"type":"Point"},"properties":{"currentAffected":65,"fieldValues":{"currentAffected":"65","energizationStatus":"AMI Verification","geographicAorIDs":"Rapid City Central","outageStepOffTime":"2026-12-11T16:12:23Z","publishedEtr":"2026-12-11T18:12:24Z"},"geoJSONPolygon":null,"id":"6b1c20e8db302016f9ce152b","lat":44.06708018,"lon":-103.2635493,"serviceType":"Electric"},"type":"Feature"}
 ]}
