@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-103.593121,43.767511],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Southern Hills Central","outageStepOffTime":"2026-12-12T20:45:27Z","publishedEtr":"2026-12-12T22:45:29Z"},"geoJSONPolygon":null,"id":"6b1db269db302016f9ceace7","lat":43.76751056,"lon":-103.5931215,"serviceType":"Electric"},"type":"Feature"}
+{"geometry":{"coordinates":[-103.593121,43.767511],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Restored Pending Calls","geographicAorIDs":"Southern Hills Central","outageStepOffTime":"2026-12-12T20:45:27Z","publishedEtr":"2026-12-12T22:45:29Z"},"geoJSONPolygon":null,"id":"6b1db269db302016f9ceace7","lat":43.76751056,"lon":-103.5931215,"serviceType":"Electric"},"type":"Feature"}
 ]}
