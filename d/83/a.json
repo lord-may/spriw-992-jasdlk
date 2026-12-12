@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.036799,36.199001],"type":"Point"},"properties":{"CAUSEDESC":"Pole-mounted Transformer Problem","ERTDATETIME":null,"EVENTID":"1875156","LATITUDE":36.1990014,"LONGITUDE":-115.0367987,"NUMCUSTDEENERGIZED":12,"STARTDATETIME":"12/11/2026 05:00:00 PM","XCORD":2219500,"YCORD":13148974},"type":"Feature"},
-{"geometry":{"coordinates":[-115.080657,36.178151],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1875163","LATITUDE":36.1781506,"LONGITUDE":-115.0806567,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/11/2026 07:16:23 PM","XCORD":2206712,"YCORD":13141126},"type":"Feature"}
+{"geometry":{"coordinates":[-115.080241,36.177814],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1875165","LATITUDE":36.1778142,"LONGITUDE":-115.0802413,"NUMCUSTDEENERGIZED":4,"STARTDATETIME":"12/11/2026 07:39:48 PM","XCORD":2206837,"YCORD":13141006},"type":"Feature"},
+{"geometry":{"coordinates":[-115.134659,36.116959],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1875166","LATITUDE":36.1169594,"LONGITUDE":-115.134659,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/11/2026 07:46:56 PM","XCORD":2191205,"YCORD":13118544},"type":"Feature"}
 ]}
