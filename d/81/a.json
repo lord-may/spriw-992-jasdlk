@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.772071,37.63193],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-12T01:55:05.677-08:00","outageName":"51892080","outagePoint":{"lat":37.63193017749699,"lng":-120.77207124340562},"outageRecID":"2026-12-12-0048","outageStartTime":"2026-12-12T01:55:02.407-08:00","outageWorkStatus":"","streetsAffected":["Clarks Mill Court"],"verified":false},"type":"Feature"}
 ]}
