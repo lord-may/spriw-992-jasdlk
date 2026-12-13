@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.043691,37.54151],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"564c95db66659b91c8ce33c8":"Under Investigation","65e9e255db37c33c7551036d":"Outage Reported","65e9f27cdb37c33c7551037c":"Unplanned Outage","currentAffected":"1","outageStepOffTime":"2026-12-13T19:30:35Z","publishedEtr":"2026-12-13T22:30:00Z","updatedAt":"2026-12-13T19:47:57Z"},"geoJSONPolygon":null,"id":"6b1ef633b50c11422f5c837e","lat":37.541510228472,"lon":-121.043690647747,"serviceType":"Electric"},"type":"Feature"},
+{"geometry":{"coordinates":[-121.02941,37.562093],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"564c95db66659b91c8ce33c8":"Under Investigation","65e9e255db37c33c7551036d":"Outage Reported","65e9f27cdb37c33c7551037c":"Unplanned Outage","currentAffected":"1","outageStepOffTime":"2026-12-13T19:30:35Z","publishedEtr":"2026-12-13T22:30:00Z","updatedAt":"2026-12-13T19:47:00Z"},"geoJSONPolygon":null,"id":"6b1ef633b50c11422f5c8381","lat":37.562093,"lon":-121.02941,"serviceType":"Electric"},"type":"Feature"}
 ]}
