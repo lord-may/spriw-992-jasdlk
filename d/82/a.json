@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.709996,61.159137],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"THAYNE HACKING","CUSTOMERS_AFFECTED":"13","EST_RESTORATION":"-","FEEDER":"BFSS 312","LATITUDE":"61.159137","LONGITUDE":"-149.709996","OUTAGE_START":"12/12/2026 18:22","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.709996,61.159137],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"THAYNE HACKING","CUSTOMERS_AFFECTED":"13","EST_RESTORATION":"-","FEEDER":"BFSS 312","LATITUDE":"61.159137","LONGITUDE":"-149.709996","OUTAGE_START":"12/12/2026 18:22","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.61778,60.908071],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.908071","LONGITUDE":"-149.61778","OUTAGE_START":"12/12/2026 20:13","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
