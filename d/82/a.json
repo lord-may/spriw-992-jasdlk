@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.582873,60.929272],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"EMMAUS FINAU","CUSTOMERS_AFFECTED":"235","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.929272","LONGITUDE":"-149.582873","OUTAGE_START":"12/12/2026 14:43","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.582873,60.929272],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"EMMAUS FINAU","CUSTOMERS_AFFECTED":"235","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.929272","LONGITUDE":"-149.582873","OUTAGE_START":"12/12/2026 14:43","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.425569,60.88651],"type":"Point"},"properties":{"CITY":"HOPE","CREW":"","CUSTOMERS_AFFECTED":"19","EST_RESTORATION":"-","FEEDER":"HPSS 322","LATITUDE":"60.88651","LONGITUDE":"-149.425569","OUTAGE_START":"12/12/2026 15:08","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
