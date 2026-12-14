@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-147.961675,64.847027],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":12,"customersOutNow":12,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-14T02:57:04.153-09:00","outageName":"CPS R4 FUS_1795","outagePoint":{"lat":64.84702679562287,"lng":-147.96167518188298},"outageRecID":"2026-12-14-0198","outageStartTime":"2026-12-14T02:52:49-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
