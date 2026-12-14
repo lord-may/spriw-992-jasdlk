@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-107.154065,39.434455],"type":"Point"},"properties":{"cause":"Fire Mitigation Work","comment":"Planned power outage for overhead maintenance in the Missouri Heights area.","crewAssigned":true,"estimateTime":1797267600000,"id":"388739","nbrOut":2,"planned":false,"timeOff":1797263700000},"type":"Feature"},
+{"geometry":{"coordinates":[-107.154065,39.434455],"type":"Point"},"properties":{"cause":"Fire Mitigation Work","comment":"Planned power outage for overhead maintenance in the Missouri Heights area.","crewAssigned":true,"estimateTime":1797267600000,"id":"388739","nbrOut":3,"planned":false,"timeOff":1797263700000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.945656,39.636997],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Gypsum area.\n12/14/2024 8:30am-11:00am","crewAssigned":true,"estimateTime":1797271200000,"id":"388744","nbrOut":1,"planned":false,"timeOff":1797263296000},"type":"Feature"}
 ]}
