@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-149.788947,61.119601],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"DEREK COOK","CUSTOMERS_AFFECTED":"56","EST_RESTORATION":"-","FEEDER":"OMSS 412","LATITUDE":"61.119601","LONGITUDE":"-149.788947","OUTAGE_START":"12/14/2026 09:18","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.747063,61.183058],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"4","EST_RESTORATION":"-","FEEDER":"BFSS 612","LATITUDE":"61.183058","LONGITUDE":"-149.747063","OUTAGE_START":"12/14/2026 10:03","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.747063,61.183058],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"JON BIRKHOLZ","CUSTOMERS_AFFECTED":"4","EST_RESTORATION":"-","FEEDER":"BFSS 612","LATITUDE":"61.183058","LONGITUDE":"-149.747063","OUTAGE_START":"12/14/2026 10:03","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.125796,60.964137],"type":"Point"},"properties":{"CITY":"GIRDWOOD","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"GWSS 322","LATITUDE":"60.964137","LONGITUDE":"-149.125796","OUTAGE_START":"12/14/2026 10:09","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
