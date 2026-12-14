@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-123.044634,48.467628],[-123.040089,48.470677],[-123.040708,48.470403],[-123.044634,48.467628]]],"type":"Polygon"},{"coordinates":[-123.041804,48.469569],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"ORDINARY MAINTENANCE (PLANNED)","crewAssigned":false,"estimateTime":1797278400000,"id":"302614","nbrOut":3,"planned":true,"timeOff":1797267600000},"type":"Feature"}
 ]}
