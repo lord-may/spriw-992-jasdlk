@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-117.0914,33.0949],[-117.091,33.095],[-117.0907,33.0955],[-117.0911,33.0957],[-117.0914,33.0949]]],"type":"Polygon"},{"coordinates":[-117.09105,33.09529],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"The cause of the outage is unknown and still under investigation.","es-US":"Se desconocen las causas del apagón y aún se están investigando.","orig":"Unselected"},"circuits":"471","cluster":false,"comments":null,"communities":"W Bernardo/ Del Dios/ Lake Hodges","crew_icon":false,"crew_status":null,"cust_a":{"val":0},"customersOut":"4","etr":"2026-12-15T07:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-15T00:28:41Z","title":"Area Outage"},"type":"Feature"}
 ]}
