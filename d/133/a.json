@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.142596,37.430389],"type":"Point"},"properties":{"cause":"Equipment Replacement","code":"102","crewAssigned":false,"customersOutInitially":15,"customersOutNow":15,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-15T13:58:57-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-15T08:00:13.477-08:00","outageName":"PB21","outagePoint":{"lat":37.430388999548015,"lng":-122.1425956048767},"outageRecID":"2026-12-15-0028","outageStartTime":"2026-12-15T07:58:57-08:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
