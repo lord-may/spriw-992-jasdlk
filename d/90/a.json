@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.820486,47.467089],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370130","nbrOut":1,"timeOff":1797304606000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.841902,47.20657],"type":"Point"},"properties":{"cause":"102 OH Lines Down/Low","crewAssigned":true,"id":"370152","nbrOut":1,"timeOff":1797325468000},"type":"Feature"},
-{"geometry":{"coordinates":[-123.065825,47.213502],"type":"Point"},"properties":{"cause":"107 OH XFMR Failure","crewAssigned":true,"estimateTime":1797336026000,"id":"370154","nbrOut":6,"timeOff":1797325572000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.841902,47.20657],"type":"Point"},"properties":{"cause":"102 OH Lines Down/Low","crewAssigned":true,"id":"370152","nbrOut":1,"timeOff":1797325468000},"type":"Feature"}
 ]}
