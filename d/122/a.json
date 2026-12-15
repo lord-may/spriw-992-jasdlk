@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.291159,31.965576],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":10,"GlobalID":"20e7e152-36bc-4c4b-815f-6ecdd90cb554","INCIDENT_ID":21844,"MetersRestored":4,"OBJECTID":2,"REGION":"Benson","STATUS":"Power Out","TIME_OUTAGE":1797351255000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797362055000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.884063,32.254123],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"a0e172e5-4360-4a98-af45-b3871562b8b8","INCIDENT_ID":21849,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1797370732000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797381532000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.291159,31.965576],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":10,"GlobalID":"50b3513f-afc9-4150-95b2-742b5ec95318","INCIDENT_ID":21844,"MetersRestored":4,"OBJECTID":1,"REGION":"Benson","STATUS":"Power Out","TIME_OUTAGE":1797351255000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797362055000},"type":"Feature"}
 ]}
