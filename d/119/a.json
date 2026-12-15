@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-116.607685,47.409607],"type":"Point"},"properties":{"ETR":"2:00PM Tue Dec 15","MembersOut":"3","OI_STATUS_CD":"N","description":["Members","3","Time Off","10:00AM Tue Dec 15","Est Time On","2:00PM Tue Dec 15"],"name":"356220","style":"KMLStyler_4"},"type":"Feature"},
-{"geometry":{"coordinates":[-116.997127,47.488025],"type":"Point"},"properties":{"ETR":"8:45AM Tue Dec 15","MembersOut":"6","OI_STATUS_CD":"V","description":["Members","6","Est Time On","8:45AM Tue Dec 15"],"name":"356225","style":"KMLStyler_2"},"type":"Feature"},
-{"geometry":{"coordinates":[-117.01304,47.759907],"type":"Point"},"properties":{"ETR":"8:30AM Tue Dec 15","MembersOut":"12","OI_STATUS_CD":"V","description":["Members","12","Est Time On","8:30AM Tue Dec 15"],"name":"356227","style":"KMLStyler_2"},"type":"Feature"}
+{"geometry":{"coordinates":[-116.997127,47.488025],"type":"Point"},"properties":{"ETR":"8:45AM Tue Dec 15","MembersOut":"6","OI_STATUS_CD":"V","Status":"Assigned","description":["Members","6","Est Time On","8:45AM Tue Dec 15"],"name":"356225","style":"KMLStyler_2"},"type":"Feature"},
+{"geometry":{"coordinates":[-117.01304,47.759907],"type":"Point"},"properties":{"ETR":"8:30AM Tue Dec 15","MembersOut":"12","OI_STATUS_CD":"V","Status":"Assigned","description":["Members","12","Est Time On","8:30AM Tue Dec 15"],"name":"356227","style":"KMLStyler_2"},"type":"Feature"}
 ]}
