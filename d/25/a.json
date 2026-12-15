@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.831741,39.107634],"type":"Point"},"properties":{"cause":"Fire Mitigation Work","comment":"Planned power outage for Fire Mitigation work converting overhead to underground powerlines in the Castle Creek area.","crewAssigned":true,"estimateTime":1797368400000,"id":"388772","nbrOut":41,"planned":false,"timeOff":1797355500000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.294117,39.635122],"type":"Point"},"properties":{"crewAssigned":false,"id":"388780","nbrOut":1,"planned":false,"timeOff":1797354080101},"type":"Feature"}
+{"geometry":{"coordinates":[-106.831741,39.107634],"type":"Point"},"properties":{"cause":"Fire Mitigation Work","comment":"Planned power outage for Fire Mitigation work converting overhead to underground powerlines in the Castle Creek area.","crewAssigned":true,"estimateTime":1797368400000,"id":"388772","nbrOut":41,"planned":false,"timeOff":1797355500000},"type":"Feature"}
 ]}
