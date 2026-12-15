@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-111.109437,32.176862],"type":"Point"},"properties":{"cause":"74 FIRE","id":"390785","nbrOut":1,"planned":true,"timeOff":1796573225000},"type":"Feature"},
+{"geometry":{"coordinates":[-111.175607,32.327908],"type":"Point"},"properties":{"cause":"Pending Investigation","estimateTime":1797357600000,"id":"390822","nbrOut":2,"planned":true,"timeOff":1797346800000},"type":"Feature"},
 {"geometry":{"coordinates":[-110.775516,31.954077],"type":"Point"},"properties":{"cause":"Pending Investigation","id":"390823","nbrOut":1,"planned":true,"timeOff":1797001989000},"type":"Feature"},
 {"geometry":{"coordinates":[-111.299907,32.329828],"type":"Point"},"properties":{"cause":"19 OTHER SCHEDULED (SEE REMARKS)","id":"390870","nbrOut":1,"planned":true,"timeOff":1797270747000},"type":"Feature"}
 ]}
