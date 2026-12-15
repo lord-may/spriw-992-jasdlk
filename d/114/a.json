@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.38918,45.582977],"type":"Point"},"properties":{"affectedCustomerCount":3,"cause":"Equipment problem","estimatedRestoration":"2026-12-15T01:00:00.000-08:00","key":"42031","lat":45.582977,"lon":-122.38918,"reported":"2026-12-14T20:48:00.000-08:00","status":null},"type":"Feature"},
-{"geometry":{"coordinates":[-122.50032,45.833286],"type":"Point"},"properties":{"affectedCustomerCount":469,"cause":null,"estimatedRestoration":null,"key":"42033","lat":45.833286,"lon":-122.50032,"reported":"2026-12-14T22:03:00.000-08:00","status":null},"type":"Feature"},
+{"geometry":{"coordinates":[-122.50599,45.834553],"type":"Point"},"properties":{"affectedCustomerCount":469,"cause":null,"estimatedRestoration":null,"key":"42033","lat":45.834553,"lon":-122.50599,"reported":"2026-12-14T22:03:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.61181,45.69055],"type":"Point"},"properties":{"affectedCustomerCount":77,"cause":"Tree into power lines","estimatedRestoration":null,"key":"42034","lat":45.69055,"lon":-122.61181,"reported":"2026-12-14T22:06:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.49611,45.825253],"type":"Point"},"properties":{"affectedCustomerCount":685,"cause":null,"estimatedRestoration":null,"key":"42035","lat":45.825253,"lon":-122.49611,"reported":"2026-12-14T22:23:00.000-08:00","status":null},"type":"Feature"}
 ]}
