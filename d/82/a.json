@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-149.732183,61.210697],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"THAYNE HACKING","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"DBSS 162","LATITUDE":"61.210697","LONGITUDE":"-149.732183","OUTAGE_START":"12/14/2026 17:20","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.735424,61.205437],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"BXSS 182","LATITUDE":"61.205437","LONGITUDE":"-149.735424","OUTAGE_START":"12/14/2026 19:45","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.816917,61.213239],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"S14F7","LATITUDE":"61.213239","LONGITUDE":"-149.816917","OUTAGE_START":"12/14/2026 20:09","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.735424,61.205437],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"BXSS 182","LATITUDE":"61.205437","LONGITUDE":"-149.735424","OUTAGE_START":"12/14/2026 19:45","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
