@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-115.663913,36.590457],"type":"Point"},"properties":{"cause":"110 Maintenance","code":"110","crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-15T08:31:04.557-08:00","outageName":"5852C022001","outagePoint":{"lat":36.590456518259714,"lng":-115.66391331321711},"outageRecID":"2026-12-15-0110","outageStartTime":"2026-12-15T08:30:00-08:00","outageWorkStatus":"","streetsAffected":["BUILDING 1009B CREECH AFB"],"verified":true},"type":"Feature"}
 ]}
