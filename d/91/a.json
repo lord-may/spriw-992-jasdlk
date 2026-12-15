@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-119.781279,46.205561],"type":"Point"},"properties":{"crewAssigned":true,"id":"305760","nbrOut":1,"planned":false,"timeOff":1797377943000},"type":"Feature"},
+{"geometry":{"coordinates":[-119.781504,46.206618],"type":"Point"},"properties":{"crewAssigned":true,"id":"305762","nbrOut":2,"planned":false,"timeOff":1797378024000},"type":"Feature"}
 ]}
