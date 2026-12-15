@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.388209,47.216627],"type":"Point"},"properties":{"Cause":"Current Outage","Created":1797316194000,"CustAffected":5,"ETR":null,"OBJECTID":1,"OutageID":2001188329,"Outage_Cause_Details":"Current Outage","Status":"Outage Reported"},"type":"Feature"},
+{"geometry":{"coordinates":[-122.419175,46.992867],"type":"Point"},"properties":{"Cause":"Current Outage","Created":1797316235000,"CustAffected":5,"ETR":null,"OBJECTID":2,"OutageID":2001188330,"Outage_Cause_Details":"Current Outage","Status":"Outage Reported"},"type":"Feature"}
 ]}
