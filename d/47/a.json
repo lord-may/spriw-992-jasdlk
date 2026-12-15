@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-110.017445,34.212556],"type":"Point"},"properties":{"cause":"MEMBER REQUESTED","crewAssigned":true,"id":"536537","nbrOut":1,"planned":false,"timeOff":1797349618000},"type":"Feature"},
-{"geometry":{"coordinates":[-108.802914,33.727408],"type":"Point"},"properties":{"cause":"MEMBER REQUESTED","crewAssigned":true,"id":"536538","nbrOut":1,"planned":false,"timeOff":1797350303000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.746972,34.279061],"type":"Point"},"properties":{"cause":"UNKNOWN CAUSE                 ","comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536545","nbrOut":9,"planned":false,"timeOff":1797352228000},"type":"Feature"}
+{"geometry":{"coordinates":[-108.802914,33.727408],"type":"Point"},"properties":{"cause":"MEMBER REQUESTED","crewAssigned":true,"id":"536538","nbrOut":1,"planned":false,"timeOff":1797350303000},"type":"Feature"}
 ]}
