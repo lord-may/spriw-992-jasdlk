@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.526832,47.001739],"type":"Point"},"properties":{"id":"196154","nbrOut":1,"planned":false,"timeOff":1797437345281},"type":"Feature"}
+{"geometry":{"coordinates":[-123.526832,47.001739],"type":"Point"},"properties":{"id":"196154","nbrOut":1,"planned":false,"timeOff":1797437345281},"type":"Feature"},
+{"geometry":{"coordinates":[-124.110063,46.881904],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196155","nbrOut":1,"planned":false,"timeOff":1797441161603},"type":"Feature"}
 ]}
