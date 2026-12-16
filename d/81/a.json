@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.004577,37.62285],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-15T17:19:33.82-08:00","outageName":"51817407","outagePoint":{"lat":37.62284994418821,"lng":-121.00457727186482},"outageRecID":"2026-12-15-0055","outageStartTime":"2026-12-15T17:19:29.847-08:00","outageWorkStatus":"","streetsAffected":["Roselawn Avenue"],"verified":false},"type":"Feature"}
 ]}
