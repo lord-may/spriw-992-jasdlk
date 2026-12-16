@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-107.994915,38.54281],[-107.994188,38.547243],[-107.994475,38.555821],[-107.996568,38.564559],[-108.002668,38.562705],[-108.001626,38.559713],[-108.000781,38.557296],[-107.998652,38.551199],[-107.995715,38.544566],[-107.994915,38.54281]]],"type":"Polygon"},{"coordinates":[-107.997476,38.555737],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Cause unknown","comment":"We are aware of the outage and crews are responding at this time.","crewAssigned":true,"estimateTime":1797459300000,"id":"253827","nbrOut":25,"planned":false,"timeOff":1797452155942},"type":"Feature"}
 ]}
