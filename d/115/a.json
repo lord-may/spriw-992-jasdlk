@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-118.264057,34.245363],"type":"Point"},"properties":{"alias":"","consumers_affected":"5","estimated_restore_time":"Dec 16 2026 04:00 pm","feeder":"8","formatted_ert":"Wed, Dec 16, 04:00 pm","incident_id":"G176157","lat":"34.24536303318537","lon":"-118.2640571616072","opt_code":"OH Equipment-Pole","outage_comment":"3900 Blk El Caminito pole replacement ","poly":[{"lat":"34.244964503922006","lon":"-118.26440109827058"},{"lat":"34.245096902430575","lon":"-118.26471279456068"},{"lat":"34.245468409185044","lon":"-118.26424784943781"},{"lat":"34.24536303318537","lon":"-118.2640571616072"},{"lat":"34.24507939136558","lon":"-118.26413293578373"},{"lat":"34.244964503922006","lon":"-118.26440109827058"}],"start_date":"12/16 08:00 am","substation":"4"},"type":"Feature"}
 ]}
