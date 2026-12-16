@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-118.708125,47.898762],"type":"Point"},"properties":{"cause":"Cause Being Investigated","comment":"In route","crewAssigned":true,"id":"529825","lifeCycleStatus":"Crew Assigned","nbrOut":1,"planned":false,"timeOff":1797366028038},"type":"Feature"},
 {"geometry":{"coordinates":[-117.012806,48.169554],"type":"Point"},"properties":{"cause":"Grid Hardening / Preventative Maint.","comment":"Inland Crews are on site performing scheduled maintenance.\nThank you for your patience and understanding.","crewAssigned":true,"id":"529827","lifeCycleStatus":"Crew Assigned","nbrOut":2,"planned":false,"timeOff":1797366877000},"type":"Feature"},
-{"geometry":{"coordinates":[-117.339398,46.728393],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"529849","nbrOut":1,"planned":false,"timeOff":1797378516505},"type":"Feature"}
+{"geometry":{"coordinates":[-117.339398,46.728393],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"529849","nbrOut":1,"planned":false,"timeOff":1797378516505},"type":"Feature"},
+{"geometry":{"coordinates":[-117.408918,46.748143],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"529850","nbrOut":1,"planned":false,"timeOff":1797379434512},"type":"Feature"}
 ]}
