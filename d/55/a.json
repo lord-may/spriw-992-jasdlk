@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-122.934312,48.626225],"type":"Point"},"properties":{"cause":"ORDINARY MAINTENANCE (PLANNED)","crewAssigned":false,"estimateTime":1797458400000,"id":"302602","nbrOut":1,"planned":true,"timeOff":1797440400000},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-123.038894,48.560751],[-123.030917,48.561],[-123.038049,48.564805],[-123.039064,48.564716],[-123.038894,48.560751]]],"type":"Polygon"},{"coordinates":[-123.036253,48.562326],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"ORDINARY MAINTENANCE (PLANNED)","crewAssigned":false,"estimateTime":1797465600000,"id":"302761","nbrOut":20,"planned":true,"timeOff":1797438600000},"type":"Feature"}
 ]}
