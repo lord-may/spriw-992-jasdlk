@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-104.8496,38.81036],[-104.84935,38.81058],[-104.84917,38.81087],[-104.84954,38.81117],[-104.85052,38.8107],[-104.8496,38.81036]]],"type":"Polygon"},{"coordinates":[-104.84974,38.81076],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Evaluating","es-US":"Evaluación","orig":"EA2001"},"cluster":false,"comments":{"EN-US":"We are aware that your power is out and will respond as soon as possible.","es-US":"Recibimos un reporte sobre el corte de energía eléctrica en su zona y daremos respuesta a la brevedad.","orig":"EA3001"},"crew_icon":true,"crew_status":{"EN-US":"On Site/In Progress","es-US":"En el sitio/en curso","orig":"EA1003"},"cust_a":{"val":5},"etr":"2026-12-16T23:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-16T17:21:41Z","title":"Area Outage"},"type":"Feature"}
+
 ]}
