@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.142772,37.43122],"type":"Point"},"properties":{"cause":"Equipment Replacement","code":"102","crewAssigned":false,"customersOutInitially":9,"customersOutNow":9,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T13:00:00-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-16T08:02:03.327-08:00","outageName":"PB20","outagePoint":{"lat":37.43121955879678,"lng":-122.14277204090422},"outageRecID":"2026-12-16-0031","outageStartTime":"2026-12-16T08:00:00-08:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}

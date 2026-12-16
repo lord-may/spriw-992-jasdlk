@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-105.229879,38.817361],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Canon City","outageStepOffTime":"2026-12-16T16:04:10Z","publishedEtr":"2026-12-16T17:54:14Z"},"geoJSONPolygon":null,"id":"6b22b67ee0101e1c2af2c2f6","lat":38.81736064,"lon":-105.2298792,"serviceType":"Electric"},"type":"Feature"},
+{"geometry":{"coordinates":[-103.520606,44.421828],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Northern Hills East","outageStepOffTime":"2026-12-16T16:04:43Z","publishedEtr":"2026-12-16T17:54:44Z"},"geoJSONPolygon":null,"id":"6b22b69ce0101e1c2af2c30d","lat":44.42182788,"lon":-103.5206056,"serviceType":"Electric"},"type":"Feature"}
 ]}
