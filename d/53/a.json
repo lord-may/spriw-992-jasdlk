@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-119.195587,46.505053],"type":"Point"},"properties":{"comment":"CREW IN ROUTE, INVESTIGATING.","id":"203628","nbrOut":1,"planned":false,"timeOff":1797437214000},"type":"Feature"},
-{"geometry":{"coordinates":[-119.217496,46.591392],"type":"Point"},"properties":{"id":"203629","nbrOut":1,"planned":false,"timeOff":1797439190000},"type":"Feature"},
+{"geometry":{"coordinates":[-119.217496,46.591392],"type":"Point"},"properties":{"comment":"CONSTRUCTION / PLANNED OUTAGE 9-12PM","id":"203629","nbrOut":1,"planned":false,"timeOff":1797439190000},"type":"Feature"},
 {"geometry":{"coordinates":[-119.217703,46.591176],"type":"Point"},"properties":{"id":"203630","nbrOut":1,"planned":false,"timeOff":1797439377000},"type":"Feature"}
 ]}
