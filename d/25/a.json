@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.407646,39.63304],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Vail area.","crewAssigned":true,"estimateTime":1797458400000,"id":"388773","nbrOut":5,"planned":true,"timeOff":1797450900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.873611,39.646391],"type":"Point"},"properties":{"cause":"Unknown Cause","comment":"Power is out in the Gypsum area. The cause is unknown at this time. Crews are responding and will restore power as quickly and safely as possible.\nNo estimated time of restoration.\nMembers may experience intermittent restoration and outages while we troubleshoot the cause.","crewAssigned":true,"id":"388843","nbrOut":43,"planned":false,"timeOff":1797464247000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.886035,39.643804],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"388844","nbrOut":11,"planned":false,"timeOff":1797466155000},"type":"Feature"}
 ]}
