@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-149.960392,61.130397],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"MICHAEL PHILLIPS","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"RBSS 712","LATITUDE":"61.130397","LONGITUDE":"-149.960392","OUTAGE_START":"12/16/2026 15:43","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.784981,61.180119],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"MIKE PHILLIPS","CUSTOMERS_AFFECTED":"5","EST_RESTORATION":"-","FEEDER":"BFSS 512","LATITUDE":"61.180119","LONGITUDE":"-149.784981","OUTAGE_START":"12/16/2026 16:28","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.883211,61.153608],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"SLSS 712","LATITUDE":"61.153608","LONGITUDE":"-149.883211","OUTAGE_START":"12/16/2026 17:55","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
