@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.53125,45.649704],"type":"Point"},"properties":{"affectedCustomerCount":167,"cause":"Vehicle accident","estimatedRestoration":null,"key":"42046","lat":45.649704,"lon":-122.53125,"reported":"2026-12-16T14:47:00.000-08:00","status":null},"type":"Feature"},
+{"geometry":{"coordinates":[-122.53125,45.649704],"type":"Point"},"properties":{"affectedCustomerCount":51,"cause":"Vehicle accident","estimatedRestoration":null,"key":"42046","lat":45.649704,"lon":-122.53125,"reported":"2026-12-16T14:47:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.57883,45.68142],"type":"Point"},"properties":{"affectedCustomerCount":2,"cause":null,"estimatedRestoration":null,"key":"42048","lat":45.68142,"lon":-122.57883,"reported":"2026-12-16T15:08:00.000-08:00","status":null},"type":"Feature"},
 {"geometry":{"coordinates":[-122.70639,45.80379],"type":"Point"},"properties":{"affectedCustomerCount":6,"cause":"Power line failure","estimatedRestoration":null,"key":"42047","lat":45.80379,"lon":-122.70639,"reported":"2026-12-16T15:08:00.000-08:00","status":null},"type":"Feature"}
 ]}
