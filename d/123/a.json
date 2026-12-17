@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-119.272582,45.845951],"type":"Point"},"properties":{"cause":"190 Planned","code":"190","crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-17T17:11:14-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T15:12:40.983-08:00","outageName":"","outagePoint":{"lat":45.8459510348662,"lng":-119.27258168932718},"outageRecID":"2026-12-17-0123","outageStartTime":"2026-12-17T15:09:33-08:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
