@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.73131,31.539958],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":15,"GlobalID":"52a47cc7-b70c-4254-ac91-83eba7be1432","INCIDENT_ID":21893,"MetersRestored":0,"OBJECTID":2,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1797543511000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797554311000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.472328,31.957575],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"510b4fa0-69b7-48d4-a09e-1916b02f39a3","INCIDENT_ID":21901,"MetersRestored":0,"OBJECTID":1,"REGION":"Benson","STATUS":"Power Out","TIME_OUTAGE":1797539068000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797549868000},"type":"Feature"}
+
 ]}
