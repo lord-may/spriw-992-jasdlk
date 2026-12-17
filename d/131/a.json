@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-111.834938,40.398544],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-16T19:28:14.437-07:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T17:28:14.503-07:00","outageName":"T_1552","outagePoint":{"lat":40.39854362897624,"lng":-111.83493782730257},"outageRecID":"2026-12-16-0042","outageStartTime":"2026-12-16T17:27:43-07:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["N WHIPPLE DR","WHIPPLE DRIVE"],"verified":false},"type":"Feature"}
 ]}

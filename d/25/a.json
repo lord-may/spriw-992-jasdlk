@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.407646,39.63304],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Vail area.","crewAssigned":true,"estimateTime":1797458400000,"id":"388773","nbrOut":5,"planned":true,"timeOff":1797450900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.886035,39.643804],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"388844","nbrOut":11,"planned":false,"timeOff":1797466155000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.407646,39.63304],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Vail area.","crewAssigned":true,"estimateTime":1797458400000,"id":"388773","nbrOut":5,"planned":true,"timeOff":1797450900000},"type":"Feature"}
 ]}
