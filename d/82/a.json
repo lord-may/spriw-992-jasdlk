@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.808994,61.22757],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"S10F1","LATITUDE":"61.22757","LONGITUDE":"-149.808994","OUTAGE_START":"12/17/2026 01:34","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.79434,61.227984],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"28","EST_RESTORATION":"-","FEEDER":"S20F6","LATITUDE":"61.227984","LONGITUDE":"-149.79434","OUTAGE_START":"12/17/2026 09:18","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.808994,61.22757],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"DOMINIC HODGE","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"S10F1","LATITUDE":"61.22757","LONGITUDE":"-149.808994","OUTAGE_START":"12/17/2026 01:34","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.79434,61.227984],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"MARSHALL CARLYLE","CUSTOMERS_AFFECTED":"28","EST_RESTORATION":"-","FEEDER":"S20F6","LATITUDE":"61.227984","LONGITUDE":"-149.79434","OUTAGE_START":"12/17/2026 09:18","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"}
 ]}

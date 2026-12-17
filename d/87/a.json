@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-124.065381,44.683654],[-124.065408,44.683858],[-124.065453,44.684139],[-124.065399,44.68375],[-124.065381,44.683654]]],"type":"Polygon"},{"coordinates":[-124.065408,44.683865],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"418341","lifeCycleStatus":"Acknowledged","nbrOut":6,"timeOff":1797528900000},"type":"Feature"},
-{"geometry":{"coordinates":[-124.130724,44.030885],"type":"Point"},"properties":{"id":"418343","lifeCycleStatus":"Planned Outage","nbrOut":1,"timeOff":1797533304000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-124.065381,44.683654],[-124.065408,44.683858],[-124.065453,44.684139],[-124.065399,44.68375],[-124.065381,44.683654]]],"type":"Polygon"},{"coordinates":[-124.065408,44.683865],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"418341","lifeCycleStatus":"Acknowledged","nbrOut":6,"timeOff":1797528900000},"type":"Feature"}
 ]}
