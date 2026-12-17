@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.002212,37.636988],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-16T17:07:49.817-08:00","outageName":"51866935","outagePoint":{"lat":37.63698813512263,"lng":-121.00221183680912},"outageRecID":"2026-12-16-0060","outageStartTime":"2026-12-16T17:07:43.303-08:00","outageWorkStatus":"","streetsAffected":["7th Street"],"verified":false},"type":"Feature"}
 ]}
