@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-120.667999,47.601627],[-120.667991,47.600784],[-120.662946,47.600808],[-120.662955,47.601651],[-120.667999,47.601627]]],"type":"Polygon"},"properties":{"AffectedCustomers":31,"Cause":"Under Investigation","CommunityName":"Leavenworth","CrewDispatched":"","EndTimeFormatted":"Pending Assessment","EstimatedEndTime":null,"OBJECTID":1867,"OutageID":"6b235a650daaa42296acb7bd","ProjectedDuration":null,"Shape__Area":382758.56103515625,"Shape__Length":3104.0667365881964,"SpanishCause":"Se esta investigando","SpanishCrewDispatched":"","SpanishEndTimeFormatted":"Evaluación pendiente","SpanishProjectedDuration":null,"SpanishStartTimeFormatted":"Dic 16, 07:41 PM","SpanishStatus":null,"StartTime":null,"StartTimeFormatted":"Dec 16, 07:41 PM","Status":"Active"},"type":"Feature"}
 ]}
