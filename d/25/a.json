@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-107.147148,39.432665],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Missouri Heights area.","crewAssigned":true,"estimateTime":1797541200000,"id":"388769","nbrOut":5,"planned":true,"timeOff":1797526500000},"type":"Feature"},
+{"geometry":{"coordinates":[-107.147148,39.432665],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Missouri Heights area.","crewAssigned":true,"estimateTime":1797541200000,"id":"388769","nbrOut":5,"planned":false,"timeOff":1797526500000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.407646,39.63304],"type":"Point"},"properties":{"cause":"Scheduled Construction - System Improvement","comment":"Planned power outage for overhead maintenance in the Vail area.","crewAssigned":true,"estimateTime":1797458400000,"id":"388773","nbrOut":5,"planned":true,"timeOff":1797450900000},"type":"Feature"}
 ]}

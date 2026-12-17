@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-109.9894,34.164524],"type":"Point"},"properties":{"cause":"MEMBER REQUESTED","crewAssigned":true,"id":"536561","nbrOut":1,"planned":false,"timeOff":1797522245000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.98127,34.157195],"type":"Point"},"properties":{"cause":"CONSTRUCTION                  ","crewAssigned":true,"id":"536562","nbrOut":1,"planned":false,"timeOff":1797522572000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.422518,34.475284],"type":"Point"},"properties":{"cause":"NO OUTAGE","crewAssigned":true,"id":"536563","nbrOut":1,"planned":false,"timeOff":1797526290000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.978665,34.156258],"type":"Point"},"properties":{"cause":"NO OUTAGE","crewAssigned":true,"id":"536564","nbrOut":1,"planned":false,"timeOff":1797526555000},"type":"Feature"}
+{"geometry":{"coordinates":[-109.98127,34.157195],"type":"Point"},"properties":{"cause":"CONSTRUCTION                  ","crewAssigned":true,"id":"536562","nbrOut":1,"planned":false,"timeOff":1797522572000},"type":"Feature"}
 ]}
