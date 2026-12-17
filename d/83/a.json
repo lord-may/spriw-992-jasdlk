@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-119.729838,39.027772],"type":"Point"},"properties":{"CAUSEDESC":"Planned Shutdown for Service Improvement","ERTDATETIME":"12/16/2026 02:00:00 PM","EVENTID":"1876307","LATITUDE":39.0277722,"LONGITUDE":-119.7298385,"NUMCUSTDEENERGIZED":2,"STARTDATETIME":"12/16/2026 11:13:56 AM","XCORD":865132,"YCORD":14184399},"type":"Feature"},
-{"geometry":{"coordinates":[-115.142623,36.119993],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876419","LATITUDE":36.1199929,"LONGITUDE":-115.1426233,"NUMCUSTDEENERGIZED":24,"STARTDATETIME":"12/17/2026 02:32:35 AM","XCORD":2188832,"YCORD":13119603},"type":"Feature"},
 {"geometry":{"coordinates":[-115.132546,36.157412],"type":"Point"},"properties":{"CAUSEDESC":"Planned Shutdown for Service Improvement","ERTDATETIME":null,"EVENTID":"1876422","LATITUDE":36.157411617159894,"LONGITUDE":-115.132545639045,"NUMCUSTDEENERGIZED":19,"STARTDATETIME":"12/17/2026 02:38:49 AM","XCORD":2191546,"YCORD":13133279},"type":"Feature"}
 ]}
