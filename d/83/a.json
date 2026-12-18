@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-119.723141,39.519927],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":"12/18/2026 02:45:00 AM","EVENTID":"1876581","LATITUDE":39.5199274,"LONGITUDE":-119.7231408,"NUMCUSTDEENERGIZED":1509,"STARTDATETIME":"12/17/2026 11:19:35 PM","XCORD":872431,"YCORD":14363574},"type":"Feature"},
+{"geometry":{"coordinates":[-119.723141,39.519927],"type":"Point"},"properties":{"CAUSEDESC":"Underground Equipment Failure","ERTDATETIME":"12/18/2026 03:15:00 AM","EVENTID":"1876581","LATITUDE":39.5199274,"LONGITUDE":-119.7231408,"NUMCUSTDEENERGIZED":398,"STARTDATETIME":"12/17/2026 11:19:35 PM","XCORD":872431,"YCORD":14363574},"type":"Feature"},
 {"geometry":{"coordinates":[-115.199087,36.014248],"type":"Point"},"properties":{"CAUSEDESC":"Planned Shutdown for Service Improvement","ERTDATETIME":null,"EVENTID":"1876594","LATITUDE":36.0142481,"LONGITUDE":-115.1990875,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/18/2026 02:19:40 AM","XCORD":2172871,"YCORD":13080803},"type":"Feature"}
 ]}
