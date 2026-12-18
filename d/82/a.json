@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-149.79434,61.227984],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"MARSHALL CARLYLE","CUSTOMERS_AFFECTED":"28","EST_RESTORATION":"-","FEEDER":"S20F6","LATITUDE":"61.227984","LONGITUDE":"-149.79434","OUTAGE_START":"12/17/2026 09:18","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.866396,61.153253],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"_LINEWORKS","CUSTOMERS_AFFECTED":"18","EST_RESTORATION":"-","FEEDER":"SLSS 712","LATITUDE":"61.153253","LONGITUDE":"-149.866396","OUTAGE_START":"12/17/2026 13:38","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
 {"geometry":{"coordinates":[-149.894898,61.221085],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"BRAD BALDRIDGE","CUSTOMERS_AFFECTED":"29","EST_RESTORATION":"-","FEEDER":"S3F212","LATITUDE":"61.221085","LONGITUDE":"-149.894898","OUTAGE_START":"12/17/2026 15:00","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"}
 ]}
