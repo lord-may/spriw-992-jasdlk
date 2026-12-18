@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-103.518992,44.411192],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Northern Hills East","outageStepOffTime":"2026-12-18T20:05:45Z","publishedEtr":"2026-12-18T22:05:46Z"},"geoJSONPolygon":null,"id":"6b25921ae0101e1c2af5e1ca","lat":44.41119165,"lon":-103.5189922,"serviceType":"Electric"},"type":"Feature"},
-{"geometry":{"coordinates":[-103.816434,43.310941],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Southern Hills South","outageStepOffTime":"2026-12-18T21:05:51Z","publishedEtr":"2026-12-18T23:05:54Z"},"geoJSONPolygon":null,"id":"6b25a032e0101e1c2af5fac6","lat":43.31094087,"lon":-103.8164343,"serviceType":"Electric"},"type":"Feature"}
+
 ]}

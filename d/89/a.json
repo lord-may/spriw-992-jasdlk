@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-123.930624,47.23685],"type":"Point"},"properties":{"id":"196181","nbrOut":1,"planned":false,"timeOff":1797632227813},"type":"Feature"},
-{"geometry":{"coordinates":[-123.924157,47.232806],"type":"Point"},"properties":{"id":"196183","nbrOut":1,"planned":false,"timeOff":1797632276144},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-123.93252,47.222697],[-123.931873,47.222929],[-123.939293,47.226102],[-123.94303,47.227682],[-123.941701,47.224143],[-123.938835,47.222764],[-123.93623,47.222728],[-123.93252,47.222697]]],"type":"Polygon"},{"coordinates":[-123.938404,47.224479],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"196184","nbrOut":10,"planned":false,"timeOff":1797631817948},"type":"Feature"}
+{"geometry":{"coordinates":[-123.924157,47.232806],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196183","nbrOut":1,"planned":false,"timeOff":1797632276144},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-123.93252,47.222697],[-123.931873,47.222929],[-123.939293,47.226102],[-123.94303,47.227682],[-123.941701,47.224143],[-123.938835,47.222764],[-123.93623,47.222728],[-123.93252,47.222697]]],"type":"Polygon"},{"coordinates":[-123.938404,47.224479],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"196184","nbrOut":10,"planned":false,"timeOff":1797631817948},"type":"Feature"},
+{"geometry":{"coordinates":[-123.923725,47.241912],"type":"Point"},"properties":{"id":"196185","nbrOut":1,"planned":false,"timeOff":1797632967280},"type":"Feature"}
 ]}
