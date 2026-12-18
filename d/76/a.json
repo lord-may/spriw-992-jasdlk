@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-103.859713,44.490665],"type":"Point"},"properties":{"currentAffected":10,"fieldValues":{"currentAffected":"10","energizationStatus":"Predicted","geographicAorIDs":"Northern Hills North","outageStepOffTime":"2026-12-18T18:46:13Z","publishedEtr":"2026-12-18T20:55:45Z"},"geoJSONPolygon":null,"id":"6b2581b1e0101e1c2af5c016","lat":44.4906654,"lon":-103.8597126,"serviceType":"Electric"},"type":"Feature"},
+{"geometry":{"coordinates":[-104.725451,41.157428],"type":"Point"},"properties":{"currentAffected":12,"fieldValues":{"currentAffected":"12","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne North","outageStepOffTime":"2026-12-18T18:55:10Z","publishedEtr":"2026-12-18T21:03:48Z"},"geoJSONPolygon":null,"id":"6b258394e0101e1c2af5c58d","lat":41.15742785,"lon":-104.7254513,"serviceType":"Electric"},"type":"Feature"}
 ]}
