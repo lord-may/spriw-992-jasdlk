@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-123.558812,46.991881],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196169","nbrOut":1,"planned":false,"timeOff":1797622764890},"type":"Feature"},
+{"geometry":{"coordinates":[-123.553449,46.990343],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196170","nbrOut":1,"planned":false,"timeOff":1797622805650},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-123.56519,46.989718],[-123.56333,46.989835],[-123.563195,46.989841],[-123.555605,46.991367],[-123.555811,46.991979],[-123.556153,46.992231],[-123.564031,46.99489],[-123.564759,46.994884],[-123.566573,46.990625],[-123.56519,46.989718]]],"type":"Polygon"},{"coordinates":[-123.561956,46.992041],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196175","nbrOut":24,"planned":false,"timeOff":1797622832392},"type":"Feature"}
 ]}
