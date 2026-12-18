@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.73131,31.539958],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":9,"GlobalID":"fd54851d-f3d7-497e-a7a1-60fe6ce4a1c8","INCIDENT_ID":21893,"MetersRestored":12,"OBJECTID":2,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1797543511000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797554311000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.359951,32.079104],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"07eeea0d-8dd8-4735-8b40-4d942f69c071","INCIDENT_ID":21902,"MetersRestored":0,"OBJECTID":1,"REGION":"Benson","STATUS":"Power Out","TIME_OUTAGE":1797550294000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797561094000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.359951,32.079104],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"a1afe71a-b436-4d3a-827a-aa229fd59a96","INCIDENT_ID":21902,"MetersRestored":0,"OBJECTID":1,"REGION":"Benson","STATUS":"Power Out","TIME_OUTAGE":1797550294000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797561094000},"type":"Feature"}
 ]}
