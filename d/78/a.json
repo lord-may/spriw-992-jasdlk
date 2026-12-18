@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-155.068654,19.715478],"type":"Point"},"properties":{"affectedAreas":["Kapiolani"],"centerPoint":{"srid":4326,"x":-155.06865383257593,"y":19.7154781641517},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 08:37 AM HST","outageCause":"Unavailable","outageId":48021,"outageStartTime":"Today at 08:30 AM HST","outageStatus":1,"radius":0.007071067811901751,"totalCustomersAffected":1},"type":"Feature"}
 ]}
