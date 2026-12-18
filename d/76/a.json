@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.507189,38.237673],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Pueblo East","outageStepOffTime":"2026-12-18T15:42:49Z","publishedEtr":"2026-12-18T17:42:50Z"},"geoJSONPolygon":null,"id":"6b25547ae0101e1c2af562ad","lat":38.23767254,"lon":-104.5071888,"serviceType":"Electric"},"type":"Feature"}
+{"geometry":{"coordinates":[-104.507189,38.237673],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Restored Pending Calls","geographicAorIDs":"Pueblo East","outageStepOffTime":"2026-12-18T15:42:49Z","publishedEtr":"2026-12-18T17:42:50Z"},"geoJSONPolygon":null,"id":"6b25547ae0101e1c2af562ad","lat":38.23767254,"lon":-104.5071888,"serviceType":"Electric"},"type":"Feature"}
 ]}
