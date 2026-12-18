@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.081928,46.762044],"type":"Point"},"properties":{"CAUSE_CODE":"System - Scheduled Maintenance","DEV_TYPE_NAME":"TRANSFORMER BANK","DISPATCHGROUP":"MISSOULA","EST_REP_TIME":null,"EVENTID":"173968","EVENTNUM":"E00000349028","EVENT_STATUS":"PENDING","EVENT_TYPE":"TRANSFORMER BANK","LOCAL_ERT":null,"LOCAL_OFF_DTS":"12/17/2026  6:12PM MT","NUM_CUST":1,"OFF_DTS":"12/17/2026  6:12PM MT","SUBSTATION":"LOLO","SUB_EVENT_TYPE":"PREDICTED","SUB_EVENT_TYPE_CODE":"PRE","XCOORD":-114.081928,"YCOORD":46.762044,"planned_yn":"Y"},"type":"Feature"}
+
 ]}
