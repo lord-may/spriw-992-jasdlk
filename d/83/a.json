@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.2571,36.268314],"type":"Point"},"properties":{"CAUSEDESC":"Planned Shutdown for Service Improvement","ERTDATETIME":null,"EVENTID":"1876525","LATITUDE":36.2683136,"LONGITUDE":-115.2571004,"NUMCUSTDEENERGIZED":18,"STARTDATETIME":"12/17/2026 02:53:12 PM","XCORD":2154058,"YCORD":13172959},"type":"Feature"},
 {"geometry":{"coordinates":[-117.053202,40.736678],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876532","LATITUDE":40.7366783,"LONGITUDE":-117.053202,"NUMCUSTDEENERGIZED":2,"STARTDATETIME":"12/17/2026 03:21:51 PM","XCORD":1625682,"YCORD":14795039},"type":"Feature"},
 {"geometry":{"coordinates":[-115.11844,36.17278],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876533","LATITUDE":36.1727802,"LONGITUDE":-115.1184397,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/17/2026 03:30:20 PM","XCORD":2195601,"YCORD":13138953},"type":"Feature"}
 ]}
