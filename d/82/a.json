@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.959316,61.181035],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"TNSS 112","LATITUDE":"61.181035","LONGITUDE":"-149.959316","OUTAGE_START":"12/19/2026 00:39","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.959316,61.181035],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"TNSS 112","LATITUDE":"61.181035","LONGITUDE":"-149.959316","OUTAGE_START":"12/19/2026 00:39","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.894527,61.214068],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"8","EST_RESTORATION":"-","FEEDER":"S3F612","LATITUDE":"61.214068","LONGITUDE":"-149.894527","OUTAGE_START":"12/19/2026 05:33","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
