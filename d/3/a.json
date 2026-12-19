@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.33541,47.52063],"type":"Point"},"properties":{"cause":"Investigating","city":"South Seattle","etrTime":1797671799000,"id":2272424,"identifier":"228040","lastUpdatedTime":1797650284000,"latitude":47.52063,"longitude":-122.33541,"numPeople":464,"polygons":{"hasM":false,"hasZ":false,"rings":[[[-122.33566,47.52145],[-122.33485,47.52097],[-122.33476,47.52088],[-122.33456,47.52027],[-122.33459,47.52011],[-122.3347,47.51999],[-122.33487,47.51994],[-122.33581,47.52003],[-122.33592,47.52007],[-122.33603,47.52016],[-122.33608,47.52032],[-122.33613,47.52126],[-122.33606,47.52139],[-122.33594,47.52147],[-122.3358,47.5215]]],"spatialReference":{"latestWkid":4326,"wkid":4326},"type":"polygon"},"startTime":1797650055000,"state":"WA","title":"Outage"},"type":"Feature"}
 ]}
