@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.163782,36.14777],"type":"Point"},"properties":{"CAUSEDESC":"Pole or Wire Down","ERTDATETIME":"12/19/2026 12:30:00 PM","EVENTID":"1876777","LATITUDE":36.147770080387,"LONGITUDE":-115.16378155526701,"NUMCUSTDEENERGIZED":9,"STARTDATETIME":"12/19/2026 07:56:10 AM","XCORD":2182393,"YCORD":13129594},"type":"Feature"},
-{"geometry":{"coordinates":[-119.684812,39.581066],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876792","LATITUDE":39.5810657,"LONGITUDE":-119.684812,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/19/2026 10:46:13 AM","XCORD":883907,"YCORD":14385515},"type":"Feature"}
+{"geometry":{"coordinates":[-119.684812,39.581066],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876792","LATITUDE":39.5810657,"LONGITUDE":-119.684812,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/19/2026 10:46:13 AM","XCORD":883907,"YCORD":14385515},"type":"Feature"},
+{"geometry":{"coordinates":[-119.841871,39.691281],"type":"Point"},"properties":{"CAUSEDESC":"Planned shutdown to Install new equipment","ERTDATETIME":null,"EVENTID":"1876798","LATITUDE":39.6912812,"LONGITUDE":-119.8418714,"NUMCUSTDEENERGIZED":3,"STARTDATETIME":"12/19/2026 11:39:21 AM","XCORD":840916,"YCORD":14427017},"type":"Feature"}
 ]}
