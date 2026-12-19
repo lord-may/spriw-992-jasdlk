@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-119.811405,39.326603],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876716","LATITUDE":39.3266034,"LONGITUDE":-119.81140500000001,"NUMCUSTDEENERGIZED":5,"STARTDATETIME":"12/18/2026 03:50:38 PM","XCORD":845339,"YCORD":14293933},"type":"Feature"}
+{"geometry":{"coordinates":[-119.811405,39.326603],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876716","LATITUDE":39.3266034,"LONGITUDE":-119.81140500000001,"NUMCUSTDEENERGIZED":5,"STARTDATETIME":"12/18/2026 03:50:38 PM","XCORD":845339,"YCORD":14293933},"type":"Feature"},
+{"geometry":{"coordinates":[-114.572586,35.16455],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876725","LATITUDE":35.1645502,"LONGITUDE":-114.572586,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/18/2026 05:35:13 PM","XCORD":2365760,"YCORD":12775556},"type":"Feature"}
 ]}
