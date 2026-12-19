@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.959316,61.181035],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"EMMAUS FINAU","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"TNSS 112","LATITUDE":"61.181035","LONGITUDE":"-149.959316","OUTAGE_START":"12/19/2026 00:39","OUTAGE_STATUS":"Crew On Site","STAGE":"Working"},"type":"Feature"},
 {"geometry":{"coordinates":[-149.900705,61.147566],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"ATSS 412","LATITUDE":"61.147566","LONGITUDE":"-149.900705","OUTAGE_START":"12/19/2026 10:05","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
