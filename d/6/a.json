@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.667,45.597],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 01:30 PM on 12/19","icon":"standard","latitude":45.597,"longitude":-122.667,"outCount":1,"reported":"04:02 AM on 12/19","zip":"97211"},"type":"Feature"},
 {"geometry":{"coordinates":[-121.558,42.158],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 11:00 AM on 12/19","icon":"standard","latitude":42.158,"longitude":-121.558,"outCount":1,"reported":"07:47 AM on 12/19","zip":"97603"},"type":"Feature"},
-{"geometry":{"coordinates":[-122.856,42.333],"type":"Point"},"properties":{"cause":"Planned Maintenance","crewStatus":"Crews Arrived","custOut":2,"etr":"Before 09:00 AM on 12/19","icon":"planned","latitude":42.333,"longitude":-122.856,"outCount":1,"reported":"07:58 AM on 12/19","zip":"97504"},"type":"Feature"}
+{"geometry":{"coordinates":[-122.817,44.842],"type":"Point"},"properties":{"cause":"Planned Maintenance","crewStatus":"Crews Arrived","custOut":2,"etr":"Before 12:00 PM on 12/19","icon":"planned","latitude":44.842,"longitude":-122.817,"outCount":1,"reported":"08:13 AM on 12/19","zip":"97325"},"type":"Feature"}
 ]}
