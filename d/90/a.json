@@ -12,10 +12,9 @@
 {"geometry":{"coordinates":[-122.887204,47.427195],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370693","nbrOut":1,"timeOff":1797796951815},"type":"Feature"},
 {"geometry":{"coordinates":[-123.089954,47.217432],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370698","nbrOut":58,"timeOff":1797797221000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.044966,47.275724],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370701","nbrOut":1,"timeOff":1797798726079},"type":"Feature"},
-{"geometry":{"coordinates":[-123.332454,47.148574],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370704","nbrOut":1,"timeOff":1797803018000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.956761,47.377118],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370705","nbrOut":1,"timeOff":1797804115732},"type":"Feature"},
 {"geometry":{"coordinates":[-122.984267,47.37421],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370707","nbrOut":7,"timeOff":1797803716000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.112286,47.385487],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370710","nbrOut":7,"timeOff":1797804165000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.865941,47.484794],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370716","nbrOut":70,"timeOff":1797805333000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.977647,47.174521],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370726","nbrOut":58,"timeOff":1797805810000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.865941,47.484794],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"id":"370716","nbrOut":70,"timeOff":1797805333000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.977647,47.174521],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370726","nbrOut":58,"timeOff":1797805810000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.956734,47.377817],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"370728","nbrOut":3,"timeOff":1797804115732},"type":"Feature"}
 ]}
