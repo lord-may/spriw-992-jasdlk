@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-109.759431,48.547035],"type":"Point"},"properties":{"CAUSE_CODE":null,"DEV_TYPE_NAME":"SERVICE OUTAGE","DISPATCHGROUP":"HAVRE","EST_REP_TIME":null,"EVENTID":"174068","EVENTNUM":null,"EVENT_STATUS":"","EVENT_TYPE":"SERVICE OUTAGE","LOCAL_ERT":null,"LOCAL_OFF_DTS":"12/19/2026  8:34PM MT","NUM_CUST":1,"OFF_DTS":"12/19/2026  8:34PM MT","SUBSTATION":"HAVRE CITY","SUB_EVENT_TYPE":"PREDICTED","SUB_EVENT_TYPE_CODE":"PRE","XCOORD":-109.759431,"YCOORD":48.547035,"planned_yn":"N"},"type":"Feature"}
 ]}
