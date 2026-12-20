@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-116.026031,36.165982],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-20T10:29:15.3-08:00","outageName":"5557A4453","outagePoint":{"lat":36.16598233143428,"lng":-116.02603077186349},"outageRecID":"2026-12-20-0124","outageStartTime":"2026-12-20T10:29:02-08:00","outageWorkStatus":"","streetsAffected":["W SIESTA (NS)"],"verified":false},"type":"Feature"}
 ]}
