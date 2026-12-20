@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-115.149025,36.100463],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876847","LATITUDE":36.1004634,"LONGITUDE":-115.149025,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/20/2026 05:36:17 AM","XCORD":2187077,"YCORD":13112459},"type":"Feature"}
+{"geometry":{"coordinates":[-115.149333,36.100163],"type":"Point"},"properties":{"CAUSEDESC":"Padmounted Transformer Problem","ERTDATETIME":null,"EVENTID":"1876847","LATITUDE":36.1001632,"LONGITUDE":-115.1493334,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/20/2026 05:36:17 AM","XCORD":2186988,"YCORD":13112348},"type":"Feature"},
+{"geometry":{"coordinates":[-115.023714,36.078825],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1876850","LATITUDE":36.0788249,"LONGITUDE":-115.0237145,"NUMCUSTDEENERGIZED":1,"STARTDATETIME":"12/20/2026 06:08:33 AM","XCORD":2224250,"YCORD":13105312},"type":"Feature"}
 ]}
