@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-112.23,44.003],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Assessing","icon":"standard","latitude":44.003,"longitude":-112.23,"outCount":1,"reported":"03:47 AM on 12/20","zip":"83425"},"type":"Feature"},
-{"geometry":{"coordinates":[-112.104,43.671],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":12,"etr":"Before 09:00 AM on 12/20","icon":"standard","latitude":43.671,"longitude":-112.104,"outCount":1,"reported":"05:58 AM on 12/20","zip":"83434, 83431, 83444"},"type":"Feature"}
+{"geometry":{"coordinates":[-112.23,44.003],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Assessing","icon":"standard","latitude":44.003,"longitude":-112.23,"outCount":1,"reported":"03:47 AM on 12/20","zip":"83425"},"type":"Feature"}
 ]}
