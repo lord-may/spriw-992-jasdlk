@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-149.865936,60.486988],"type":"Point"},"properties":{"CITY":"COOPER LANDING","CREW":"","CUSTOMERS_AFFECTED":"3","EST_RESTORATION":"-","FEEDER":"DCSS 352","LATITUDE":"60.486988","LONGITUDE":"-149.865936","OUTAGE_START":"12/21/2026 10:26","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.867886,60.486506],"type":"Point"},"properties":{"CITY":"COOPER LANDING","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"DCSS 352","LATITUDE":"60.486506","LONGITUDE":"-149.867886","OUTAGE_START":"12/21/2026 10:26","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
