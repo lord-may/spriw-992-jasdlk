@@ -20,7 +20,6 @@
 {"geometry":{"coordinates":[-124.093282,46.810269],"type":"Point"},"properties":{"id":"196842","nbrOut":1,"planned":false,"timeOff":1797882776292},"type":"Feature"},
 {"geometry":{"coordinates":[-124.091306,46.807847],"type":"Point"},"properties":{"id":"196843","nbrOut":1,"planned":false,"timeOff":1797883424000},"type":"Feature"},
 {"geometry":{"coordinates":[-124.093606,46.810134],"type":"Point"},"properties":{"id":"196844","nbrOut":1,"planned":false,"timeOff":1797884673923},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-124.12776,47.109655],[-124.082521,47.113385],[-124.082224,47.11413],[-124.085054,47.115671],[-124.089464,47.11635],[-124.098385,47.116961],[-124.119513,47.118141],[-124.150424,47.118049],[-124.151313,47.117902],[-124.12776,47.109655]]],"type":"Polygon"},{"coordinates":[-124.116935,47.114589],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"196846","nbrOut":49,"planned":false,"timeOff":1797884880030},"type":"Feature"},
 {"geometry":{"coordinates":[-123.951393,46.983737],"type":"Point"},"properties":{"id":"196847","nbrOut":1,"planned":false,"timeOff":1797885399560},"type":"Feature"},
 {"geometry":{"coordinates":[-124.075963,46.806125],"type":"Point"},"properties":{"id":"196848","nbrOut":1,"planned":false,"timeOff":1797885414000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.216131,46.832933],"type":"Point"},"properties":{"comment":"A tree has caused damage to our power lines. We are working to restore service as soon as possible.","id":"196849","nbrOut":2,"planned":false,"timeOff":1797866962897},"type":"Feature"},
@@ -36,5 +35,6 @@
 {"geometry":{"coordinates":[-124.078649,46.782288],"type":"Point"},"properties":{"id":"196859","nbrOut":1,"planned":false,"timeOff":1797887388000},"type":"Feature"},
 {"geometry":{"coordinates":[-124.078505,46.781703],"type":"Point"},"properties":{"id":"196860","nbrOut":1,"planned":false,"timeOff":1797887388000},"type":"Feature"},
 {"geometry":{"coordinates":[-124.105374,46.843281],"type":"Point"},"properties":{"id":"196861","nbrOut":1,"planned":false,"timeOff":1797887400000},"type":"Feature"},
-{"geometry":{"coordinates":[-124.069513,46.773011],"type":"Point"},"properties":{"id":"196862","nbrOut":1,"planned":false,"timeOff":1797887397000},"type":"Feature"}
+{"geometry":{"coordinates":[-124.069513,46.773011],"type":"Point"},"properties":{"id":"196862","nbrOut":1,"planned":false,"timeOff":1797887397000},"type":"Feature"},
+{"geometry":{"coordinates":[-124.077867,46.774284],"type":"Point"},"properties":{"id":"196863","nbrOut":1,"planned":false,"timeOff":1797888852165},"type":"Feature"}
 ]}

@@ -1,8 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-107.177386,39.353329],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground electrical maintenance in the Handy Drive, Prince Creek area.","crewAssigned":true,"estimateTime":1797894000000,"id":"388820","nbrOut":2,"planned":true,"timeOff":1797882900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.729971,39.362435],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389011","nbrOut":5,"planned":false,"timeOff":1797885548000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.665517,39.343041],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389014","nbrOut":6,"planned":false,"timeOff":1797885549000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.680438,39.368949],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389015","nbrOut":5,"planned":false,"timeOff":1797885549000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.665517,39.343041],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389017","nbrOut":10,"planned":false,"timeOff":1797885549000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.689385,39.351905],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389018","nbrOut":13,"planned":false,"timeOff":1797885549000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.177386,39.353329],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground electrical maintenance in the Handy Drive, Prince Creek area.","crewAssigned":true,"estimateTime":1797894000000,"id":"388820","nbrOut":2,"planned":false,"timeOff":1797882900000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.820234,39.372512],"type":"Point"},"properties":{"cause":"Tree with Ice/Snow or Wind","comment":"Power is out in the Ruedi Dam area. Crews are responding and will restore power as quickly and safely as possible.","crewAssigned":true,"id":"389019","nbrOut":2,"planned":false,"timeOff":1797885560000},"type":"Feature"}
 ]}
