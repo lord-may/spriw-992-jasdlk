@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.958719,47.379344],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":false,"id":"370953","nbrOut":2,"timeOff":1797838842000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.829577,47.515855],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":true,"id":"370964","nbrOut":8,"timeOff":1797865600002},"type":"Feature"},
-{"geometry":{"coordinates":[-123.115664,47.175223],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":true,"id":"370970","nbrOut":1,"timeOff":1797873628619},"type":"Feature"},
 {"geometry":{"coordinates":[-123.103321,47.20488],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"estimateTime":1797883200000,"id":"370973","lifeCycleStatus":"Planned Outage","nbrOut":5,"timeOff":1797875260147},"type":"Feature"}
 ]}
