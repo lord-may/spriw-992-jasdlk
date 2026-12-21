@@ -1,8 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-107.177386,39.353329],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","comment":"Planned power outage for underground electrical maintenance in the Handy Drive, Prince Creek area.","crewAssigned":true,"estimateTime":1797894000000,"id":"388820","nbrOut":2,"planned":true,"timeOff":1797882900000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.689385,39.351905],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389009","nbrOut":19,"planned":false,"timeOff":1797885548000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.773674,39.369039],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389010","nbrOut":116,"planned":false,"timeOff":1797885548000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.729971,39.362435],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389011","nbrOut":5,"planned":false,"timeOff":1797885548000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.816299,39.381386],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389012","nbrOut":5,"planned":false,"timeOff":1797885548000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.815544,39.38367],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389013","nbrOut":6,"planned":false,"timeOff":1797885548000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.665517,39.343041],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389014","nbrOut":6,"planned":false,"timeOff":1797885549000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.680438,39.368949],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389015","nbrOut":5,"planned":false,"timeOff":1797885549000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.665517,39.343041],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389017","nbrOut":10,"planned":false,"timeOff":1797885549000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.689385,39.351905],"type":"Point"},"properties":{"cause":"Unknown Cause","crewAssigned":false,"id":"389018","nbrOut":13,"planned":false,"timeOff":1797885549000},"type":"Feature"}
 ]}

@@ -1,7 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.958719,47.379344],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":false,"id":"370953","nbrOut":2,"timeOff":1797838842000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.946233,47.350211],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370975","nbrOut":1,"timeOff":1797879868833},"type":"Feature"},
-{"geometry":{"coordinates":[-122.962923,47.213893],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":true,"id":"370982","nbrOut":1,"timeOff":1797883923079},"type":"Feature"},
-{"geometry":{"coordinates":[-122.946233,47.350211],"type":"Point"},"properties":{"cause":"101 OH Equipment Failure","crewAssigned":true,"id":"370985","nbrOut":1,"timeOff":1797884809000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.946574,47.349633],"type":"Point"},"properties":{"cause":"101 OH Equipment Failure","crewAssigned":true,"id":"370987","nbrOut":2,"timeOff":1797884810000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.962923,47.213893],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":true,"id":"370982","nbrOut":1,"timeOff":1797883923079},"type":"Feature"}
 ]}
