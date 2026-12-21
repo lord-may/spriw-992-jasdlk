@@ -16,5 +16,8 @@
 {"geometry":{"geometries":[{"coordinates":[[[-123.603269,46.989902],[-123.598553,46.990215],[-123.597143,46.990509],[-123.596406,46.990889],[-123.591798,46.996048],[-123.590684,46.998358],[-123.594044,46.997451],[-123.59575,46.996936],[-123.60326,46.990962],[-123.603898,46.990068],[-123.603269,46.989902]]],"type":"Polygon"},{"coordinates":[-123.59699,46.993603],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"196761","nbrOut":31,"planned":false,"timeOff":1797863900832},"type":"Feature"},
 {"geometry":{"coordinates":[-124.001735,46.714487],"type":"Point"},"properties":{"comment":"wire down.  needs a crew","id":"196763","nbrOut":2,"planned":false,"timeOff":1797864274342},"type":"Feature"},
 {"geometry":{"coordinates":[-123.921875,47.035393],"type":"Point"},"properties":{"id":"196764","nbrOut":2,"planned":false,"timeOff":1797864091687},"type":"Feature"},
-{"geometry":{"coordinates":[-123.200159,47.057472],"type":"Point"},"properties":{"id":"196766","nbrOut":1,"planned":false,"timeOff":1797865594170},"type":"Feature"}
+{"geometry":{"coordinates":[-123.200159,47.057472],"type":"Point"},"properties":{"id":"196766","nbrOut":1,"planned":false,"timeOff":1797865594170},"type":"Feature"},
+{"geometry":{"coordinates":[-123.209232,46.837831],"type":"Point"},"properties":{"id":"196767","nbrOut":1,"planned":false,"timeOff":1797866962897},"type":"Feature"},
+{"geometry":{"coordinates":[-123.198084,47.058861],"type":"Point"},"properties":{"id":"196768","nbrOut":1,"planned":false,"timeOff":1797867135672},"type":"Feature"},
+{"geometry":{"coordinates":[-123.980921,46.706775],"type":"Point"},"properties":{"id":"196770","nbrOut":1,"planned":false,"timeOff":1797867410197},"type":"Feature"}
 ]}
