@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-123.831756,45.396558],"type":"Point"},"properties":{"cause":"Wind and Trees","crewAssigned":false,"id":"383195","nbrOut":3,"planned":false,"timeOff":1797820878791},"type":"Feature"},
-{"geometry":{"coordinates":[-123.85946,45.4563],"type":"Point"},"properties":{"cause":"SELECT CAUSE","crewAssigned":false,"id":"383217","nbrOut":164,"planned":false,"timeOff":1797822121090},"type":"Feature"},
 {"geometry":{"coordinates":[-123.85389,45.244529],"type":"Point"},"properties":{"cause":"SELECT CAUSE","crewAssigned":false,"id":"383243","nbrOut":9,"planned":false,"timeOff":1797828595905},"type":"Feature"},
 {"geometry":{"coordinates":[-123.935359,45.429652],"type":"Point"},"properties":{"cause":"Wind and Trees","crewAssigned":true,"id":"383271","nbrOut":534,"planned":false,"timeOff":1797836741000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.945896,45.271732],"type":"Point"},"properties":{"cause":"Wind and Trees","crewAssigned":false,"id":"383278","nbrOut":5,"planned":false,"timeOff":1797822147000},"type":"Feature"},
