@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.130497,37.449287],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-21T19:18:37-08:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-21T14:19:17.433-08:00","outageName":"HO3","outagePoint":{"lat":37.449287108048324,"lng":-122.13049654125666},"outageRecID":"2026-12-21-0047","outageStartTime":"2026-12-21T14:18:37-08:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
