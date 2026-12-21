@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.979955,47.436632],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":true,"id":"370669","nbrOut":1,"timeOff":1797793008000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.843492,47.521006],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"estimateTime":1797850800000,"id":"370683","nbrOut":20,"timeOff":1797794717000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.112286,47.385487],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"370710","nbrOut":7,"timeOff":1797804165000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.987708,47.460439],"type":"Point"},"properties":{"cause":"No Outage","crewAssigned":true,"id":"370807","nbrOut":1,"timeOff":1797815302000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.958719,47.379344],"type":"Point"},"properties":{"cause":"113 OH Storm Damage: Wind, Snow, Ice, Water, Lightning","crewAssigned":false,"id":"370953","nbrOut":2,"timeOff":1797838842000},"type":"Feature"},
