@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-109.11153,33.816388],"type":"Point"},"properties":{"cause":"WIND,TREES","comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536585","nbrOut":36,"planned":false,"timeOff":1797877021000},"type":"Feature"},
-{"geometry":{"coordinates":[-109.920284,34.115326],"type":"Point"},"properties":{"crewAssigned":false,"id":"536587","nbrOut":5,"planned":false,"timeOff":1797877580000},"type":"Feature"}
+{"geometry":{"coordinates":[-109.920284,34.115326],"type":"Point"},"properties":{"comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536587","nbrOut":5,"planned":false,"timeOff":1797877580000},"type":"Feature"}
 ]}
