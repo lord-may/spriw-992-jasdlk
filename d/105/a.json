@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-120.278721,47.394318],"type":"Point"},"properties":{"cause":"Motor vehicle","crewAssigned":true,"id":"380288","nbrOut":3,"planned":false,"timeOff":1797811711000},"type":"Feature"},
-{"geometry":{"coordinates":[-120.198376,47.737085],"type":"Point"},"properties":{"cause":"Unknown","crewAssigned":true,"id":"380338","nbrOut":196,"planned":false,"timeOff":1797824295000},"type":"Feature"},
-{"geometry":{"coordinates":[-120.262902,47.420679],"type":"Point"},"properties":{"cause":"Unknown","crewAssigned":true,"id":"380351","nbrOut":128,"planned":false,"timeOff":1797827061328},"type":"Feature"},
-{"geometry":{"coordinates":[-120.277967,47.404308],"type":"Point"},"properties":{"cause":"Unknown","crewAssigned":false,"id":"380352","nbrOut":1,"planned":false,"timeOff":1797830477798},"type":"Feature"}
+{"geometry":{"coordinates":[-120.277967,47.404308],"type":"Point"},"properties":{"cause":"Unknown","crewAssigned":false,"id":"380352","nbrOut":1,"planned":false,"timeOff":1797830477000},"type":"Feature"}
 ]}
