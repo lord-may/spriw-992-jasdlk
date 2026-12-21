@@ -1,10 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.347353,47.113012],"type":"Point"},"properties":{"id":"203743","nbrOut":1,"planned":false,"timeOff":1797804546000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.389169,47.108671],"type":"Point"},"properties":{"id":"203745","nbrOut":20,"planned":false,"timeOff":1797805454000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.392843,47.111538],"type":"Point"},"properties":{"id":"203746","nbrOut":1,"planned":false,"timeOff":1797805754960},"type":"Feature"},
 {"geometry":{"coordinates":[-122.406004,47.133146],"type":"Point"},"properties":{"id":"203750","nbrOut":107,"planned":false,"timeOff":1797806972000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.344945,47.115329],"type":"Point"},"properties":{"id":"203752","nbrOut":10,"planned":false,"timeOff":1797806898937},"type":"Feature"},
 {"geometry":{"coordinates":[-122.383169,47.120176],"type":"Point"},"properties":{"id":"203753","nbrOut":1,"planned":false,"timeOff":1797808800000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.403758,47.110468],"type":"Point"},"properties":{"id":"203754","nbrOut":1,"planned":false,"timeOff":1797810955107},"type":"Feature"},
-{"geometry":{"coordinates":[-122.442341,47.136654],"type":"Point"},"properties":{"id":"203768","nbrOut":1342,"planned":false,"timeOff":1797813609000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.442341,47.136654],"type":"Point"},"properties":{"id":"203768","nbrOut":1342,"planned":false,"timeOff":1797813609000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.389699,47.118257],"type":"Point"},"properties":{"id":"203787","nbrOut":1621,"planned":false,"timeOff":1797805454000},"type":"Feature"},
+{"geometry":{"coordinates":[-122.323215,47.102697],"type":"Point"},"properties":{"id":"203788","nbrOut":1,"planned":false,"timeOff":1797815304213},"type":"Feature"},
+{"geometry":{"coordinates":[-122.334534,47.104837],"type":"Point"},"properties":{"id":"203789","nbrOut":1,"planned":false,"timeOff":1797815406150},"type":"Feature"}
 ]}
