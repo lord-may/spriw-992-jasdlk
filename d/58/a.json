@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-117.92412,46.793949],[-117.92386,46.794072],[-117.923869,46.7943],[-117.92412,46.793949]]],"type":"Polygon"},{"coordinates":[-117.923949,46.794109],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Grid Hardening / Preventative Maint.","comment":"Inland Crews are on site performing scheduled maintenance.\nThank you for your patience and understanding.","crewAssigned":true,"id":"530454","lifeCycleStatus":"Crew Assigned","nbrOut":3,"planned":false,"timeOff":1797881006000},"type":"Feature"}
+{"geometry":{"coordinates":[-117.61633,48.029951],"type":"Point"},"properties":{"cause":"Cause Being Investigated","crewAssigned":false,"id":"530467","nbrOut":1,"planned":false,"timeOff":1797901963950},"type":"Feature"}
 ]}
