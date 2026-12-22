@@ -3,7 +3,6 @@
 {"geometry":{"coordinates":[-123.672098,43.098903],"type":"Point"},"properties":{"id":"320898","nbrOut":4,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.670122,43.038035],"type":"Point"},"properties":{"id":"320995","nbrOut":478,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.511183,43.11221],"type":"Point"},"properties":{"id":"321011","nbrOut":1025,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-123.826869,43.655143],"type":"Point"},"properties":{"id":"321316","nbrOut":142,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.185032,43.584929],"type":"Point"},"properties":{"id":"321464","nbrOut":3,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.193395,43.660434],"type":"Point"},"properties":{"id":"321480","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.51474,43.509329],"type":"Point"},"properties":{"id":"321497","nbrOut":1,"planned":false},"type":"Feature"},
@@ -12,7 +11,8 @@
 {"geometry":{"coordinates":[-123.093637,43.43715],"type":"Point"},"properties":{"id":"321560","nbrOut":16,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.262808,43.642813],"type":"Point"},"properties":{"id":"321573","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.299612,43.688391],"type":"Point"},"properties":{"id":"321580","nbrOut":5,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-123.363248,43.664001],"type":"Point"},"properties":{"id":"321589","nbrOut":73,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-123.186065,43.403671],"type":"Point"},"properties":{"id":"321591","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-123.080064,43.457804],"type":"Point"},"properties":{"id":"321594","nbrOut":1,"planned":false},"type":"Feature"}
+{"geometry":{"coordinates":[-123.080064,43.457804],"type":"Point"},"properties":{"id":"321594","nbrOut":1,"planned":false},"type":"Feature"},
+{"geometry":{"coordinates":[-123.328493,43.706778],"type":"Point"},"properties":{"id":"321604","nbrOut":13,"planned":false},"type":"Feature"},
+{"geometry":{"coordinates":[-123.867787,43.656742],"type":"Point"},"properties":{"id":"321606","nbrOut":83,"planned":false},"type":"Feature"}
 ]}
