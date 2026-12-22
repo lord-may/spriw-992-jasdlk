@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-120.430468,47.502282],[-120.43736,47.501166],[-120.434646,47.493464],[-120.427755,47.494579],[-120.430468,47.502282]]],"type":"Polygon"},"properties":{"AffectedCustomers":20,"Cause":"Under Investigation","CommunityName":"Monitor","CrewDispatched":"","EndTimeFormatted":"Pending Assessment","EstimatedEndTime":null,"OBJECTID":1896,"OutageID":"6b2a71d20daaa42296b009db","ProjectedDuration":null,"Shape__Area":5059583.731018066,"Shape__Length":9280.266012171887,"SpanishCause":"Se esta investigando","SpanishCrewDispatched":"","SpanishEndTimeFormatted":"Evaluación pendiente","SpanishProjectedDuration":null,"SpanishStartTimeFormatted":"Dic 22, 04:47 AM","SpanishStatus":null,"StartTime":null,"StartTimeFormatted":"Dec 22, 04:47 AM","Status":"Active"},"type":"Feature"}
 ]}

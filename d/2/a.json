@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-117.6936,33.56389],[-117.6906,33.5642],[-117.686,33.5687],[-117.6898,33.58809],[-117.6903,33.5892],[-117.6976,33.5908],[-117.7065,33.5923],[-117.7077,33.5923],[-117.7097,33.5918],[-117.7109,33.589],[-117.7077,33.5809],[-117.7041,33.5733],[-117.7029,33.5717],[-117.6936,33.56389]]],"type":"Polygon"},{"coordinates":[-117.69747,33.57937],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"The cause of the outage is unknown and still under investigation.","es-US":"Se desconocen las causas del apagón y aún se están investigando."},"circuits":"557","cluster":false,"comments":null,"communities":"Laguna Hills","crew_icon":false,"crew_status":null,"cust_a":{"val":0},"customersOut":"2802","etr":"2026-12-22T20:30:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T12:42:03Z","title":"Area Outage"},"type":"Feature"}
 ]}
