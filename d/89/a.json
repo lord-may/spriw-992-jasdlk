@@ -1,6 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-124.09684,46.794829],"type":"Point"},"properties":{"id":"196913","nbrOut":1,"planned":false,"timeOff":1797892858184},"type":"Feature"},
-{"geometry":{"coordinates":[-124.096849,46.79497],"type":"Point"},"properties":{"id":"196914","nbrOut":1,"planned":false,"timeOff":1797893539000},"type":"Feature"},
-{"geometry":{"coordinates":[-124.096112,46.79489],"type":"Point"},"properties":{"id":"196915","nbrOut":1,"planned":false,"timeOff":1797893545000},"type":"Feature"},
 {"geometry":{"coordinates":[-123.338176,47.036366],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196928","nbrOut":1,"planned":false,"timeOff":1797921600513},"type":"Feature"}
 ]}
