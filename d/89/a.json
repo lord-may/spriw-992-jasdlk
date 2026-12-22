@@ -1,6 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-123.971776,46.98302],[-123.971201,46.983051],[-123.974507,46.985533],[-123.985314,46.985656],[-123.985323,46.985472],[-123.979331,46.983155],[-123.978666,46.982953],[-123.971776,46.98302]]],"type":"Polygon"},{"coordinates":[-123.977768,46.984369],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"196737","nbrOut":18,"planned":false,"timeOff":1797849195333},"type":"Feature"},
-{"geometry":{"coordinates":[-123.921875,47.035393],"type":"Point"},"properties":{"comment":"report of wire down in driveway","id":"196764","nbrOut":2,"planned":false,"timeOff":1797864091687},"type":"Feature"},
 {"geometry":{"coordinates":[-124.114258,46.909508],"type":"Point"},"properties":{"id":"196784","nbrOut":1,"planned":false,"timeOff":1797869682871},"type":"Feature"},
 {"geometry":{"coordinates":[-123.774201,46.955901],"type":"Point"},"properties":{"id":"196817","nbrOut":1,"planned":false,"timeOff":1797873993370},"type":"Feature"},
 {"geometry":{"coordinates":[-124.037524,46.886631],"type":"Point"},"properties":{"id":"196821","nbrOut":1,"planned":false,"timeOff":1797875213078},"type":"Feature"},
