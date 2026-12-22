@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.820234,39.372512],"type":"Point"},"properties":{"cause":"Tree with Ice/Snow or Wind","comment":"Power is out in the Ruedi Dam area. Crews are responding and will restore power as quickly and safely as possible.","crewAssigned":true,"id":"389019","nbrOut":2,"planned":false,"timeOff":1797885560000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.820234,39.372512],"type":"Point"},"properties":{"cause":"Tree with Ice/Snow or Wind","comment":"Power is out in the Ruedi Dam area. Crews are responding and will restore power as quickly and safely as possible.","crewAssigned":true,"id":"389019","nbrOut":2,"planned":false,"timeOff":1797885560000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.405374,39.638567],"type":"Point"},"properties":{"crewAssigned":false,"id":"389037","nbrOut":30,"planned":false,"timeOff":1797957740000},"type":"Feature"},
+{"geometry":{"coordinates":[-106.887715,39.261683],"type":"Point"},"properties":{"crewAssigned":false,"id":"389038","nbrOut":1,"planned":false,"timeOff":1797958100000},"type":"Feature"}
 ]}
