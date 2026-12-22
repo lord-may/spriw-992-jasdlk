@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-111.998,43.809],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 06:30 PM on 12/22","icon":"standard","latitude":43.809,"longitude":-111.998,"outCount":1,"reported":"03:37 PM on 12/22","zip":"83434"},"type":"Feature"},
 {"geometry":{"coordinates":[-111.845,43.745],"type":"Point"},"properties":{"cause":"Planned Maintenance","crewStatus":"Crews Notified","custOut":2,"etr":"Assessing","icon":"planned","latitude":43.745,"longitude":-111.845,"outCount":1,"reported":"10:22 AM on 12/22","zip":"83440"},"type":"Feature"}
 ]}
