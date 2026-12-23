@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-111.869737,40.410363],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":8,"customersOutNow":8,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-23T15:37:53.913-07:00","isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T13:37:53.98-07:00","outageName":"T_2680","outagePoint":{"lat":40.4103634575266,"lng":-111.86973722409891},"outageRecID":"2026-12-23-0065","outageStartTime":"2026-12-23T13:37:46-07:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":["W 1835 N","W 1870 N"],"verified":false},"type":"Feature"}
 ]}
