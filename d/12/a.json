@@ -1,11 +1,10 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.016023,45.379887],"type":"Point"},"properties":{"eventId":"2550886","lat":"45.37988662","long":"-122.01602304","totalCustomersImpacted":5},"type":"Feature"},
 {"geometry":{"coordinates":[-122.641047,45.108036],"type":"Point"},"properties":{"eventId":"2552812","lat":"45.10803581","long":"-122.64104667","totalCustomersImpacted":2},"type":"Feature"},
-{"geometry":{"coordinates":[-122.665414,45.404178],"type":"Point"},"properties":{"eventId":"2553346","lat":"45.40417759","long":"-122.66541391","totalCustomersImpacted":11},"type":"Feature"},
-{"geometry":{"coordinates":[-122.720346,44.982077],"type":"Point"},"properties":{"eventId":"2553362","lat":"44.98207660","long":"-122.72034617","totalCustomersImpacted":2},"type":"Feature"},
 {"geometry":{"coordinates":[-122.475398,45.400488],"type":"Point"},"properties":{"eventId":"2553502","lat":"45.40048790","long":"-122.47539799","totalCustomersImpacted":4},"type":"Feature"},
 {"geometry":{"coordinates":[-122.47376,45.400538],"type":"Point"},"properties":{"eventId":"2553503","lat":"45.40053830","long":"-122.47376012","totalCustomersImpacted":5},"type":"Feature"},
 {"geometry":{"coordinates":[-122.472979,45.399823],"type":"Point"},"properties":{"eventId":"2553504","lat":"45.39982259","long":"-122.47297920","totalCustomersImpacted":2},"type":"Feature"},
 {"geometry":{"coordinates":[-122.932463,45.44295],"type":"Point"},"properties":{"eventId":"2553528","lat":"45.44294959","long":"-122.93246258","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-123.37473,45.174898],"type":"Point"},"properties":{"eventId":"2553537","lat":"45.17489786","long":"-123.37473023","totalCustomersImpacted":1},"type":"Feature"}
+{"geometry":{"coordinates":[-123.375218,45.174758],"type":"Point"},"properties":{"eventId":"2553537","lat":"45.17475768","long":"-123.37521849","totalCustomersImpacted":1},"type":"Feature"},
+{"geometry":{"coordinates":[-122.80683,45.482454],"type":"Point"},"properties":{"eventId":"2553549","lat":"45.48245425","long":"-122.80682986","totalCustomersImpacted":1},"type":"Feature"}
 ]}
