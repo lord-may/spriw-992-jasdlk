@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-122.647291,45.938161],[-122.642359,45.938861],[-122.646635,45.93941],[-122.646662,45.93941],[-122.646968,45.939298],[-122.647291,45.938161]]],"type":"Polygon"},{"coordinates":[-122.645513,45.938823],"type":"Point"}],"type":"GeometryCollection"},"properties":{"causeGroup":"Planned Outage","crewAssigned":true,"estimateTime":1798052400000,"id":"293904","nbrOut":10,"timeOff":1798043457000},"type":"Feature"}
 ]}
