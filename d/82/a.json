@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.74803,61.217216],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"DOMINIC HODGE","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"DBSS 142","LATITUDE":"61.217216","LONGITUDE":"-149.74803","OUTAGE_START":"12/23/2026 01:41","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"},
 {"geometry":{"coordinates":[-149.484989,60.63713],"type":"Point"},"properties":{"CITY":"MOOSE PASS","CREW":"EMMAUS FINAU","CUSTOMERS_AFFECTED":"2","EST_RESTORATION":"-","FEEDER":"SUSS 603","LATITUDE":"60.63713","LONGITUDE":"-149.484989","OUTAGE_START":"12/23/2026 06:03","OUTAGE_STATUS":"Crew Dispatched","STAGE":"En Route"},"type":"Feature"},
 {"geometry":{"coordinates":[-149.494808,60.642253],"type":"Point"},"properties":{"CITY":"MOOSE PASS","CREW":"EMMAUS FINAU","CUSTOMERS_AFFECTED":"2","EST_RESTORATION":"-","FEEDER":"SUSS 603","LATITUDE":"60.642253","LONGITUDE":"-149.494808","OUTAGE_START":"12/23/2026 06:03","OUTAGE_STATUS":"Crew Dispatched","STAGE":"En Route"},"type":"Feature"}
 ]}
