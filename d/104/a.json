@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-124.038808,46.466903],"type":"Point"},"properties":{"cause":"URD Primary Cable","crewAssigned":false,"estimateTime":1798027200000,"id":"193637","nbrOut":88,"planned":false,"timeOff":1798011978987},"type":"Feature"}
+{"geometry":{"coordinates":[-124.038808,46.466903],"type":"Point"},"properties":{"cause":"URD Primary Cable","crewAssigned":true,"estimateTime":1798027200000,"id":"193637","nbrOut":88,"planned":false,"timeOff":1798011978987},"type":"Feature"}
 ]}
