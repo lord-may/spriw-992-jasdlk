@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.643366,38.277567],"type":"Point"},"properties":{"currentAffected":16,"fieldValues":{"currentAffected":"16","energizationStatus":"Verified","geographicAorIDs":"Pueblo North","outageStepOffTime":"2026-12-23T03:38:37Z","publishedEtr":"2026-12-23T05:56:07Z"},"geoJSONPolygon":null,"id":"6b2b43ffe0101e1c2af95506","lat":38.27756729,"lon":-104.6433658,"serviceType":"Electric"},"type":"Feature"}
+{"geometry":{"coordinates":[-104.643366,38.277567],"type":"Point"},"properties":{"currentAffected":16,"fieldValues":{"currentAffected":"16","energizationStatus":"Restored Pending Calls","geographicAorIDs":"Pueblo North","outageStepOffTime":"2026-12-23T03:38:37Z","publishedEtr":"2026-12-23T05:56:07Z"},"geoJSONPolygon":null,"id":"6b2b43ffe0101e1c2af95506","lat":38.27756729,"lon":-104.6433658,"serviceType":"Electric"},"type":"Feature"}
 ]}
