@@ -31,8 +31,10 @@
 {"geometry":{"coordinates":[-122.000768,45.373319],"type":"Point"},"properties":{"eventId":"2553062","lat":"45.37331939","long":"-122.00076826","totalCustomersImpacted":5},"type":"Feature"},
 {"geometry":{"coordinates":[-122.396893,45.393923],"type":"Point"},"properties":{"eventId":"2553083","lat":"45.39392255","long":"-122.39689341","totalCustomersImpacted":2},"type":"Feature"},
 {"geometry":{"coordinates":[-122.027188,45.37],"type":"Point"},"properties":{"eventId":"2553085","lat":"45.36999993","long":"-122.02718840","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-123.0207,44.938082],"type":"Point"},"properties":{"eventId":"2553086","lat":"44.93808175","long":"-123.02070025","totalCustomersImpacted":1},"type":"Feature"},
 {"geometry":{"coordinates":[-121.91216,45.324053],"type":"Point"},"properties":{"eventId":"2553088","lat":"45.32405295","long":"-121.91216016","totalCustomersImpacted":1},"type":"Feature"},
 {"geometry":{"coordinates":[-122.243176,45.442052],"type":"Point"},"properties":{"eventId":"2553113","lat":"45.44205205","long":"-122.24317591","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-123.033394,44.857625],"type":"Point"},"properties":{"eventId":"2553128","lat":"44.85762483","long":"-123.03339438","totalCustomersImpacted":11},"type":"Feature"}
+{"geometry":{"coordinates":[-123.033394,44.857625],"type":"Point"},"properties":{"eventId":"2553128","lat":"44.85762483","long":"-123.03339438","totalCustomersImpacted":11},"type":"Feature"},
+{"geometry":{"coordinates":[-122.73004,45.453592],"type":"Point"},"properties":{"eventId":"2553136","lat":"45.45359184","long":"-122.73003996","totalCustomersImpacted":3},"type":"Feature"},
+{"geometry":{"coordinates":[-122.631249,45.505016],"type":"Point"},"properties":{"eventId":"2553137","lat":"45.50501591","long":"-122.63124869","totalCustomersImpacted":34},"type":"Feature"},
+{"geometry":{"coordinates":[-122.654004,45.497209],"type":"Point"},"properties":{"eventId":"2553138","lat":"45.49720949","long":"-122.65400405","totalCustomersImpacted":2},"type":"Feature"}
 ]}
