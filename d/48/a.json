@@ -1,12 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.141176,43.915268],"type":"Point"},"properties":{"id":"283642","nbrOut":1,"planned":true},"type":"Feature"},
-{"geometry":{"coordinates":[-122.485567,43.748259],"type":"Point"},"properties":{"id":"283644","nbrOut":1,"planned":true},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-122.476162,43.745118],[-122.47592,43.745592],[-122.476099,43.745618],[-122.476135,43.745534],[-122.476162,43.745118]]],"type":"Polygon"},{"coordinates":[-122.476063,43.745436],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"283649","nbrOut":5,"planned":true},"type":"Feature"},
-{"geometry":{"coordinates":[-122.877026,43.959482],"type":"Point"},"properties":{"id":"283650","nbrOut":1,"planned":true},"type":"Feature"},
-{"geometry":{"coordinates":[-122.877817,43.960141],"type":"Point"},"properties":{"id":"283651","nbrOut":1,"planned":true},"type":"Feature"},
-{"geometry":{"coordinates":[-123.303573,43.965204],"type":"Point"},"properties":{"id":"283652","nbrOut":2,"planned":true},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-123.302954,43.965301],[-123.301759,43.965708],[-123.300582,43.966801],[-123.30334,43.967512],[-123.302954,43.965301]]],"type":"Polygon"},{"coordinates":[-123.302226,43.966458],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"283653","nbrOut":6,"planned":true},"type":"Feature"},
-{"geometry":{"coordinates":[-123.302729,43.964577],"type":"Point"},"properties":{"id":"283655","nbrOut":1,"planned":true},"type":"Feature"},
 {"geometry":{"coordinates":[-122.858701,43.934277],"type":"Point"},"properties":{"id":"284581","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-122.808404,43.961182],[-122.795118,43.997782],[-122.794381,44.000057],[-122.859698,43.996025],[-122.832928,43.974074],[-122.812168,43.961467],[-122.808404,43.961182]]],"type":"Polygon"},{"coordinates":[-122.821672,43.984831],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"284833","nbrOut":35,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-122.781868,44.053215],"type":"Point"},"properties":{"id":"284856","nbrOut":1,"planned":false},"type":"Feature"},
