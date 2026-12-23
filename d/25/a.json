@@ -1,9 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-106.501942,39.623007],"type":"Point"},"properties":{"crewAssigned":false,"id":"389095","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.501314,39.62154],"type":"Point"},"properties":{"crewAssigned":false,"id":"389096","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.503182,39.622038],"type":"Point"},"properties":{"crewAssigned":false,"id":"389097","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.501376,39.622384],"type":"Point"},"properties":{"crewAssigned":false,"id":"389098","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.502131,39.622468],"type":"Point"},"properties":{"crewAssigned":false,"id":"389099","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.50126,39.621796],"type":"Point"},"properties":{"crewAssigned":false,"id":"389100","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.502544,39.623035],"type":"Point"},"properties":{"crewAssigned":false,"id":"389101","nbrOut":1,"planned":false,"timeOff":1798030323000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.500703,39.623637],"type":"Point"},"properties":{"comment":"Power is out in the Avon area. The cause is unknown at this time. Crews are responding and will restore power as quickly and safely as possible.\nNo estimated time of restoration.\nMembers may experience intermittent restoration and outages while we troubleshoot the cause.","crewAssigned":true,"id":"389111","nbrOut":31,"planned":false,"timeOff":1798030323000},"type":"Feature"}
 ]}
