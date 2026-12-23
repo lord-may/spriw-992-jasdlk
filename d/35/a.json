@@ -2,7 +2,9 @@
 {"geometry":{"coordinates":[-149.537182,61.316598],"type":"Point"},"properties":{"crewAssigned":true,"id":"395584","nbrOut":42,"planned":false,"timeOff":1797992165490},"type":"Feature"},
 {"geometry":{"coordinates":[-149.933735,61.764626],"type":"Point"},"properties":{"crewAssigned":true,"id":"395588","nbrOut":34,"planned":false,"timeOff":1797993945484},"type":"Feature"},
 {"geometry":{"coordinates":[-149.547845,61.326285],"type":"Point"},"properties":{"crewAssigned":false,"id":"395592","nbrOut":9,"planned":false,"timeOff":1797995110021},"type":"Feature"},
-{"geometry":{"coordinates":[-150.047704,61.735049],"type":"Point"},"properties":{"crewAssigned":false,"id":"395595","nbrOut":1,"planned":false,"timeOff":1797995481459},"type":"Feature"},
-{"geometry":{"coordinates":[-150.071105,61.735581],"type":"Point"},"properties":{"crewAssigned":true,"id":"395596","nbrOut":10,"planned":false,"timeOff":1797995421232},"type":"Feature"},
-{"geometry":{"coordinates":[-150.054621,61.722923],"type":"Point"},"properties":{"crewAssigned":false,"id":"395597","nbrOut":1,"planned":false,"timeOff":1797996015933},"type":"Feature"}
+{"geometry":{"coordinates":[-150.071105,61.735581],"type":"Point"},"properties":{"crewAssigned":false,"id":"395596","nbrOut":10,"planned":false,"timeOff":1797995421232},"type":"Feature"},
+{"geometry":{"coordinates":[-150.054621,61.722923],"type":"Point"},"properties":{"crewAssigned":false,"id":"395597","nbrOut":1,"planned":false,"timeOff":1797996015933},"type":"Feature"},
+{"geometry":{"coordinates":[-150.046824,61.736576],"type":"Point"},"properties":{"crewAssigned":false,"id":"395599","nbrOut":15,"planned":false,"timeOff":1797995481459},"type":"Feature"},
+{"geometry":{"coordinates":[-150.160056,61.722749],"type":"Point"},"properties":{"crewAssigned":false,"id":"395602","nbrOut":77,"planned":false,"timeOff":1797996466713},"type":"Feature"},
+{"geometry":{"coordinates":[-150.07901,61.716667],"type":"Point"},"properties":{"crewAssigned":false,"id":"395603","nbrOut":1,"planned":false,"timeOff":1797996820966},"type":"Feature"}
 ]}
