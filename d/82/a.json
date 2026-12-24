@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.900354,61.144778],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"MIKE PHILLIPS","CUSTOMERS_AFFECTED":"4","EST_RESTORATION":"-","FEEDER":"ATSS 412","LATITUDE":"61.144778","LONGITUDE":"-149.900354","OUTAGE_START":"12/23/2026 16:44","OUTAGE_STATUS":"Crew Dispatched","STAGE":"En Route"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.341437,60.929996],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"GWSS 322","LATITUDE":"60.929996","LONGITUDE":"-149.341437","OUTAGE_START":"12/23/2026 18:59","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.350496,60.928137],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"GWSS 322","LATITUDE":"60.928137","LONGITUDE":"-149.350496","OUTAGE_START":"12/23/2026 18:59","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.352168,60.928117],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"2","EST_RESTORATION":"-","FEEDER":"GWSS 322","LATITUDE":"60.928117","LONGITUDE":"-149.352168","OUTAGE_START":"12/23/2026 18:59","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
