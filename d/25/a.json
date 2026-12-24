@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-106.525784,39.602059],"type":"Point"},"properties":{"cause":"Unknown Cause","comment":"HCE has detected a power outage to a single residential meter in the Beaver Creak area. HCE WILL NOT respond to this power outage until confirmed by the member. Please call HCE Dispatch @ (970)945-3687.","crewAssigned":false,"id":"389145","nbrOut":1,"planned":false,"timeOff":1798079593000},"type":"Feature"},
 {"geometry":{"coordinates":[-106.809382,39.186929],"type":"Point"},"properties":{"crewAssigned":false,"id":"389329","nbrOut":334,"planned":false,"timeOff":1798135469000},"type":"Feature"},
-{"geometry":{"coordinates":[-106.809346,39.186894],"type":"Point"},"properties":{"crewAssigned":false,"id":"389330","nbrOut":224,"planned":false,"timeOff":1798135469000},"type":"Feature"}
+{"geometry":{"coordinates":[-106.809337,39.186915],"type":"Point"},"properties":{"cause":"Material Or Equipment Fault/Failure","crewAssigned":false,"id":"389330","nbrOut":224,"planned":false,"timeOff":1798135469000},"type":"Feature"}
 ]}
