@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-155.872202,19.939574],"type":"Point"},"properties":{"affectedAreas":["Waikoloa"],"centerPoint":{"srid":4326,"x":-155.87220155117396,"y":19.939573859421298},"company":1,"completedTime":null,"estimatedRestoreTime":null,"lastUpdated":"Today at 06:22 AM HST","outageCause":"Unavailable","outageId":48148,"outageStartTime":"Today at 06:05 AM HST","outageStatus":1,"radius":0.0070710678118791415,"totalCustomersAffected":2},"type":"Feature"}
 ]}
