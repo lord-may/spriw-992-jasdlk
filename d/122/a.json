@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-109.223866,32.266804],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"59734f31-edf9-400d-905c-3384cac02815","INCIDENT_ID":21904,"MetersRestored":0,"OBJECTID":2,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1797607336000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797618136000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.364969,31.687192],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"5d94e65e-1b44-4a8f-b783-7b8a7a69c5fd","INCIDENT_ID":21925,"MetersRestored":0,"OBJECTID":1,"REGION":"Sierra Vista","STATUS":"Power Out","TIME_OUTAGE":1798117259000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1798128059000},"type":"Feature"}
+{"geometry":{"coordinates":[-109.223866,32.266804],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"4ca7883d-8cf3-4485-8311-ca88b8741e01","INCIDENT_ID":21904,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1797607336000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797618136000},"type":"Feature"}
 ]}
