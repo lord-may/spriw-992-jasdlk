@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-120.739,46.722],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 07:00 PM on 12/23","icon":"standard","latitude":46.722,"longitude":-120.739,"outCount":1,"reported":"03:53 PM on 12/23","zip":"98947"},"type":"Feature"},
+{"geometry":{"coordinates":[-120.512,46.624],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 07:30 PM on 12/23","icon":"standard","latitude":46.624,"longitude":-120.512,"outCount":1,"reported":"04:22 PM on 12/23","zip":"98901"},"type":"Feature"},
 {"geometry":{"coordinates":[-120.601,46.661],"type":"Point"},"properties":{"cause":"Planned Maintenance","crewStatus":"Crews Arrived","custOut":2,"etr":"Assessing","icon":"planned","latitude":46.661,"longitude":-120.601,"outCount":1,"reported":"09:02 AM on 12/23","zip":"98908"},"type":"Feature"}
 ]}

@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.443707,38.475032],"type":"Point"},"properties":{"AFFECTEDAREA":"Cosumnes River","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"128","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Today at  5:30 PM","EVENTNUMBER":"J26122300076","OUTAGEBEGINTIME":"Today at  4:22 PM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"10 - OUTAGE REPORTED","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.44370666906","Y_COORD":"38.4750317741466","name":"128","style":"Style4"},"type":"Feature"},
+{"geometry":{"coordinates":[-121.290815,38.616233],"type":"Point"},"properties":{"AFFECTEDAREA":"Rancho Cordova 95670","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"1","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Not yet known","EVENTNUMBER":"J26122300077","OUTAGEBEGINTIME":"Today at  4:34 PM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"10 - OUTAGE REPORTED","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.290815289232","Y_COORD":"38.6162332400982","name":"1","style":"Style3"},"type":"Feature"}
 ]}
