@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.824,41.873],"type":"Point"},"properties":{"cause":"Wind","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 02:00 PM on 12/25","icon":"standard","latitude":41.873,"longitude":-123.824,"outCount":1,"reported":"02:49 PM on 12/20","zip":"95543"},"type":"Feature"}
+{"geometry":{"coordinates":[-123.824,41.873],"type":"Point"},"properties":{"cause":"Wind","crewStatus":"Crews Arrived","custOut":1,"etr":"Before 02:00 PM on 12/25","icon":"standard","latitude":41.873,"longitude":-123.824,"outCount":1,"reported":"02:49 PM on 12/20","zip":"95543"},"type":"Feature"},
+{"geometry":{"coordinates":[-122.425,41.466],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 10:30 AM on 12/25","icon":"standard","latitude":41.466,"longitude":-122.425,"outCount":1,"reported":"07:15 AM on 12/25","zip":"96094"},"type":"Feature"}
 ]}
