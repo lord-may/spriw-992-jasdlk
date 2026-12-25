@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.369282,60.452529],"type":"Point"},"properties":{"CITY":"MOOSE PASS","CREW":"BLAKE  DROVER","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"DCSS 452","LATITUDE":"60.452529","LONGITUDE":"-149.369282","OUTAGE_START":"12/24/2026 18:52","OUTAGE_STATUS":"Crew Dispatched","STAGE":"En Route"},"type":"Feature"},
 {"geometry":{"coordinates":[-149.918268,61.184769],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"3","EST_RESTORATION":"-","FEEDER":"SPSS 112","LATITUDE":"61.184769","LONGITUDE":"-149.918268","OUTAGE_START":"12/25/2026 00:13","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
