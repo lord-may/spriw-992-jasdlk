@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-120.374,46.564],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 06:30 AM on 12/25","icon":"standard","latitude":46.564,"longitude":-120.374,"outCount":1,"reported":"03:27 AM on 12/25","zip":"98936"},"type":"Feature"},
 {"geometry":{"coordinates":[-121.079,47.018],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Arrived","custOut":104,"etr":"Assessing","icon":"standard","latitude":47.018,"longitude":-121.079,"outCount":1,"reported":"04:52 PM on 12/24","zip":"98937"},"type":"Feature"}
 ]}
