@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-123.741754,46.860096],[-123.733561,46.861005],[-123.734926,46.86189],[-123.742841,46.860348],[-123.741754,46.860096]]],"type":"Polygon"},{"coordinates":[-123.737693,46.860925],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"WIRE DOWN IN THE RIVER CREW BEING DISPATCHED TO MAKE REPAIRS","id":"196951","nbrOut":4,"planned":false,"timeOff":1798208178766},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-123.741754,46.860096],[-123.733561,46.861005],[-123.734926,46.86189],[-123.742841,46.860348],[-123.741754,46.860096]]],"type":"Polygon"},{"coordinates":[-123.737693,46.860925],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"WIRE DOWN IN THE RIVER CREW BEING DISPATCHED TO MAKE REPAIRS","id":"196951","nbrOut":4,"planned":false,"timeOff":1798208178766},"type":"Feature"},
+{"geometry":{"coordinates":[-124.173187,46.935829],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196952","nbrOut":1,"planned":false,"timeOff":1798222691067},"type":"Feature"}
 ]}
