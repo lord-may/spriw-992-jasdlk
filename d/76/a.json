@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-105.100304,41.275827],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne North","outageStepOffTime":"2026-12-25T02:40:38Z","publishedEtr":"2026-12-25T04:50:40Z"},"geoJSONPolygon":null,"id":"6b2dd7a8e0101e1c2afa0d0f","lat":41.27582664,"lon":-105.1003044,"serviceType":"Electric"},"type":"Feature"},
+{"geometry":{"coordinates":[-105.150545,41.209637],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne North","outageStepOffTime":"2026-12-25T02:49:43Z","publishedEtr":"2026-12-25T04:59:48Z"},"geoJSONPolygon":null,"id":"6b2dd9cce0101e1c2afa0d27","lat":41.20963673,"lon":-105.1505453,"serviceType":"Electric"},"type":"Feature"}
 ]}
