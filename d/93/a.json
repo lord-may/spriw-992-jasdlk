@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-115.974315,36.080471],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T03:56:10.893-08:00","outageName":"5558B3330","outagePoint":{"lat":36.08047074816777,"lng":-115.9743153397848},"outageRecID":"2026-12-26-0142","outageStartTime":"2026-12-26T03:49:53-08:00","outageWorkStatus":"","streetsAffected":["S VICKI ANN"],"verified":false},"type":"Feature"}
 ]}
