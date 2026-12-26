@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.948618,37.645003],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T13:23:05.34-08:00","outageName":"51880653","outagePoint":{"lat":37.64500322234977,"lng":-120.94861797252216},"outageRecID":"2026-12-26-0101","outageStartTime":"2026-12-26T13:22:43-08:00","outageWorkStatus":"","streetsAffected":["Wexford Way"],"verified":false},"type":"Feature"}
 ]}
