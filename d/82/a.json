@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-149.372412,60.500261],"type":"Point"},"properties":{"CITY":"MOOSE PASS","CREW":"JEFF GILBERT","CUSTOMERS_AFFECTED":"2","EST_RESTORATION":"-","FEEDER":"DCSS 452","LATITUDE":"60.500261","LONGITUDE":"-149.372412","OUTAGE_START":"12/25/2026 19:01","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"},
-{"geometry":{"coordinates":[-149.959057,61.189072],"type":"Point"},"properties":{"CITY":"ANCHORAGE","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"TNSS 132","LATITUDE":"61.189072","LONGITUDE":"-149.959057","OUTAGE_START":"12/25/2026 19:52","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-149.372412,60.500261],"type":"Point"},"properties":{"CITY":"MOOSE PASS","CREW":"JEFF GILBERT","CUSTOMERS_AFFECTED":"2","EST_RESTORATION":"-","FEEDER":"DCSS 452","LATITUDE":"60.500261","LONGITUDE":"-149.372412","OUTAGE_START":"12/25/2026 19:01","OUTAGE_STATUS":"Crew Dispatched","STAGE":"Accepted"},"type":"Feature"}
 ]}
