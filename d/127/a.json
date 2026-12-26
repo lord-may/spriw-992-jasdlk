@@ -1,12 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.701379,40.98575],"type":"Point"},"properties":{"id":"242126","nbrOut":1,"planned":false,"timeOff":1798298130750},"type":"Feature"},
-{"geometry":{"coordinates":[-122.698082,40.984136],"type":"Point"},"properties":{"id":"242127","nbrOut":1,"planned":false,"timeOff":1798298040000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.705709,41.088106],"type":"Point"},"properties":{"id":"242129","nbrOut":1,"planned":false,"timeOff":1798298220000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.704981,40.979396],"type":"Point"},"properties":{"id":"242131","nbrOut":1,"planned":false,"timeOff":1798298100000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.702708,40.992795],"type":"Point"},"properties":{"id":"242134","nbrOut":12,"planned":false,"timeOff":1798298100000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.710012,41.09116],"type":"Point"},"properties":{"id":"242135","nbrOut":1,"planned":false,"timeOff":1798298397413},"type":"Feature"},
-{"geometry":{"coordinates":[-122.70684,40.984828],"type":"Point"},"properties":{"id":"242136","nbrOut":100,"planned":false,"timeOff":1798297463347},"type":"Feature"},
-{"geometry":{"coordinates":[-122.704523,41.057469],"type":"Point"},"properties":{"id":"242137","nbrOut":3,"planned":false,"timeOff":1798297523977},"type":"Feature"},
-{"geometry":{"coordinates":[-122.770953,40.912262],"type":"Point"},"properties":{"id":"242138","nbrOut":100,"planned":false,"timeOff":1798297521864},"type":"Feature"},
-{"geometry":{"coordinates":[-122.704613,41.058769],"type":"Point"},"properties":{"id":"242139","nbrOut":3,"planned":false,"timeOff":1798297999303},"type":"Feature"}
+{"geometry":{"coordinates":[-122.743851,40.944114],"type":"Point"},"properties":{"id":"242150","nbrOut":576,"planned":false,"timeOff":1798297463347},"type":"Feature"},
+{"geometry":{"coordinates":[-122.795576,40.892932],"type":"Point"},"properties":{"id":"242151","nbrOut":612,"planned":false,"timeOff":1798297521864},"type":"Feature"}
 ]}
