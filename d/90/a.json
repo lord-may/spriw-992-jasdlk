@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.065475,47.209994],"type":"Point"},"properties":{"cause":"107 OH XFMR Failure","crewAssigned":true,"id":"371255","nbrOut":1,"timeOff":1798304122000},"type":"Feature"},
 {"geometry":{"coordinates":[-122.829865,47.514441],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371277","nbrOut":1,"timeOff":1798318954181},"type":"Feature"},
 {"geometry":{"coordinates":[-122.829874,47.514423],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371278","nbrOut":1,"timeOff":1798319576590},"type":"Feature"},
 {"geometry":{"coordinates":[-122.832982,47.511929],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371279","nbrOut":1,"timeOff":1798320253817},"type":"Feature"},
