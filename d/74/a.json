@@ -43,7 +43,6 @@
 {"geometry":{"coordinates":[-122.316846,46.962468],"type":"Point"},"properties":{"id":"237548","nbrOut":1,"planned":false,"timeOff":1798300994818},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-122.291253,46.923879],[-122.29013,46.924161],[-122.289726,46.924658],[-122.290678,46.924732],[-122.291343,46.924456],[-122.291253,46.923879]]],"type":"Polygon"},{"coordinates":[-122.290633,46.924357],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"237549","nbrOut":8,"planned":false,"timeOff":1798299373659},"type":"Feature"},
 {"geometry":{"coordinates":[-122.393005,46.879184],"type":"Point"},"properties":{"id":"237551","nbrOut":1,"planned":false,"timeOff":1798300920000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.307216,46.932253],"type":"Point"},"properties":{"id":"237553","nbrOut":1,"planned":false,"timeOff":1798301264885},"type":"Feature"},
 {"geometry":{"coordinates":[-122.32008,46.950542],"type":"Point"},"properties":{"id":"237554","nbrOut":1,"planned":false,"timeOff":1798301355786},"type":"Feature"},
 {"geometry":{"coordinates":[-122.369694,46.935013],"type":"Point"},"properties":{"id":"237556","nbrOut":1,"planned":false,"timeOff":1798301372048},"type":"Feature"},
 {"geometry":{"coordinates":[-122.304072,46.964656],"type":"Point"},"properties":{"id":"237560","nbrOut":1,"planned":false,"timeOff":1798301681883},"type":"Feature"},
@@ -54,7 +53,6 @@
 {"geometry":{"coordinates":[-122.311321,46.960445],"type":"Point"},"properties":{"id":"237567","nbrOut":1,"planned":false,"timeOff":1798301979090},"type":"Feature"},
 {"geometry":{"coordinates":[-122.372748,46.939577],"type":"Point"},"properties":{"id":"237568","nbrOut":1,"planned":false,"timeOff":1798301982640},"type":"Feature"},
 {"geometry":{"coordinates":[-122.36602,46.941429],"type":"Point"},"properties":{"id":"237569","nbrOut":1,"planned":false,"timeOff":1798302103606},"type":"Feature"},
-{"geometry":{"coordinates":[-122.308752,46.932688],"type":"Point"},"properties":{"id":"237570","nbrOut":1,"planned":false,"timeOff":1798302235421},"type":"Feature"},
 {"geometry":{"coordinates":[-122.370745,46.938785],"type":"Point"},"properties":{"id":"237571","nbrOut":1,"planned":false,"timeOff":1798302290257},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-122.359938,46.929781],[-122.359848,46.930308],[-122.359426,46.933001],[-122.360585,46.934713],[-122.362561,46.934731],[-122.363316,46.934602],[-122.364546,46.93413],[-122.366702,46.933277],[-122.364124,46.931915],[-122.359938,46.929781]]],"type":"Polygon"},{"coordinates":[-122.36222,46.932719],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"237572","nbrOut":27,"planned":false,"timeOff":1798300399163},"type":"Feature"},
 {"geometry":{"coordinates":[-122.323889,46.970186],"type":"Point"},"properties":{"id":"237573","nbrOut":1,"planned":false,"timeOff":1798302362380},"type":"Feature"},
@@ -66,5 +64,8 @@
 {"geometry":{"coordinates":[-122.319388,46.970928],"type":"Point"},"properties":{"id":"237583","nbrOut":1,"planned":false,"timeOff":1798303361010},"type":"Feature"},
 {"geometry":{"coordinates":[-122.364295,46.942545],"type":"Point"},"properties":{"id":"237584","nbrOut":1,"planned":false,"timeOff":1798303488723},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-122.312022,46.971013],[-122.311429,46.971252],[-122.298071,47.003982],[-122.29702,47.006849],[-122.297649,47.008276],[-122.303973,47.021683],[-122.304916,47.023257],[-122.307997,47.023918],[-122.317178,47.024555],[-122.324796,47.021113],[-122.338549,47.007259],[-122.338477,47.005127],[-122.338208,47.003718],[-122.32644,46.972006],[-122.325299,46.971859],[-122.312022,46.971013]]],"type":"Polygon"},{"coordinates":[-122.3176,46.999295],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"237585","nbrOut":686,"planned":false,"timeOff":1798295423109},"type":"Feature"},
-{"geometry":{"coordinates":[-122.358483,46.931658],"type":"Point"},"properties":{"id":"237586","nbrOut":1,"planned":false,"timeOff":1798303621250},"type":"Feature"}
+{"geometry":{"coordinates":[-122.358483,46.931658],"type":"Point"},"properties":{"id":"237586","nbrOut":1,"planned":false,"timeOff":1798303621250},"type":"Feature"},
+{"geometry":{"coordinates":[-122.354566,46.947764],"type":"Point"},"properties":{"id":"237587","nbrOut":1,"planned":false,"timeOff":1798303910590},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-122.308977,46.929627],[-122.306964,46.930038],[-122.307216,46.932253],[-122.313962,46.934854],[-122.315642,46.932369],[-122.316073,46.931627],[-122.313405,46.92986],[-122.308977,46.929627]]],"type":"Polygon"},{"coordinates":[-122.311519,46.931817],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"237588","nbrOut":20,"planned":false,"timeOff":1798301264885},"type":"Feature"},
+{"geometry":{"coordinates":[-122.330815,46.893096],"type":"Point"},"properties":{"id":"237589","nbrOut":1,"planned":false,"timeOff":1798304741247},"type":"Feature"}
 ]}
