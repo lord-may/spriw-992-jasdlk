@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.026274,37.664704],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-27T00:27:28.187-08:00","outageName":"49730854","outagePoint":{"lat":37.6647035063729,"lng":-121.02627376624714},"outageRecID":"2026-12-27-0103","outageStartTime":"2026-12-27T00:27:23.843-08:00","outageWorkStatus":"","streetsAffected":["West Orangeburg Avenue"],"verified":false},"type":"Feature"}
 ]}
