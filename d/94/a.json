@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-147.985986,64.809042],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T17:35:59.207-09:00","outageName":"IAS R2 SER_10009748","outagePoint":{"lat":64.80904188263341,"lng":-147.98598644191566},"outageRecID":"2026-12-26-0385","outageStartTime":"2026-12-26T17:35:37-09:00","outageWorkStatus":"","statusMessage":null,"streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
