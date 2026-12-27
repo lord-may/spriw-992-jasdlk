@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.929481,37.675832],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":77,"customersOutNow":77,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-26T18:40:49.97-08:00","outageName":"UF11G8-9","outagePoint":{"lat":37.67583237839095,"lng":-120.92948060320386},"outageRecID":"2026-12-26-0102","outageStartTime":"2026-12-26T18:35:45-08:00","outageWorkStatus":"Crew in Route","streetsAffected":["Abinash Court","Aristides Drive","Ben Brush Court","Lookout Drive","Phar Lap Avenue","Ruffian Court","Sharon Avenue","Sharon Drive"],"verified":true},"type":"Feature"}
 ]}
