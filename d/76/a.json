@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-103.481636,43.439033],"type":"Point"},"properties":{"currentAffected":3,"fieldValues":{"currentAffected":"3","energizationStatus":"Predicted","geographicAorIDs":"Southern Hills South","outageStepOffTime":"2026-12-27T11:07:38Z","publishedEtr":"2026-12-27T13:27:24Z"},"geoJSONPolygon":null,"id":"6b30f3c4e0101e1c2afae3d3","lat":43.439033,"lon":-103.4816362,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-103.481082,43.43911],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Southern Hills South","outageStepOffTime":"2026-12-27T11:46:00Z","publishedEtr":"2026-12-27T13:56:02Z"},"geoJSONPolygon":null,"id":"6b30fa7ae0101e1c2afae776","lat":43.43910955,"lon":-103.4810824,"serviceType":"Electric"},"type":"Feature"}
 ]}
