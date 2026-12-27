@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.362,41.979],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":6,"etr":"Before 03:00 PM on 12/27","icon":"standard","latitude":41.979,"longitude":-122.362,"outCount":1,"reported":"11:31 AM on 12/27","zip":"96044"},"type":"Feature"},
+{"geometry":{"coordinates":[-122.343,41.33],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 03:00 PM on 12/27","icon":"standard","latitude":41.33,"longitude":-122.343,"outCount":1,"reported":"11:37 AM on 12/27","zip":"96067"},"type":"Feature"}
 ]}
