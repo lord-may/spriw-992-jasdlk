@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-115.990711,36.156761],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-28T02:21:25.5-08:00","outageName":"5557B6051","outagePoint":{"lat":36.15676057391173,"lng":-115.99071095409282},"outageRecID":"2026-12-28-0145","outageStartTime":"2026-12-28T02:15:11-08:00","outageWorkStatus":"","streetsAffected":["E BRUCE"],"verified":false},"type":"Feature"}
 ]}
