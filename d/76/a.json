@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.756509,41.140055],"type":"Point"},"properties":{"currentAffected":220,"fieldValues":{"currentAffected":"220","energizationStatus":"Restored Pending Calls","geographicAorIDs":"Cheyenne South","outageStepOffTime":"2026-12-28T16:21:20Z","publishedEtr":"2026-12-28T18:11:25Z"},"geoJSONPolygon":null,"id":"6b328c85e0101e1c2afb3486","lat":41.14005539,"lon":-104.7565094,"serviceType":"Electric"},"type":"Feature"}
+{"geometry":{"coordinates":[-104.788194,41.14012],"type":"Point"},"properties":{"currentAffected":5,"fieldValues":{"currentAffected":"5","energizationStatus":"Predicted","geographicAorIDs":"Cheyenne South","outageStepOffTime":"2026-12-28T17:01:43Z","publishedEtr":"2026-12-28T19:01:32Z"},"geoJSONPolygon":null,"id":"6b329844e0101e1c2afb6475","lat":41.14012037,"lon":-104.7881942,"serviceType":"Electric"},"type":"Feature"}
 ]}
