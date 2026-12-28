@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.87664,47.434499],"type":"Point"},"properties":{"cause":"110 OH Repair Service","crewAssigned":true,"id":"371657","nbrOut":1,"timeOff":1798477282100},"type":"Feature"},
 {"geometry":{"coordinates":[-122.889926,47.426259],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371658","nbrOut":2,"timeOff":1798479052413},"type":"Feature"},
-{"geometry":{"coordinates":[-122.846537,47.425061],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371662","nbrOut":1,"timeOff":1798488969388},"type":"Feature"}
+{"geometry":{"coordinates":[-122.846537,47.425061],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371662","nbrOut":1,"timeOff":1798488969388},"type":"Feature"},
+{"geometry":{"coordinates":[-122.828535,47.451164],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371663","nbrOut":1,"timeOff":1798492749000},"type":"Feature"}
 ]}
