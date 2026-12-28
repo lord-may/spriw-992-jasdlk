@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-120.885242,47.794849],[-120.893992,47.776884],[-120.798001,47.755599],[-120.789222,47.773556],[-120.885242,47.794849]]],"type":"Polygon"},"properties":{"AffectedCustomers":164,"Cause":"Under Investigation","CommunityName":"Merritt","CrewDispatched":"","EndTimeFormatted":"Pending Assessment","EstimatedEndTime":null,"OBJECTID":1905,"OutageID":"6b325fda704ade654976b41d","ProjectedDuration":null,"Shape__Area":171393465.5131836,"Shape__Length":63495.35697128399,"SpanishCause":"Se esta investigando","SpanishCrewDispatched":"","SpanishEndTimeFormatted":"Evaluación pendiente","SpanishProjectedDuration":null,"SpanishStartTimeFormatted":"Dic 28, 05:09 AM","SpanishStatus":null,"StartTime":null,"StartTimeFormatted":"Dec 28, 05:09 AM","Status":"Active"},"type":"Feature"}
 ]}
