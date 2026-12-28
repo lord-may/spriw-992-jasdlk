@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.87664,47.434499],"type":"Point"},"properties":{"cause":"110 OH Repair Service","crewAssigned":true,"id":"371657","nbrOut":1,"timeOff":1798477282100},"type":"Feature"},
-{"geometry":{"coordinates":[-122.889926,47.426259],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371658","nbrOut":2,"timeOff":1798479052413},"type":"Feature"},
-{"geometry":{"coordinates":[-122.983045,47.43586],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"id":"371661","lifeCycleStatus":"Planned Outage","nbrOut":1,"timeOff":1798481849000},"type":"Feature"}
+{"geometry":{"coordinates":[-122.889926,47.426259],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371658","nbrOut":2,"timeOff":1798479052413},"type":"Feature"}
 ]}

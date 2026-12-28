@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.660164,38.226729],"type":"Point"},"properties":{"currentAffected":16,"fieldValues":{"currentAffected":"16","energizationStatus":"Predicted","geographicAorIDs":"Pueblo South","outageStepOffTime":"2026-12-28T17:27:25Z","publishedEtr":"2026-12-28T19:24:59Z"},"geoJSONPolygon":null,"id":"6b329dc3e0101e1c2afb736d","lat":38.22672911,"lon":-104.6601637,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-104.275192,38.252699],"type":"Point"},"properties":{"currentAffected":13,"fieldValues":{"currentAffected":"13","energizationStatus":"Predicted","geographicAorIDs":"Pueblo East","outageStepOffTime":"2026-12-28T18:33:24Z","publishedEtr":"2026-12-28T20:33:21Z"},"geoJSONPolygon":null,"id":"6b32adc9e0101e1c2afbab97","lat":38.25269879,"lon":-104.2751922,"serviceType":"Electric"},"type":"Feature"}
 ]}
