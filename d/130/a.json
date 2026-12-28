@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.770947,37.430228],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"564c95db66659b91c8ce33c8":"Under Investigation","65e9e255db37c33c7551036d":"Outage Reported","65e9f27cdb37c33c7551037c":"Unplanned Outage","currentAffected":"1","outageStepOffTime":"2026-12-28T07:31:43Z","publishedEtr":"2026-12-28T10:30:00Z","updatedAt":"2026-12-28T07:48:56Z"},"geoJSONPolygon":null,"id":"6b321467fb5b4c752235df72","lat":37.430228,"lon":-120.770947,"serviceType":"Electric"},"type":"Feature"}
 ]}
