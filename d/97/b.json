@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-120.149201,47.898156],[-120.142631,47.898112],[-120.142475,47.908629],[-120.149047,47.908673],[-120.149201,47.898156]]],"type":"Polygon"},"properties":{"AffectedCustomers":23,"Cause":"Under Investigation","CommunityName":"Manson","CrewDispatched":"","EndTimeFormatted":"Pending Assessment","EstimatedEndTime":null,"OBJECTID":1906,"OutageID":"6b33142f704ade654976d796","ProjectedDuration":null,"Shape__Area":6184058.412109375,"Shape__Length":10896.940452293682,"SpanishCause":"Se esta investigando","SpanishCrewDispatched":"","SpanishEndTimeFormatted":"Evaluación pendiente","SpanishProjectedDuration":null,"SpanishStartTimeFormatted":"Dic 28, 05:58 PM","SpanishStatus":null,"StartTime":null,"StartTimeFormatted":"Dec 28, 05:58 PM","Status":"Active"},"type":"Feature"}
 ]}
