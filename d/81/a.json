@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.866815,37.756441],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-29T12:02:05.097-08:00","outageName":"51907318","outagePoint":{"lat":37.756441348511245,"lng":-120.86681528850714},"outageRecID":"2026-12-29-0120","outageStartTime":"2026-12-29T12:02:01.86-08:00","outageWorkStatus":"","streetsAffected":["Ada Way"],"verified":false},"type":"Feature"}
 ]}
