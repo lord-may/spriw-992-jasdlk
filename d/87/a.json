@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-124.05399,44.658279],"type":"Point"},"properties":{"id":"422409","lifeCycleStatus":"Acknowledged","nbrOut":1,"timeOff":1797825248000},"type":"Feature"},
-{"geometry":{"coordinates":[-124.050451,44.841428],"type":"Point"},"properties":{"id":"423550","lifeCycleStatus":"Planned Outage","nbrOut":1,"timeOff":1798072766000},"type":"Feature"},
-{"geometry":{"coordinates":[-124.062892,44.803669],"type":"Point"},"properties":{"id":"423873","lifeCycleStatus":"Crew Assigned","nbrOut":1,"timeOff":1798532731000},"type":"Feature"}
+{"geometry":{"coordinates":[-124.062892,44.803669],"type":"Point"},"properties":{"id":"423873","lifeCycleStatus":"Crew Assigned","nbrOut":1,"timeOff":1798532731000},"type":"Feature"},
+{"geometry":{"coordinates":[-124.050451,44.841428],"type":"Point"},"properties":{"id":"423875","lifeCycleStatus":"Acknowledged","nbrOut":1,"timeOff":1798564714000},"type":"Feature"}
 ]}
