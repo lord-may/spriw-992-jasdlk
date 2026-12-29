@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-104.576069,38.272912],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Pueblo East","outageStepOffTime":"2026-12-29T16:30:30Z","publishedEtr":"2026-12-29T18:20:31Z"},"geoJSONPolygon":null,"id":"6b33e027e0101e1c2afc572e","lat":38.27291193,"lon":-104.5760694,"serviceType":"Electric"},"type":"Feature"},
 {"geometry":{"coordinates":[-104.20726,43.845959],"type":"Point"},"properties":{"currentAffected":1,"fieldValues":{"currentAffected":"1","energizationStatus":"Predicted","geographicAorIDs":"Gillette East","outageStepOffTime":"2026-12-29T16:38:14Z","publishedEtr":"2026-12-29T18:28:19Z"},"geoJSONPolygon":null,"id":"6b33e1fbe0101e1c2afc5acf","lat":43.84595889,"lon":-104.2072602,"serviceType":"Electric"},"type":"Feature"}
 ]}
