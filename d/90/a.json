@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-123.060624,47.210439],"type":"Point"},"properties":{"cause":"106 OH Tree on Pri Line/XFMR","crewAssigned":true,"estimateTime":1798650000000,"id":"371763","nbrOut":103,"timeOff":1798639024000},"type":"Feature"}
+{"geometry":{"coordinates":[-123.058962,47.209487],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371766","nbrOut":1,"timeOff":1798645472000},"type":"Feature"},
+{"geometry":{"coordinates":[-123.058585,47.209304],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371768","nbrOut":26,"timeOff":1798645472000},"type":"Feature"}
 ]}
