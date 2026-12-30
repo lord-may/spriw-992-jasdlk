@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-113.604014,37.049395],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1798657800000,"id":"264426","lifeCycleStatus":"Crew Assigned","nbrOut":10,"planned":true,"timeOff":1798650339000},"type":"Feature"}
+{"geometry":{"coordinates":[-113.604014,37.049395],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1798657800000,"id":"264426","lifeCycleStatus":"Crews en route","nbrOut":10,"planned":true,"timeOff":1798650339000},"type":"Feature"}
 ]}
