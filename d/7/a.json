@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-122.31,41.143],"type":"Point"},"properties":{"cause":"Trees","crewStatus":"Crews Arrived","custOut":2,"etr":"Before 10:30 AM on 12/30","icon":"standard","latitude":41.143,"longitude":-122.31,"outCount":1,"reported":"","zip":"96017"},"type":"Feature"},
 {"geometry":{"coordinates":[-121.911,41.553],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":18,"etr":"Before 11:00 AM on 12/30","icon":"standard","latitude":41.553,"longitude":-121.911,"outCount":2,"reported":"01:12 PM on 12/29","zip":"96058"},"type":"Feature"},
 {"geometry":{"coordinates":[-122.478,41.497],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 09:30 AM on 12/30","icon":"standard","latitude":41.497,"longitude":-122.478,"outCount":1,"reported":"06:06 AM on 12/30","zip":"96094"},"type":"Feature"},
-{"geometry":{"coordinates":[-122.31,41.143],"type":"Point"},"properties":{"cause":"Multiple outages in the area","crewStatus":"Crews Arrived","custOut":3,"etr":"Assessing","icon":"standard","latitude":41.143,"longitude":-122.31,"outCount":2,"reported":"07:44 AM on 12/30","zip":"96017"},"type":"Feature"}
+{"geometry":{"coordinates":[-122.338,41.302],"type":"Point"},"properties":{"cause":"Investigating","crewStatus":"Crews Notified","custOut":1,"etr":"Before 11:00 AM on 12/30","icon":"standard","latitude":41.302,"longitude":-122.338,"outCount":1,"reported":"07:45 AM on 12/30","zip":"96067"},"type":"Feature"}
 ]}

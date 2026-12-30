@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.143152,37.418244],"type":"Point"},"properties":{"cause":"Equipment Replacement","code":"102","crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":"2026-12-30T16:00:00-08:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-12-30T08:05:56.36-08:00","outageName":"HW23","outagePoint":{"lat":37.41824396443866,"lng":-122.1431519026167},"outageRecID":"2026-12-30-0057","outageStartTime":"2026-12-30T08:00:00-08:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
