@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-107.468835,40.674123],"type":"Point"},"properties":{"crewAssigned":false,"id":"426859","nbrOut":1,"planned":false,"timeOff":1797301331000},"type":"Feature"}
+{"geometry":{"coordinates":[-107.468835,40.674123],"type":"Point"},"properties":{"crewAssigned":false,"id":"426859","nbrOut":1,"planned":false,"timeOff":1797301331000},"type":"Feature"},
+{"geometry":{"coordinates":[-107.547078,40.524271],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"id":"427409","nbrOut":2,"planned":true,"timeOff":1798639200000},"type":"Feature"}
 ]}
