@@ -4,8 +4,9 @@
 {"geometry":{"coordinates":[-122.912029,45.298283],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556324","lat":"45.29828299","long":"-122.91202908","totalCustomersImpacted":1},"type":"Feature"},
 {"geometry":{"coordinates":[-122.910201,45.298306],"type":"Point"},"properties":{"adjustedCustomerCount":3,"eventId":"2556327","lat":"45.29830618","long":"-122.91020070","totalCustomersImpacted":3},"type":"Feature"},
 {"geometry":{"coordinates":[-123.064829,45.459058],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556356","lat":"45.45905783","long":"-123.06482855","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-122.657105,45.428585],"type":"Point"},"properties":{"adjustedCustomerCount":0,"eventId":"2556364","lat":"45.42858479","long":"-122.65710466","totalCustomersImpacted":61},"type":"Feature"},
 {"geometry":{"coordinates":[-122.595923,45.500127],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556375","lat":"45.50012689","long":"-122.59592342","totalCustomersImpacted":1},"type":"Feature"},
 {"geometry":{"coordinates":[-122.825643,45.520036],"type":"Point"},"properties":{"adjustedCustomerCount":3,"eventId":"2556391","lat":"45.52003569","long":"-122.82564346","totalCustomersImpacted":3},"type":"Feature"},
-{"geometry":{"coordinates":[-122.822574,45.25169],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556398","lat":"45.25168993","long":"-122.82257409","totalCustomersImpacted":1},"type":"Feature"}
+{"geometry":{"coordinates":[-122.822574,45.25169],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556398","lat":"45.25168993","long":"-122.82257409","totalCustomersImpacted":1},"type":"Feature"},
+{"geometry":{"coordinates":[-122.481813,45.498456],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556402","lat":"45.49845550","long":"-122.48181304","totalCustomersImpacted":1},"type":"Feature"},
+{"geometry":{"coordinates":[-122.482146,45.49767],"type":"Point"},"properties":{"adjustedCustomerCount":8,"eventId":"2556403","lat":"45.49767030","long":"-122.48214605","totalCustomersImpacted":8},"type":"Feature"}
 ]}
