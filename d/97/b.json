@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[[[-120.658164,47.766134],[-120.643936,47.758414],[-120.614314,47.783214],[-120.628544,47.790938],[-120.658164,47.766134]]],"type":"Polygon"},"properties":{"AffectedCustomers":58,"Cause":"Under Investigation","CommunityName":"Plain","CrewDispatched":"","EndTimeFormatted":"Pending Assessment","EstimatedEndTime":null,"OBJECTID":1908,"OutageID":"6b34a27e704ade654976e7e9","ProjectedDuration":null,"Shape__Area":52168582.0418396,"Shape__Length":32212.45260006854,"SpanishCause":"Se esta investigando","SpanishCrewDispatched":"","SpanishEndTimeFormatted":"Evaluación pendiente","SpanishProjectedDuration":null,"SpanishStartTimeFormatted":"Dic 29, 10:17 PM","SpanishStatus":null,"StartTime":null,"StartTimeFormatted":"Dec 29, 10:17 PM","Status":"Active"},"type":"Feature"}
 ]}
