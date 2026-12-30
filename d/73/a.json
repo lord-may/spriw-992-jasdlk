@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-116.596132,47.11583],[-116.596599,47.116136],[-116.596599,47.116019],[-116.596132,47.11583]]],"type":"Polygon"},{"coordinates":[-116.596446,47.115995],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Scheduled","comment":"PLANNED OUTAGE AT 317 5 ON 12/30/26 FROM 10:30 - 11:30AM FOR CREW TO C/O TRANSFORMER.","crewAssigned":true,"estimateTime":1798659000000,"id":"325143","nbrOut":3,"planned":true,"timeOff":1798655400000},"type":"Feature"}
 ]}
