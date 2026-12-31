@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-119.273337,39.433954],"type":"Point"},"properties":{"CAUSEDESC":"Snow or Ice","ERTDATETIME":null,"EVENTID":"1879868","LATITUDE":39.4339535,"LONGITUDE":-119.2733369,"NUMCUSTDEENERGIZED":3,"STARTDATETIME":"12/30/2026 02:29:10 PM","XCORD":998510,"YCORD":14328743},"type":"Feature"},
-{"geometry":{"coordinates":[-119.098386,38.939354],"type":"Point"},"properties":{"CAUSEDESC":"Customer-Owned Electrical Equipment","ERTDATETIME":null,"EVENTID":"1879876","LATITUDE":38.9393544,"LONGITUDE":-119.0983856,"NUMCUSTDEENERGIZED":2,"STARTDATETIME":"12/30/2026 02:46:02 PM","XCORD":1043745,"YCORD":14147442},"type":"Feature"}
+{"geometry":{"coordinates":[-119.098386,38.939354],"type":"Point"},"properties":{"CAUSEDESC":"Customer-Owned Electrical Equipment","ERTDATETIME":null,"EVENTID":"1879876","LATITUDE":38.9393544,"LONGITUDE":-119.0983856,"NUMCUSTDEENERGIZED":2,"STARTDATETIME":"12/30/2026 02:46:02 PM","XCORD":1043745,"YCORD":14147442},"type":"Feature"},
+{"geometry":{"coordinates":[-119.755683,39.537049],"type":"Point"},"properties":{"CAUSEDESC":"Under Investigation","ERTDATETIME":null,"EVENTID":"1879977","LATITUDE":39.5370489,"LONGITUDE":-119.7556831,"NUMCUSTDEENERGIZED":16,"STARTDATETIME":"12/31/2026 01:44:19 AM","XCORD":863443,"YCORD":14370089},"type":"Feature"}
 ]}
