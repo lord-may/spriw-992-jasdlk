@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.395374,38.693218],"type":"Point"},"properties":{"AFFECTEDAREA":"North Highlands","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"1","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Not yet known","EVENTNUMBER":"J26123100089","OUTAGEBEGINTIME":"Today at  12:47 PM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"20 - ASSESSING","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.395373825941","Y_COORD":"38.6932179527561","name":"1","style":"Style3"},"type":"Feature"},
+{"geometry":{"coordinates":[-121.495108,38.481222],"type":"Point"},"properties":{"AFFECTEDAREA":"South Sacramento","CALLCOUNT":"0","CAUSE_CODE":"","CUSTOMERSIMPACTED":"1","CoordGeocodeStatus":"","ESTIMATEDRESTORATIONTIME":"Not yet known","EVENTNUMBER":"J26123100092","OUTAGEBEGINTIME":"Today at  12:54 PM","OUTAGEDESCRIPTION":"Not yet known","OUTAGE_STATUS":"20 - ASSESSING","PLANNEDOUTAGE":"Unplanned","X_COORD":"-121.495108358309","Y_COORD":"38.4812223481241","name":"1","style":"Style3"},"type":"Feature"}
 ]}
