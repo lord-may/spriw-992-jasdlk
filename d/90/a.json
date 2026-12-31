@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-122.889315,47.376546],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":true,"id":"371807","nbrOut":1,"timeOff":1798735502000},"type":"Feature"},
-{"geometry":{"coordinates":[-122.91949,47.320435],"type":"Point"},"properties":{"cause":"Under Investigation","crewAssigned":false,"id":"371809","nbrOut":1,"timeOff":1798741188371},"type":"Feature"}
+{"geometry":{"coordinates":[-122.91949,47.320435],"type":"Point"},"properties":{"cause":"304 CS Voltage Inquiry","crewAssigned":true,"id":"371809","nbrOut":1,"timeOff":1798741188371},"type":"Feature"}
 ]}
