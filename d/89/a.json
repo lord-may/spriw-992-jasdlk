@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-124.241316,47.296583],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196999","nbrOut":1,"planned":false,"timeOff":1798676311813},"type":"Feature"},
+{"geometry":{"coordinates":[-124.24075,47.295998],"type":"Point"},"properties":{"id":"197000","nbrOut":1,"planned":false,"timeOff":1798676980046},"type":"Feature"}
 ]}
