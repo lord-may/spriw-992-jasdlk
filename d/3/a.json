@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-122.35799,47.71403],"type":"Point"},"properties":{"cause":"Investigating","city":"North Seattle","etrTime":1798766200000,"id":2279218,"identifier":"232081","lastUpdatedTime":1798744682000,"latitude":47.71403,"longitude":-122.35799,"numPeople":1,"polygons":{"hasM":false,"hasZ":false,"rings":[[[-122.35772,47.71375],[-122.35783,47.71369],[-122.35796,47.71367],[-122.35807,47.71371],[-122.35819,47.71379],[-122.35826,47.71389],[-122.35829,47.71401],[-122.35826,47.71413],[-122.35819,47.71424],[-122.35806,47.71433],[-122.35794,47.71435],[-122.35782,47.71433],[-122.35768,47.71424],[-122.35761,47.71413],[-122.35759,47.71399],[-122.35763,47.71386]]],"spatialReference":{"latestWkid":4326,"wkid":4326},"type":"polygon"},"startTime":1798744469000,"state":"WA","title":"Outage"},"type":"Feature"}
 ]}
