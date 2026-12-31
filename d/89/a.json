@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-124.241316,47.296583],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"196999","nbrOut":1,"planned":false,"timeOff":1798676311813},"type":"Feature"},
-{"geometry":{"coordinates":[-124.24075,47.295998],"type":"Point"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"197000","nbrOut":1,"planned":false,"timeOff":1798676980046},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-124.240337,47.296004],[-124.239708,47.296449],[-124.23978,47.297302],[-124.242403,47.298624],[-124.243975,47.298532],[-124.24075,47.295998],[-124.240337,47.296004]]],"type":"Polygon"},{"coordinates":[-124.241477,47.297393],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"A first responder is en route to investigate the cause of the outage.","id":"197001","nbrOut":15,"planned":false,"timeOff":1798676311813},"type":"Feature"}
 ]}
