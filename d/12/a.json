@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-122.754859,45.30449],"type":"Point"},"properties":{"adjustedCustomerCount":39,"eventId":"2556601","lat":"45.30449023","long":"-122.75485877","totalCustomersImpacted":43},"type":"Feature"},
 {"geometry":{"coordinates":[-122.822574,45.25169],"type":"Point"},"properties":{"adjustedCustomerCount":1,"eventId":"2556619","lat":"45.25168993","long":"-122.82257409","totalCustomersImpacted":1},"type":"Feature"},
-{"geometry":{"coordinates":[-122.973336,45.299879],"type":"Point"},"properties":{"adjustedCustomerCount":37,"eventId":"2556635","lat":"45.29987869","long":"-122.97333647","totalCustomersImpacted":37},"type":"Feature"},
-{"geometry":{"coordinates":[-122.974201,45.299881],"type":"Point"},"properties":{"adjustedCustomerCount":18,"eventId":"2556636","lat":"45.29988050","long":"-122.97420068","totalCustomersImpacted":18},"type":"Feature"},
-{"geometry":{"coordinates":[-122.642741,45.303643],"type":"Point"},"properties":{"adjustedCustomerCount":0,"eventId":"2556676","lat":"45.30364309","long":"-122.64274113","totalCustomersImpacted":3},"type":"Feature"},
-{"geometry":{"coordinates":[-122.948203,44.943897],"type":"Point"},"properties":{"adjustedCustomerCount":3,"eventId":"2556686","lat":"44.94389710","long":"-122.94820311","totalCustomersImpacted":3},"type":"Feature"},
+{"geometry":{"coordinates":[-122.973336,45.299879],"type":"Point"},"properties":{"adjustedCustomerCount":0,"eventId":"2556635","lat":"45.29987869","long":"-122.97333647","totalCustomersImpacted":37},"type":"Feature"},
+{"geometry":{"coordinates":[-122.974201,45.299881],"type":"Point"},"properties":{"adjustedCustomerCount":0,"eventId":"2556636","lat":"45.29988050","long":"-122.97420068","totalCustomersImpacted":18},"type":"Feature"},
+{"geometry":{"coordinates":[-122.948203,44.943897],"type":"Point"},"properties":{"adjustedCustomerCount":2,"eventId":"2556686","lat":"44.94389710","long":"-122.94820311","totalCustomersImpacted":3},"type":"Feature"},
 {"geometry":{"coordinates":[-122.591442,45.470342],"type":"Point"},"properties":{"adjustedCustomerCount":7,"eventId":"2556689","lat":"45.47034227","long":"-122.59144234","totalCustomersImpacted":7},"type":"Feature"}
 ]}
