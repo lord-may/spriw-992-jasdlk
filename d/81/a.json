@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-121.01245,37.658126],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-31T19:38:00.987-08:00","outageName":"51797223","outagePoint":{"lat":37.65812572135632,"lng":-121.01244982003699},"outageRecID":"2026-12-31-0231","outageStartTime":"2026-12-31T19:37:35-08:00","outageWorkStatus":"","streetsAffected":["Tully Road"],"verified":false},"type":"Feature"}
 ]}
