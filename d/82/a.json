@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-149.446561,60.973085],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"4","EST_RESTORATION":"-","FEEDER":"IDSS 212","LATITUDE":"60.973085","LONGITUDE":"-149.446561","OUTAGE_START":"01/01/2027 08:53","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.451733,60.970529],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"18","EST_RESTORATION":"-","FEEDER":"IDSS 212","LATITUDE":"60.970529","LONGITUDE":"-149.451733","OUTAGE_START":"01/01/2027 08:53","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-149.453645,60.971592],"type":"Point"},"properties":{"CITY":"BIRD CREEK","CREW":"","CUSTOMERS_AFFECTED":"1","EST_RESTORATION":"-","FEEDER":"IDSS 212","LATITUDE":"60.971592","LONGITUDE":"-149.453645","OUTAGE_START":"01/01/2027 08:53","OUTAGE_STATUS":"Reported","STAGE":"Unassigned"},"type":"Feature"}
 ]}
