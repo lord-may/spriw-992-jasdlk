@@ -1,16 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-110.483393,34.049414],"type":"Point"},"properties":{"crewAssigned":false,"id":"536691","nbrOut":1,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.492466,34.036499],"type":"Point"},"properties":{"crewAssigned":false,"id":"536695","nbrOut":1,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.480006,34.039238],"type":"Point"},"properties":{"crewAssigned":false,"id":"536701","nbrOut":64,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.493714,34.033916],"type":"Point"},"properties":{"crewAssigned":false,"id":"536703","nbrOut":1,"planned":false,"timeOff":1798879335000},"type":"Feature"},
 {"geometry":{"coordinates":[-110.284155,33.992545],"type":"Point"},"properties":{"crewAssigned":false,"id":"536707","nbrOut":23,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.489124,34.048833],"type":"Point"},"properties":{"crewAssigned":false,"id":"536709","nbrOut":1,"planned":false,"timeOff":1798879335000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.490166,34.036224],"type":"Point"},"properties":{"crewAssigned":false,"id":"536711","nbrOut":1,"planned":false,"timeOff":1798879335000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.489896,34.038025],"type":"Point"},"properties":{"crewAssigned":false,"id":"536712","nbrOut":1,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.489753,34.034452],"type":"Point"},"properties":{"crewAssigned":false,"id":"536714","nbrOut":1,"planned":false,"timeOff":1798879335000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.203217,34.063547],"type":"Point"},"properties":{"crewAssigned":false,"id":"536716","nbrOut":235,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.352095,33.998458],"type":"Point"},"properties":{"crewAssigned":false,"id":"536717","nbrOut":3,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.470502,34.011252],"type":"Point"},"properties":{"crewAssigned":false,"id":"536719","nbrOut":9,"planned":false,"timeOff":1798879335000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.28588,33.992053],"type":"Point"},"properties":{"crewAssigned":false,"id":"536720","nbrOut":2,"planned":false,"timeOff":1798879335000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.473358,34.013054],"type":"Point"},"properties":{"crewAssigned":false,"id":"536721","nbrOut":1,"planned":false,"timeOff":1798879335000},"type":"Feature"}
+{"geometry":{"coordinates":[-110.34975,33.997237],"type":"Point"},"properties":{"crewAssigned":false,"id":"536731","nbrOut":159,"planned":false,"timeOff":1798879327000},"type":"Feature"},
+{"geometry":{"coordinates":[-110.203217,34.063547],"type":"Point"},"properties":{"comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536736","nbrOut":472,"planned":false,"timeOff":1798879327000},"type":"Feature"},
+{"geometry":{"coordinates":[-109.946317,33.891348],"type":"Point"},"properties":{"crewAssigned":false,"id":"536737","nbrOut":1,"planned":false,"timeOff":1798880016000},"type":"Feature"}
 ]}
