@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-120.958882,37.649178],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-02T00:27:21.707-08:00","outageName":"51879524","outagePoint":{"lat":37.64917756740359,"lng":-120.9588822545294},"outageRecID":"2027-01-02-0007","outageStartTime":"2027-01-02T00:27:00-08:00","outageWorkStatus":"","streetsAffected":["Brookfield Drive"],"verified":false},"type":"Feature"}
 ]}
