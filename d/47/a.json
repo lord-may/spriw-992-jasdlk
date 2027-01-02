@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-110.284155,33.992545],"type":"Point"},"properties":{"comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536707","nbrOut":23,"planned":false,"timeOff":1798879327000},"type":"Feature"},
-{"geometry":{"coordinates":[-110.34975,33.997237],"type":"Point"},"properties":{"crewAssigned":false,"id":"536731","nbrOut":159,"planned":false,"timeOff":1798879327000},"type":"Feature"},
+{"geometry":{"coordinates":[-110.34975,33.997237],"type":"Point"},"properties":{"comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536731","nbrOut":159,"planned":false,"timeOff":1798879327000},"type":"Feature"},
 {"geometry":{"coordinates":[-110.203217,34.063547],"type":"Point"},"properties":{"comment":"We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.","crewAssigned":true,"id":"536736","nbrOut":472,"planned":false,"timeOff":1798879327000},"type":"Feature"},
 {"geometry":{"coordinates":[-109.946317,33.891348],"type":"Point"},"properties":{"crewAssigned":false,"id":"536737","nbrOut":1,"planned":false,"timeOff":1798880016000},"type":"Feature"}
 ]}
