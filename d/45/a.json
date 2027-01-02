@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-114.5889,34.897865],"type":"Point"},"properties":{"comment":"We are currently experiencing an outage in your area. Our crews are responding to restore your power. Thank you for your patience.","id":"352060","nbrOut":33,"planned":false,"timeOff":1798861597187},"type":"Feature"}
+{"geometry":{"coordinates":[-114.5889,34.897865],"type":"Point"},"properties":{"cause":"Extreme Storm","comment":"We are currently experiencing an outage in your area. Our crews are responding to restore your power. Thank you for your patience.","id":"352060","nbrOut":33,"planned":false,"timeOff":1798861597187},"type":"Feature"},
+{"geometry":{"coordinates":[-114.571383,35.111038],"type":"Point"},"properties":{"id":"352061","nbrOut":1,"planned":false,"timeOff":1798862448497},"type":"Feature"}
 ]}
