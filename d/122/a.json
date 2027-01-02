@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-109.223866,32.266804],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"4747cf74-3c78-4a30-ada1-afc7b00db413","INCIDENT_ID":21904,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1797607336000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797618136000},"type":"Feature"}
+{"geometry":{"coordinates":[-109.223866,32.266804],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"GlobalID":"dbdf69a8-4bbb-431c-8868-49412708ee1e","INCIDENT_ID":21904,"MetersRestored":0,"OBJECTID":2,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1797607336000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1797618136000},"type":"Feature"},
+{"geometry":{"coordinates":[-109.815691,32.312911],"type":"Point"},"properties":{"CAUSE":"Investigating","CUSTOMER_COUNT":1,"GlobalID":"8ceca8ef-ee95-4a6c-a8dc-e192d598e380","INCIDENT_ID":21950,"MetersRestored":0,"OBJECTID":1,"REGION":"Willcox","STATUS":"Power Out","TIME_OUTAGE":1798847846000,"TIME_RESTORED":null,"TIME_RESTORED_EST":1798858646000},"type":"Feature"}
 ]}
